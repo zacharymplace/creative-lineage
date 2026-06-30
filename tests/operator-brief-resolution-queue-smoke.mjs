@@ -8,12 +8,16 @@ const briefJson = JSON.parse(fs.readFileSync("reports/operator-brief.json", "utf
 const briefMd = fs.readFileSync("reports/operator-brief.md", "utf8");
 const queue = JSON.parse(fs.readFileSync("outcome-ledger/reports/resolution-queue.json", "utf8"));
 
-if (!queue.next) throw new Error("Expected resolution queue to have a next candidate.");
+const hasNext = Boolean(queue.next);
 if (!briefMd.includes("## Outcome resolution queue")) {
   throw new Error("Operator brief must include outcome resolution queue section.");
 }
-if (!briefMd.includes(`Next resolution: **${queue.next.title}**`)) {
+if (hasNext && !briefMd.includes(`Next resolution: **${queue.next.title}**`)) {
   throw new Error("Operator brief must surface the next resolution title.");
+}
+
+if (!hasNext && !briefMd.includes("No unresolved outcome resolution candidate found.")) {
+  throw new Error("Operator brief must surface empty resolution queue state.");
 }
 if (!briefMd.includes(`Domain: **${queue.next.domain}**`)) {
   throw new Error("Operator brief must surface the next resolution domain.");
