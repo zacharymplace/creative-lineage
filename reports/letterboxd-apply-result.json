@@ -1,0 +1,20 @@
+[
+  {
+    "filmId": "the-zone-of-interest-2023",
+    "title": "The Zone of Interest",
+    "sourceRating": 4,
+    "appliedRating": 4
+  },
+  {
+    "filmId": "high-life-2018",
+    "title": "High Life",
+    "sourceRating": 3.5,
+    "appliedRating": 4
+  },
+  {
+    "filmId": "enemy-2013",
+    "title": "Enemy",
+    "sourceRating": 4,
+    "appliedRating": 4
+  }
+]

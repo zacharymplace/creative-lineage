@@ -4,16 +4,30 @@
 
 Role: **Production Company**
 Films indexed: **6**
-Rated films: **4**
-Average rating: **4.3**
+Rated films: **6**
+Average rating: **4.2**
 
 Films:
 - Moonlight (2016) — 5/5
 - First Reformed (2017) — 4/5
-- High Life (2018) — unrated
+- High Life (2018) — 4/5
 - Past Lives (2023) — 4/5
-- The Zone of Interest (2023) — unrated
+- The Zone of Interest (2023) — 4/5
 - Civil War (2024) — 4/5
+
+## Denis Villeneuve
+
+Role: **Director**
+Films indexed: **5**
+Rated films: **3**
+Average rating: **4.7**
+
+Films:
+- Incendies (2010) — unrated
+- Enemy (2013) — 4/5
+- Prisoners (2013) — unrated
+- Sicario (2015) — 5/5
+- Arrival (2016) — 5/5
 
 ## Alex Garland
 
@@ -87,6 +101,18 @@ Films:
 - Annihilation (2018) — 4/5
 - Civil War (2024) — 4/5
 
+## Film4
+
+Role: **Production Company**
+Films indexed: **3**
+Rated films: **3**
+Average rating: **4.3**
+
+Films:
+- Under the Skin (2013) — 4/5
+- Ex Machina (2014) — 5/5
+- The Zone of Interest (2023) — 4/5
+
 ## Geoff Barrow
 
 Role: **Composer**
@@ -111,20 +137,6 @@ Films:
 - Annihilation (2018) — 4/5
 - Civil War (2024) — 4/5
 
-## Denis Villeneuve
-
-Role: **Director**
-Films indexed: **5**
-Rated films: **2**
-Average rating: **5**
-
-Films:
-- Incendies (2010) — unrated
-- Enemy (2013) — unrated
-- Prisoners (2013) — unrated
-- Sicario (2015) — 5/5
-- Arrival (2016) — 5/5
-
 ## Jóhann Jóhannsson
 
 Role: **Composer**
@@ -136,18 +148,6 @@ Films:
 - Prisoners (2013) — unrated
 - Sicario (2015) — 5/5
 - Arrival (2016) — 5/5
-
-## Film4
-
-Role: **Production Company**
-Films indexed: **3**
-Rated films: **2**
-Average rating: **4.5**
-
-Films:
-- Under the Skin (2013) — 4/5
-- Ex Machina (2014) — 5/5
-- The Zone of Interest (2023) — unrated
 
 ## Joe Walker
 
@@ -182,6 +182,39 @@ Films:
 - First Reformed (2017) — 4/5
 - Past Lives (2023) — 4/5
 
+## James Wilson
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — 4/5
+
+## Jonathan Glazer
+
+Role: **Director**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — 4/5
+
+## Jonathan Glazer
+
+Role: **Writer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — 4/5
+
 ## Killer Films
 
 Role: **Production Company**
@@ -192,6 +225,28 @@ Average rating: **4**
 Films:
 - First Reformed (2017) — 4/5
 - Past Lives (2023) — 4/5
+
+## Mica Levi
+
+Role: **Composer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — 4/5
+
+## Paul Watts
+
+Role: **Editor**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — 4/5
 
 ## Adele Romanski
 
@@ -313,61 +368,6 @@ Average rating: **5**
 Films:
 - Prisoners (2013) — unrated
 - Sicario (2015) — 5/5
-
-## James Wilson
-
-Role: **Producer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **4**
-
-Films:
-- Under the Skin (2013) — 4/5
-- The Zone of Interest (2023) — unrated
-
-## Jonathan Glazer
-
-Role: **Director**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **4**
-
-Films:
-- Under the Skin (2013) — 4/5
-- The Zone of Interest (2023) — unrated
-
-## Jonathan Glazer
-
-Role: **Writer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **4**
-
-Films:
-- Under the Skin (2013) — 4/5
-- The Zone of Interest (2023) — unrated
-
-## Mica Levi
-
-Role: **Composer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **4**
-
-Films:
-- Under the Skin (2013) — 4/5
-- The Zone of Interest (2023) — unrated
-
-## Paul Watts
-
-Role: **Editor**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **4**
-
-Films:
-- Under the Skin (2013) — 4/5
-- The Zone of Interest (2023) — unrated
 
 ## 21 Laps Entertainment
 

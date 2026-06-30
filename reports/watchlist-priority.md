@@ -10,19 +10,19 @@ Strongest lineage: **Barry Jenkins** (Director)
 
 ### Prisoners
 
-Priority score: **56.6**
+Priority score: **72.6**
 Recommendation confidence: **C**
 Strongest lineage: **Denis Villeneuve** (Director)
 
 ### Incendies
 
-Priority score: **41.2**
+Priority score: **57.2**
 Recommendation confidence: **D**
 Strongest lineage: **Denis Villeneuve** (Director)
 
 ### High Life
 
-Priority score: **40.4**
-Recommendation confidence: **D**
+Priority score: **25.0**
+Recommendation confidence: **unscored**
 Strongest lineage: **A24** (Production Company)
 

@@ -388,7 +388,7 @@
       "label": "Enemy",
       "title": "Enemy",
       "year": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "film:ex-machina-2014",
@@ -412,7 +412,7 @@
       "label": "High Life",
       "title": "High Life",
       "year": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "film:if-beale-street-could-talk-2018",
@@ -468,7 +468,7 @@
       "label": "The Zone of Interest",
       "title": "The Zone of Interest",
       "year": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "film:under-the-skin-2013",
@@ -1297,7 +1297,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "cinematographers:rob-hardy->film:annihilation-2018",
@@ -1388,7 +1388,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "cinematographers:yorick-le-saux->film:high-life-2018",
@@ -1401,7 +1401,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:ben-salisbury->film:annihilation-2018",
@@ -1492,7 +1492,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:geoff-barrow->film:annihilation-2018",
@@ -1596,7 +1596,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:mica-levi->film:under-the-skin-2013",
@@ -1648,7 +1648,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:stuart-a-staples->film:high-life-2018",
@@ -1661,7 +1661,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "directors:alex-garland->film:annihilation-2018",
@@ -1752,7 +1752,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "directors:denis-villeneuve->film:arrival-2016",
@@ -1778,7 +1778,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "directors:denis-villeneuve->film:incendies-2010",
@@ -1830,7 +1830,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "directors:jonathan-glazer->film:under-the-skin-2013",
@@ -2012,7 +2012,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:monique-dartonne->film:incendies-2010",
@@ -2064,7 +2064,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:paul-watts->film:the-zone-of-interest-2023",
@@ -2077,7 +2077,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:paul-watts->film:under-the-skin-2013",
@@ -2207,7 +2207,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:andrew-macdonald->film:annihilation-2018",
@@ -2324,7 +2324,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:claudia-steffen->film:high-life-2018",
@@ -2337,7 +2337,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:d-j-gugenheim->film:high-life-2018",
@@ -2350,7 +2350,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:dan-levine->film:arrival-2016",
@@ -2480,7 +2480,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:frank-murray->film:first-reformed-2017",
@@ -2558,7 +2558,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:james-wilson->film:under-the-skin-2013",
@@ -2636,7 +2636,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:laurence-clerc->film:high-life-2018",
@@ -2649,7 +2649,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:luc-d-ry->film:incendies-2010",
@@ -2675,7 +2675,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:molly-smith->film:sicario-2015",
@@ -2714,7 +2714,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:olivier-thery-lapiney->film:high-life-2018",
@@ -2727,7 +2727,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:pamela-koffler->film:past-lives-2023",
@@ -2857,7 +2857,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:a24->film:moonlight-2016",
@@ -2896,7 +2896,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:access-entertainment->film:the-zone-of-interest-2023",
@@ -2909,7 +2909,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:alcatraz-films->film:high-life-2018",
@@ -2922,7 +2922,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:alcon-entertainment->film:prisoners-2013",
@@ -3052,7 +3052,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:film4->film:under-the-skin-2013",
@@ -3130,7 +3130,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:plan-b-entertainment->film:if-beale-street-could-talk-2018",
@@ -3169,7 +3169,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:roxbury-pictures->film:enemy-2013",
@@ -3182,7 +3182,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:silver-reel->film:under-the-skin-2013",
@@ -3247,7 +3247,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:aaron-guzikowski->film:prisoners-2013",
@@ -3351,7 +3351,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:denis-villeneuve->film:incendies-2010",
@@ -3390,7 +3390,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:james-baldwin->film:if-beale-street-could-talk-2018",
@@ -3416,7 +3416,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:jean-pol-fargeau->film:high-life-2018",
@@ -3429,7 +3429,7 @@
       "filmId": "high-life-2018",
       "filmTitle": "High Life",
       "filmYear": 2018,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:jeff-vandermeer->film:annihilation-2018",
@@ -3455,7 +3455,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:jonathan-glazer->film:under-the-skin-2013",
@@ -3481,7 +3481,7 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:martin-amis->film:the-zone-of-interest-2023",
@@ -3494,7 +3494,7 @@
       "filmId": "the-zone-of-interest-2023",
       "filmTitle": "The Zone of Interest",
       "filmYear": 2023,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:michel-faber->film:under-the-skin-2013",

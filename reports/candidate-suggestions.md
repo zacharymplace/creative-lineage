@@ -1,5 +1,25 @@
 # Creative Lineage Candidate Research Suggestions
 
+## Denis Villeneuve
+
+Signal: **Director**
+Score: **25.2**
+
+Research next:
+- More films connected to Denis Villeneuve
+- Adjacent collaborators who repeatedly work with Denis Villeneuve
+- Earlier/later career phases for Denis Villeneuve
+
+## A24
+
+Signal: **Production Company**
+Score: **25.0**
+
+Research next:
+- More films connected to A24
+- Adjacent collaborators who repeatedly work with A24
+- Earlier/later career phases for A24
+
 ## Alex Garland
 
 Signal: **Director**
@@ -40,26 +60,6 @@ Research next:
 - Adjacent collaborators who repeatedly work with Andrew Macdonald
 - Earlier/later career phases for Andrew Macdonald
 
-## Denis Villeneuve
-
-Signal: **Director**
-Score: **18.0**
-
-Research next:
-- More films connected to Denis Villeneuve
-- Adjacent collaborators who repeatedly work with Denis Villeneuve
-- Earlier/later career phases for Denis Villeneuve
-
-## A24
-
-Signal: **Production Company**
-Score: **17.0**
-
-Research next:
-- More films connected to A24
-- Adjacent collaborators who repeatedly work with A24
-- Earlier/later career phases for A24
-
 ## Rob Hardy
 
 Signal: **Cinematographer**
@@ -69,6 +69,16 @@ Research next:
 - More films connected to Rob Hardy
 - Adjacent collaborators who repeatedly work with Rob Hardy
 - Earlier/later career phases for Rob Hardy
+
+## Jonathan Glazer
+
+Signal: **Director**
+Score: **14.4**
+
+Research next:
+- More films connected to Jonathan Glazer
+- Adjacent collaborators who repeatedly work with Jonathan Glazer
+- Earlier/later career phases for Jonathan Glazer
 
 ## Ben Salisbury
 
@@ -90,6 +100,16 @@ Research next:
 - Adjacent collaborators who repeatedly work with DNA Films
 - Earlier/later career phases for DNA Films
 
+## Film4
+
+Signal: **Production Company**
+Score: **13.0**
+
+Research next:
+- More films connected to Film4
+- Adjacent collaborators who repeatedly work with Film4
+- Earlier/later career phases for Film4
+
 ## Geoff Barrow
 
 Signal: **Composer**
@@ -99,24 +119,4 @@ Research next:
 - More films connected to Geoff Barrow
 - Adjacent collaborators who repeatedly work with Geoff Barrow
 - Earlier/later career phases for Geoff Barrow
-
-## Christine Vachon
-
-Signal: **Producer**
-Score: **11.2**
-
-Research next:
-- More films connected to Christine Vachon
-- Adjacent collaborators who repeatedly work with Christine Vachon
-- Earlier/later career phases for Christine Vachon
-
-## David Hinojosa
-
-Signal: **Producer**
-Score: **11.2**
-
-Research next:
-- More films connected to David Hinojosa
-- Adjacent collaborators who repeatedly work with David Hinojosa
-- Earlier/later career phases for David Hinojosa
 

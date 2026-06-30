@@ -77,79 +77,17 @@
     ]
   },
   {
-    "title": "The Zone of Interest",
-    "year": 2023,
-    "lineageScore": 53.2,
-    "tagScore": 10,
-    "totalScore": 58.2,
-    "confidence": "B",
-    "lineageReasons": [
-      {
-        "category": "productionCompanies",
-        "value": "A24",
-        "signalScore": 17
-      },
-      {
-        "category": "productionCompanies",
-        "value": "Film4",
-        "signalScore": 9
-      },
-      {
-        "category": "directors",
-        "value": "Jonathan Glazer",
-        "signalScore": 7.2
-      },
-      {
-        "category": "writers",
-        "value": "Jonathan Glazer",
-        "signalScore": 6.4
-      },
-      {
-        "category": "producers",
-        "value": "James Wilson",
-        "signalScore": 5.6
-      },
-      {
-        "category": "editors",
-        "value": "Paul Watts",
-        "signalScore": 4
-      },
-      {
-        "category": "composers",
-        "value": "Mica Levi",
-        "signalScore": 4
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "moral-ambiguity",
-        "signalScore": 5.2
-      },
-      {
-        "category": "tags",
-        "value": "horror",
-        "signalScore": 3.2
-      },
-      {
-        "category": "tags",
-        "value": "formalism",
-        "signalScore": 1.6
-      }
-    ]
-  },
-  {
     "title": "Prisoners",
     "year": 2013,
-    "lineageScore": 34,
-    "tagScore": 9.2,
-    "totalScore": 38.6,
+    "lineageScore": 41.2,
+    "tagScore": 12.4,
+    "totalScore": 47.4,
     "confidence": "C",
     "lineageReasons": [
       {
         "category": "directors",
         "value": "Denis Villeneuve",
-        "signalScore": 18
+        "signalScore": 25.2
       },
       {
         "category": "composers",
@@ -166,7 +104,7 @@
       {
         "category": "tags",
         "value": "moral-ambiguity",
-        "signalScore": 5.2
+        "signalScore": 8.4
       },
       {
         "category": "tags",
@@ -181,56 +119,24 @@
     ]
   },
   {
-    "title": "High Life",
-    "year": 2018,
-    "lineageScore": 17,
-    "tagScore": 12.8,
-    "totalScore": 23.4,
-    "confidence": "D",
-    "lineageReasons": [
-      {
-        "category": "productionCompanies",
-        "value": "A24",
-        "signalScore": 17
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "sci-fi",
-        "signalScore": 5.6
-      },
-      {
-        "category": "tags",
-        "value": "moral-ambiguity",
-        "signalScore": 5.2
-      },
-      {
-        "category": "tags",
-        "value": "isolation",
-        "signalScore": 2
-      }
-    ]
-  },
-  {
     "title": "Incendies",
     "year": 2010,
-    "lineageScore": 18,
-    "tagScore": 10.4,
-    "totalScore": 23.2,
+    "lineageScore": 25.2,
+    "tagScore": 13.6,
+    "totalScore": 32,
     "confidence": "D",
     "lineageReasons": [
       {
         "category": "directors",
         "value": "Denis Villeneuve",
-        "signalScore": 18
+        "signalScore": 25.2
       }
     ],
     "tagReasons": [
       {
         "category": "tags",
         "value": "moral-ambiguity",
-        "signalScore": 5.2
+        "signalScore": 8.4
       },
       {
         "category": "tags",
@@ -241,28 +147,6 @@
         "category": "tags",
         "value": "war",
         "signalScore": 1.6
-      }
-    ]
-  },
-  {
-    "title": "Enemy",
-    "year": 2013,
-    "lineageScore": 18,
-    "tagScore": 5.2,
-    "totalScore": 20.6,
-    "confidence": "D",
-    "lineageReasons": [
-      {
-        "category": "directors",
-        "value": "Denis Villeneuve",
-        "signalScore": 18
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "identity",
-        "signalScore": 5.2
       }
     ]
   }

@@ -24,7 +24,8 @@
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
-    "import:letterboxd": "node scripts/import-letterboxd-ratings.mjs"
+    "import:letterboxd": "node scripts/import-letterboxd-ratings.mjs",
+    "import:letterboxd:apply": "node scripts/apply-letterboxd-ratings.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
