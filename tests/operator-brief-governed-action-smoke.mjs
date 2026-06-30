@@ -46,7 +46,7 @@ if (actualDelta !== expectedDelta) {
   throw new Error(`delta mismatch: expected ${expectedDelta}, got ${actualDelta}`);
 }
 
-const expectedMode = action.delta >= action.threshold ? "rotate" : "hold";
+const expectedMode = action.delta >= action.threshold ? "rotate" : "continue";
 if (action.mode !== expectedMode) {
   throw new Error(`mode mismatch: expected ${expectedMode}, got ${action.mode}`);
 }

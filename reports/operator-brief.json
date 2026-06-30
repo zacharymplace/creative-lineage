@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T21:07:43.091Z",
+  "generatedAt": "2026-06-30T21:10:10.008Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-06-30T21:07:42.622Z",
+    "generatedAt": "2026-06-30T21:10:09.468Z",
     "counts": {
       "total": 8,
       "active": 8,
@@ -513,7 +513,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-06-30T21:07:42.774Z",
+    "generatedAt": "2026-06-30T21:10:09.669Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -621,7 +621,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-06-30T21:07:42.928Z",
+    "generatedAt": "2026-06-30T21:10:09.844Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
