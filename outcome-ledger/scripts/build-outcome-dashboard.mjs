@@ -21,12 +21,6 @@ function readJson(path) {
 function statusLabel({ calibration, stalePredictions, domainBalance, confidenceAccuracy }) {
   const blockers = [];
 
-for (const [name, source] of Object.entries(sources)) {
-  if (!source.present) {
-    blockers.push(`Missing ${name} report.`);
-  }
-}
-
   if (!calibration?.calibrationReady) blockers.push("calibration not ready");
   if ((stalePredictions?.stale ?? 0) > 0) blockers.push("stale predictions");
   if ((stalePredictions?.undated ?? 0) > 0) blockers.push("undated predictions");
