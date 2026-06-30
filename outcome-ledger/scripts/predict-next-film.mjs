@@ -17,6 +17,17 @@ if (!next) {
 const predictedRating = Math.min(5, Math.max(1, Math.round((next.priorityScore / 20) * 10) / 10));
 const predictedConfidence = Math.min(0.95, Math.max(0.1, Math.round((next.priorityScore / 100) * 100) / 100));
 
+const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.json")
+  ? JSON.parse(fs.readFileSync("outcome-ledger/reports/calibration-report.json", "utf8"))
+  : null;
+
+const calibrated = applyCalibration({
+  domain: "film",
+  predictedRating,
+  predictedConfidence,
+  calibration
+});
+
 const prediction = {
   id: `film:${next.filmId}:${new Date().toISOString()}`,
   domain: "film",
@@ -46,17 +57,6 @@ const prediction = {
   actualRating: null,
   outcomeAt: null
 };
-
-const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.json")
-  ? JSON.parse(fs.readFileSync("outcome-ledger/reports/calibration-report.json", "utf8"))
-  : null;
-
-const calibrated = applyCalibration({
-  domain: "film",
-  predictedRating: calibrated.predictedRating,
-  predictedConfidence: calibrated.predictedConfidence,
-  calibration
-});
 
 const predictions = JSON.parse(
   fs.readFileSync("outcome-ledger/data/predictions.json", "utf8")
