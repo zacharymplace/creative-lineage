@@ -59,7 +59,6 @@ const nextActions = blockers.length
 
 const report = {
   ok: true,
-  generatedAt: new Date().toISOString(),
   status: blockers.length === 0 ? "ready" : "attention",
   blockers,
   summary,
