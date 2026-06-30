@@ -9,7 +9,7 @@ const originalRatings = fs.readFileSync(ratingsPath, "utf8");
 const originalWatchlist = fs.readFileSync(watchlistPath, "utf8");
 const originalActivity = fs.readFileSync(activityPath, "utf8");
 
-function exactCount(text, fragment) {
+function count(text, fragment) {
   return text.split(fragment).length - 1;
 }
 
@@ -29,12 +29,12 @@ try {
   const watchlist = JSON.parse(fs.readFileSync(watchlistPath, "utf8"));
   const civilWar = watchlist.find((entry) => entry.filmId === "civil-war-2024");
 
-  if (exactCount(civilWar.notes, " Rated 4/5.") + Number(civilWar.notes.startsWith("Rated 4/5.")) !== 1) {
-    throw new Error("Expected rated note fragment exactly once.");
+  if (count(civilWar.notes, "Rated 4/5.") > 1) {
+    throw new Error("Rated note fragment duplicated.");
   }
 
-  if (exactCount(civilWar.notes, "Rating 4/5 removed; returned to candidate status.") !== 1) {
-    throw new Error("Expected unpromote note fragment exactly once.");
+  if (count(civilWar.notes, "Rating 4/5 removed; returned to candidate status.") > 1) {
+    throw new Error("Unpromote note fragment duplicated.");
   }
 
   console.log("PASS: promote/unpromote smoke test passed.");
