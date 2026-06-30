@@ -6,6 +6,18 @@
     "notes": "Strong Alex Garland / DNA Films / A24 lineage match. Rating 4/5 removed; returned to candidate status. Rating 4/5 removed; returned to candidate status. Rated 4/5."
   },
   {
+    "filmId": "first-reformed-2017",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake."
+  },
+  {
+    "filmId": "high-life-2018",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake."
+  },
+  {
     "filmId": "if-beale-street-could-talk-2018",
     "status": "candidate",
     "source": "Creative Lineage recommendation",
@@ -22,5 +34,11 @@
     "status": "candidate",
     "source": "Creative Lineage recommendation",
     "notes": "Strong Denis Villeneuve / Jóhann Jóhannsson signal."
+  },
+  {
+    "filmId": "under-the-skin-2013",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake."
   }
 ]

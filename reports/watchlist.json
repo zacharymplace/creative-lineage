@@ -24,6 +24,18 @@
     "tagScore": 7.6
   },
   {
+    "filmId": "first-reformed-2017",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake.",
+    "title": "First Reformed",
+    "year": 2017,
+    "confidence": "C",
+    "totalScore": 30,
+    "lineageScore": 28.2,
+    "tagScore": 3.6
+  },
+  {
     "filmId": "incendies-2010",
     "status": "candidate",
     "source": "Creative Lineage intake",
@@ -34,6 +46,30 @@
     "totalScore": 22.4,
     "lineageScore": 18,
     "tagScore": 8.8
+  },
+  {
+    "filmId": "high-life-2018",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake.",
+    "title": "High Life",
+    "year": 2018,
+    "confidence": "D",
+    "totalScore": 18.6,
+    "lineageScore": 13,
+    "tagScore": 11.2
+  },
+  {
+    "filmId": "under-the-skin-2013",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake.",
+    "title": "Under the Skin",
+    "year": 2013,
+    "confidence": "Low",
+    "totalScore": 7.6,
+    "lineageScore": 5,
+    "tagScore": 5.2
   },
   {
     "filmId": "civil-war-2024",

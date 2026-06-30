@@ -1,0 +1,13 @@
+{
+  "id": "high-life-2018",
+  "title": "High Life",
+  "year": 2018,
+  "productionCompanies": ["A24", "Wild Bunch", "Alcatraz Films", "Pandora Filmproduktion"],
+  "producers": ["Claudia Steffen", "Christoph Friedel", "Laurence Clerc", "Olivier Thery-Lapiney", "Klaudia Smieja", "Andrew Lauren", "D.J. Gugenheim"],
+  "directors": ["Claire Denis"],
+  "writers": ["Claire Denis", "Jean-Pol Fargeau", "Geoff Cox"],
+  "cinematographers": ["Yorick Le Saux"],
+  "editors": ["Nelly Quettier"],
+  "composers": ["Stuart A. Staples"],
+  "tags": ["sci-fi", "isolation", "body", "moral-ambiguity"]
+}
