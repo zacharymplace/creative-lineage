@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T05:47:04.052Z",
+  "inputs": {
+    "filmSignals": 0,
+    "filmQuestionnaireResponses": 2,
+    "musicSignals": 12,
+    "musicQuestionnaireResponses": 1
+  },
+  "creativeTraits": [
+    {
+      "trait": "auteur-led craft",
+      "score": 19.5
+    },
+    {
+      "trait": "emotional intimacy",
+      "score": 18.5
+    },
+    {
+      "trait": "replayable emotional worlds",
+      "score": 17.5
+    },
+    {
+      "trait": "atmosphere and texture",
+      "score": 17
+    }
+  ],
+  "highAffinityContributors": [
+    {
+      "source": "music",
+      "category": "songwriters",
+      "value": "Elliott Smith",
+      "score": 8
+    },
+    {
+      "source": "music",
+      "category": "songwriters",
+      "value": "Justin Vernon",
+      "score": 8
+    },
+    {
+      "source": "music",
+      "category": "songwriters",
+      "value": "Stuart Murdoch",
+      "score": 8
+    },
+    {
+      "source": "music",
+      "category": "producers",
+      "value": "Elliott Smith",
+      "score": 7
+    },
+    {
+      "source": "music",
+      "category": "producers",
+      "value": "Justin Vernon",
+      "score": 7
+    },
+    {
+      "source": "music",
+      "category": "producers",
+      "value": "Tony Doogan",
+      "score": 7
+    },
+    {
+      "source": "music",
+      "category": "songwriters",
+      "value": "Robin Pecknold",
+      "score": 6.4
+    }
+  ],
+  "highAffinityInstitutions": [],
+  "highAffinityModes": [
+    {
+      "source": "music",
+      "category": "genres",
+      "value": "indie-folk",
+      "score": 14
+    },
+    {
+      "source": "music",
+      "category": "moods",
+      "value": "melancholy",
+      "score": 12
+    },
+    {
+      "source": "music",
+      "category": "genres",
+      "value": "baroque-pop",
+      "score": 9
+    },
+    {
+      "source": "music",
+      "category": "moods",
+      "value": "intimate",
+      "score": 8
+    },
+    {
+      "source": "music",
+      "category": "moods",
+      "value": "warm",
+      "score": 7.2
+    }
+  ],
+  "crossMediaRead": {
+    "summary": "The current profile points toward intimate, emotionally controlled, craft-led work with strong atmosphere and repeatable emotional texture.",
+    "recommendedExploration": "Prioritize albums and films with strong writer/director or songwriter/producer authorship, sparse emotional worlds, and recognizable label/studio taste."
+  }
+}
