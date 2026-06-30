@@ -2,6 +2,33 @@
   {
     "category": "directors",
     "label": "Director",
+    "name": "Denis Villeneuve",
+    "score": 25.2,
+    "appearances": 3,
+    "films": [
+      "Arrival (2016)",
+      "Enemy (2013)",
+      "Sicario (2015)"
+    ]
+  },
+  {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "A24",
+    "score": 25,
+    "appearances": 6,
+    "films": [
+      "Civil War (2024)",
+      "First Reformed (2017)",
+      "High Life (2018)",
+      "Moonlight (2016)",
+      "Past Lives (2023)",
+      "The Zone of Interest (2023)"
+    ]
+  },
+  {
+    "category": "directors",
+    "label": "Director",
     "name": "Alex Garland",
     "score": 23.4,
     "appearances": 3,
@@ -48,30 +75,6 @@
     ]
   },
   {
-    "category": "directors",
-    "label": "Director",
-    "name": "Denis Villeneuve",
-    "score": 18,
-    "appearances": 2,
-    "films": [
-      "Arrival (2016)",
-      "Sicario (2015)"
-    ]
-  },
-  {
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "name": "A24",
-    "score": 17,
-    "appearances": 4,
-    "films": [
-      "Civil War (2024)",
-      "First Reformed (2017)",
-      "Moonlight (2016)",
-      "Past Lives (2023)"
-    ]
-  },
-  {
     "category": "cinematographers",
     "label": "Cinematographer",
     "name": "Rob Hardy",
@@ -81,6 +84,17 @@
       "Annihilation (2018)",
       "Civil War (2024)",
       "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "directors",
+    "label": "Director",
+    "name": "Jonathan Glazer",
+    "score": 14.4,
+    "appearances": 2,
+    "films": [
+      "The Zone of Interest (2023)",
+      "Under the Skin (2013)"
     ]
   },
   {
@@ -108,6 +122,18 @@
     ]
   },
   {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "Film4",
+    "score": 13,
+    "appearances": 3,
+    "films": [
+      "Ex Machina (2014)",
+      "The Zone of Interest (2023)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
     "category": "composers",
     "label": "Composer",
     "name": "Geoff Barrow",
@@ -117,6 +143,31 @@
       "Annihilation (2018)",
       "Civil War (2024)",
       "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Jonathan Glazer",
+    "score": 12.8,
+    "appearances": 2,
+    "films": [
+      "The Zone of Interest (2023)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "moral-ambiguity",
+    "score": 12.600000000000001,
+    "appearances": 5,
+    "films": [
+      "Civil War (2024)",
+      "First Reformed (2017)",
+      "High Life (2018)",
+      "Sicario (2015)",
+      "The Zone of Interest (2023)"
     ]
   },
   {
@@ -142,6 +193,43 @@
     ]
   },
   {
+    "category": "producers",
+    "label": "Producer",
+    "name": "James Wilson",
+    "score": 11.200000000000001,
+    "appearances": 2,
+    "films": [
+      "The Zone of Interest (2023)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "sci-fi",
+    "score": 10.8,
+    "appearances": 4,
+    "films": [
+      "Annihilation (2018)",
+      "Arrival (2016)",
+      "Ex Machina (2014)",
+      "High Life (2018)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "identity",
+    "score": 10.200000000000001,
+    "appearances": 4,
+    "films": [
+      "Annihilation (2018)",
+      "Enemy (2013)",
+      "Moonlight (2016)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
     "category": "editors",
     "label": "Editor",
     "name": "Joe Walker",
@@ -164,17 +252,6 @@
     ]
   },
   {
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "name": "Film4",
-    "score": 9,
-    "appearances": 2,
-    "films": [
-      "Ex Machina (2014)",
-      "Under the Skin (2013)"
-    ]
-  },
-  {
     "category": "directors",
     "label": "Director",
     "name": "Barry Jenkins",
@@ -182,18 +259,6 @@
     "appearances": 1,
     "films": [
       "Moonlight (2016)"
-    ]
-  },
-  {
-    "category": "tags",
-    "label": "Taste Tag",
-    "name": "sci-fi",
-    "score": 8.4,
-    "appearances": 3,
-    "films": [
-      "Annihilation (2018)",
-      "Arrival (2016)",
-      "Ex Machina (2014)"
     ]
   },
   {
@@ -205,6 +270,28 @@
     "films": [
       "First Reformed (2017)",
       "Past Lives (2023)"
+    ]
+  },
+  {
+    "category": "composers",
+    "label": "Composer",
+    "name": "Mica Levi",
+    "score": 8,
+    "appearances": 2,
+    "films": [
+      "The Zone of Interest (2023)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "editors",
+    "label": "Editor",
+    "name": "Paul Watts",
+    "score": 8,
+    "appearances": 2,
+    "films": [
+      "The Zone of Interest (2023)",
+      "Under the Skin (2013)"
     ]
   },
   {
@@ -260,25 +347,24 @@
   {
     "category": "tags",
     "label": "Taste Tag",
-    "name": "identity",
-    "score": 7.800000000000001,
+    "name": "horror",
+    "score": 7.200000000000001,
     "appearances": 3,
     "films": [
       "Annihilation (2018)",
-      "Moonlight (2016)",
+      "The Zone of Interest (2023)",
       "Under the Skin (2013)"
     ]
   },
   {
     "category": "tags",
     "label": "Taste Tag",
-    "name": "moral-ambiguity",
-    "score": 7.800000000000001,
-    "appearances": 3,
+    "name": "isolation",
+    "score": 5.4,
+    "appearances": 2,
     "films": [
-      "Civil War (2024)",
-      "First Reformed (2017)",
-      "Sicario (2015)"
+      "Ex Machina (2014)",
+      "High Life (2018)"
     ]
   },
   {
@@ -295,11 +381,11 @@
   {
     "category": "tags",
     "label": "Taste Tag",
-    "name": "horror",
+    "name": "formalism",
     "score": 4.800000000000001,
     "appearances": 2,
     "films": [
-      "Annihilation (2018)",
+      "The Zone of Interest (2023)",
       "Under the Skin (2013)"
     ]
   }

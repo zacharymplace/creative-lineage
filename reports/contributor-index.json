@@ -5,9 +5,9 @@
     "category": "productionCompanies",
     "label": "Production Company",
     "filmCount": 6,
-    "ratedFilmCount": 4,
-    "averageRating": 4.3,
-    "ratedScoreTotal": 17,
+    "ratedFilmCount": 6,
+    "averageRating": 4.2,
+    "ratedScoreTotal": 25,
     "films": [
       {
         "id": "moonlight-2016",
@@ -25,7 +25,7 @@
         "id": "high-life-2018",
         "title": "High Life",
         "year": 2018,
-        "rating": null
+        "rating": 4
       },
       {
         "id": "past-lives-2023",
@@ -37,13 +37,55 @@
         "id": "the-zone-of-interest-2023",
         "title": "The Zone of Interest",
         "year": 2023,
-        "rating": null
+        "rating": 4
       },
       {
         "id": "civil-war-2024",
         "title": "Civil War",
         "year": 2024,
         "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "directors:Denis Villeneuve",
+    "name": "Denis Villeneuve",
+    "category": "directors",
+    "label": "Director",
+    "filmCount": 5,
+    "ratedFilmCount": 3,
+    "averageRating": 4.7,
+    "ratedScoreTotal": 14,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      },
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": null
+      },
+      {
+        "id": "sicario-2015",
+        "title": "Sicario",
+        "year": 2015,
+        "rating": 5
+      },
+      {
+        "id": "arrival-2016",
+        "title": "Arrival",
+        "year": 2016,
+        "rating": 5
       }
     ]
   },
@@ -228,6 +270,36 @@
     ]
   },
   {
+    "id": "productionCompanies:Film4",
+    "name": "Film4",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 3,
+    "ratedFilmCount": 3,
+    "averageRating": 4.3,
+    "ratedScoreTotal": 13,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "ex-machina-2014",
+        "title": "Ex Machina",
+        "year": 2014,
+        "rating": 5
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "composers:Geoff Barrow",
     "name": "Geoff Barrow",
     "category": "composers",
@@ -288,48 +360,6 @@
     ]
   },
   {
-    "id": "directors:Denis Villeneuve",
-    "name": "Denis Villeneuve",
-    "category": "directors",
-    "label": "Director",
-    "filmCount": 5,
-    "ratedFilmCount": 2,
-    "averageRating": 5,
-    "ratedScoreTotal": 10,
-    "films": [
-      {
-        "id": "incendies-2010",
-        "title": "Incendies",
-        "year": 2010,
-        "rating": null
-      },
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "sicario-2015",
-        "title": "Sicario",
-        "year": 2015,
-        "rating": 5
-      },
-      {
-        "id": "arrival-2016",
-        "title": "Arrival",
-        "year": 2016,
-        "rating": 5
-      }
-    ]
-  },
-  {
     "id": "composers:Jóhann Jóhannsson",
     "name": "Jóhann Jóhannsson",
     "category": "composers",
@@ -356,36 +386,6 @@
         "title": "Arrival",
         "year": 2016,
         "rating": 5
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Film4",
-    "name": "Film4",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 3,
-    "ratedFilmCount": 2,
-    "averageRating": 4.5,
-    "ratedScoreTotal": 9,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": 4
-      },
-      {
-        "id": "ex-machina-2014",
-        "title": "Ex Machina",
-        "year": 2014,
-        "rating": 5
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
       }
     ]
   },
@@ -462,6 +462,78 @@
     ]
   },
   {
+    "id": "producers:James Wilson",
+    "name": "James Wilson",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "directors:Jonathan Glazer",
+    "name": "Jonathan Glazer",
+    "category": "directors",
+    "label": "Director",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Jonathan Glazer",
+    "name": "Jonathan Glazer",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "productionCompanies:Killer Films",
     "name": "Killer Films",
     "category": "productionCompanies",
@@ -480,6 +552,54 @@
       {
         "id": "past-lives-2023",
         "title": "Past Lives",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "composers:Mica Levi",
+    "name": "Mica Levi",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "editors:Paul Watts",
+    "name": "Paul Watts",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
         "year": 2023,
         "rating": 4
       }
@@ -746,126 +866,6 @@
         "title": "Sicario",
         "year": 2015,
         "rating": 5
-      }
-    ]
-  },
-  {
-    "id": "producers:James Wilson",
-    "name": "James Wilson",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 4,
-    "ratedScoreTotal": 4,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": 4
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "directors:Jonathan Glazer",
-    "name": "Jonathan Glazer",
-    "category": "directors",
-    "label": "Director",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 4,
-    "ratedScoreTotal": 4,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": 4
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Jonathan Glazer",
-    "name": "Jonathan Glazer",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 4,
-    "ratedScoreTotal": 4,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": 4
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Mica Levi",
-    "name": "Mica Levi",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 4,
-    "ratedScoreTotal": 4,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": 4
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Paul Watts",
-    "name": "Paul Watts",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 4,
-    "ratedScoreTotal": 4,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": 4
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
       }
     ]
   },
@@ -1212,6 +1212,42 @@
     ]
   },
   {
+    "id": "productionCompanies:Access Entertainment",
+    "name": "Access Entertainment",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Alcatraz Films",
+    "name": "Alcatraz Films",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "cinematographers:Alexander Dynan",
     "name": "Alexander Dynan",
     "category": "cinematographers",
@@ -1225,6 +1261,24 @@
         "id": "first-reformed-2017",
         "title": "First Reformed",
         "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Andrew Lauren",
+    "name": "Andrew Lauren",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -1338,6 +1392,24 @@
     ]
   },
   {
+    "id": "producers:Christoph Friedel",
+    "name": "Christoph Friedel",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "composers:Christopher Bear",
     "name": "Christopher Bear",
     "category": "composers",
@@ -1369,6 +1441,78 @@
         "id": "past-lives-2023",
         "title": "Past Lives",
         "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "directors:Claire Denis",
+    "name": "Claire Denis",
+    "category": "directors",
+    "label": "Director",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Claire Denis",
+    "name": "Claire Denis",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Claudia Steffen",
+    "name": "Claudia Steffen",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:D.J. Gugenheim",
+    "name": "D.J. Gugenheim",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -1410,6 +1554,24 @@
     ]
   },
   {
+    "id": "composers:Danny Bensi",
+    "name": "Danny Bensi",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Deepak Sikka",
     "name": "Deepak Sikka",
     "category": "producers",
@@ -1446,6 +1608,24 @@
     ]
   },
   {
+    "id": "producers:Ewa Puszczyńska",
+    "name": "Ewa Puszczyńska",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Frank Murray",
     "name": "Frank Murray",
     "category": "producers",
@@ -1477,6 +1657,24 @@
         "id": "first-reformed-2017",
         "title": "First Reformed",
         "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Geoff Cox",
+    "name": "Geoff Cox",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -1554,6 +1752,42 @@
     ]
   },
   {
+    "id": "writers:Javier Gullón",
+    "name": "Javier Gullón",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Jean-Pol Fargeau",
+    "name": "Jean-Pol Fargeau",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "writers:Jeff VanderMeer",
     "name": "Jeff VanderMeer",
     "category": "writers",
@@ -1567,6 +1801,24 @@
         "id": "annihilation-2018",
         "title": "Annihilation",
         "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:José Saramago",
+    "name": "José Saramago",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
         "rating": 4
       }
     ]
@@ -1590,6 +1842,96 @@
     ]
   },
   {
+    "id": "producers:Klaudia Smieja",
+    "name": "Klaudia Smieja",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Laurence Clerc",
+    "name": "Laurence Clerc",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "cinematographers:Łukasz Żal",
+    "name": "Łukasz Żal",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Martin Amis",
+    "name": "Martin Amis",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "editors:Matthew Hannam",
+    "name": "Matthew Hannam",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "writers:Michel Faber",
     "name": "Michel Faber",
     "category": "writers",
@@ -1603,6 +1945,42 @@
         "id": "under-the-skin-2013",
         "title": "Under the Skin",
         "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Miguel A. Faura",
+    "name": "Miguel A. Faura",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "editors:Nelly Quettier",
+    "name": "Nelly Quettier",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -1626,6 +2004,60 @@
     ]
   },
   {
+    "id": "cinematographers:Nicolas Bolduc",
+    "name": "Nicolas Bolduc",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Niv Fichman",
+    "name": "Niv Fichman",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Olivier Thery-Lapiney",
+    "name": "Olivier Thery-Lapiney",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Pamela Koffler",
     "name": "Pamela Koffler",
     "category": "producers",
@@ -1639,6 +2071,24 @@
         "id": "past-lives-2023",
         "title": "Past Lives",
         "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Pandora Filmproduktion",
+    "name": "Pandora Filmproduktion",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -1675,6 +2125,60 @@
         "id": "first-reformed-2017",
         "title": "First Reformed",
         "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Rhombus Media",
+    "name": "Rhombus Media",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Roxbury Pictures",
+    "name": "Roxbury Pictures",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "composers:Saunder Jurriaans",
+    "name": "Saunder Jurriaans",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "enemy-2013",
+        "title": "Enemy",
+        "year": 2013,
         "rating": 4
       }
     ]
@@ -1752,6 +2256,24 @@
     ]
   },
   {
+    "id": "composers:Stuart A. Staples",
+    "name": "Stuart A. Staples",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "writers:Walter Campbell",
     "name": "Walter Campbell",
     "category": "writers",
@@ -1765,6 +2287,42 @@
         "id": "under-the-skin-2013",
         "title": "Under the Skin",
         "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Wild Bunch",
+    "name": "Wild Bunch",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "cinematographers:Yorick Le Saux",
+    "name": "Yorick Le Saux",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "high-life-2018",
+        "title": "High Life",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -1806,24 +2364,6 @@
     ]
   },
   {
-    "id": "productionCompanies:Access Entertainment",
-    "name": "Access Entertainment",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "producers:Adam Kolbrenner",
     "name": "Adam Kolbrenner",
     "category": "producers",
@@ -1837,24 +2377,6 @@
         "id": "prisoners-2013",
         "title": "Prisoners",
         "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Alcatraz Films",
-    "name": "Alcatraz Films",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
         "rating": null
       }
     ]
@@ -1914,24 +2436,6 @@
     ]
   },
   {
-    "id": "producers:Andrew Lauren",
-    "name": "Andrew Lauren",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "productionCompanies:Annapurna Pictures",
     "name": "Annapurna Pictures",
     "category": "productionCompanies",
@@ -1986,114 +2490,6 @@
     ]
   },
   {
-    "id": "producers:Christoph Friedel",
-    "name": "Christoph Friedel",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "directors:Claire Denis",
-    "name": "Claire Denis",
-    "category": "directors",
-    "label": "Director",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Claire Denis",
-    "name": "Claire Denis",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Claudia Steffen",
-    "name": "Claudia Steffen",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:D.J. Gugenheim",
-    "name": "D.J. Gugenheim",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Danny Bensi",
-    "name": "Danny Bensi",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "writers:Denis Villeneuve",
     "name": "Denis Villeneuve",
     "category": "writers",
@@ -2112,24 +2508,6 @@
     ]
   },
   {
-    "id": "producers:Ewa Puszczyńska",
-    "name": "Ewa Puszczyńska",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "editors:Gary D. Roach",
     "name": "Gary D. Roach",
     "category": "editors",
@@ -2143,24 +2521,6 @@
         "id": "prisoners-2013",
         "title": "Prisoners",
         "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Geoff Cox",
-    "name": "Geoff Cox",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
         "rating": null
       }
     ]
@@ -2202,42 +2562,6 @@
     ]
   },
   {
-    "id": "writers:Javier Gullón",
-    "name": "Javier Gullón",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Jean-Pol Fargeau",
-    "name": "Jean-Pol Fargeau",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "editors:Joel Cox",
     "name": "Joel Cox",
     "category": "editors",
@@ -2250,24 +2574,6 @@
       {
         "id": "prisoners-2013",
         "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:José Saramago",
-    "name": "José Saramago",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
         "year": 2013,
         "rating": null
       }
@@ -2310,42 +2616,6 @@
     ]
   },
   {
-    "id": "producers:Klaudia Smieja",
-    "name": "Klaudia Smieja",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Laurence Clerc",
-    "name": "Laurence Clerc",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "producers:Luc Déry",
     "name": "Luc Déry",
     "category": "producers",
@@ -2359,60 +2629,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "cinematographers:Łukasz Żal",
-    "name": "Łukasz Żal",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Martin Amis",
-    "name": "Martin Amis",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Matthew Hannam",
-    "name": "Matthew Hannam",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
         "rating": null
       }
     ]
@@ -2436,24 +2652,6 @@
     ]
   },
   {
-    "id": "producers:Miguel A. Faura",
-    "name": "Miguel A. Faura",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "editors:Monique Dartonne",
     "name": "Monique Dartonne",
     "category": "editors",
@@ -2467,168 +2665,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Nelly Quettier",
-    "name": "Nelly Quettier",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "cinematographers:Nicolas Bolduc",
-    "name": "Nicolas Bolduc",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Niv Fichman",
-    "name": "Niv Fichman",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Olivier Thery-Lapiney",
-    "name": "Olivier Thery-Lapiney",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Pandora Filmproduktion",
-    "name": "Pandora Filmproduktion",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Rhombus Media",
-    "name": "Rhombus Media",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Roxbury Pictures",
-    "name": "Roxbury Pictures",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Saunder Jurriaans",
-    "name": "Saunder Jurriaans",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "enemy-2013",
-        "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Stuart A. Staples",
-    "name": "Stuart A. Staples",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
         "rating": null
       }
     ]
@@ -2683,42 +2719,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Wild Bunch",
-    "name": "Wild Bunch",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "cinematographers:Yorick Le Saux",
-    "name": "Yorick Le Saux",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "high-life-2018",
-        "title": "High Life",
-        "year": 2018,
         "rating": null
       }
     ]

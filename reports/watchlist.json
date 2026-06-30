@@ -19,21 +19,9 @@
     "title": "Prisoners",
     "year": 2013,
     "confidence": "C",
-    "totalScore": 38.6,
-    "lineageScore": 34,
-    "tagScore": 9.2
-  },
-  {
-    "filmId": "high-life-2018",
-    "status": "candidate",
-    "source": "Creative Lineage intake",
-    "notes": "Added through candidate intake.",
-    "title": "High Life",
-    "year": 2018,
-    "confidence": "D",
-    "totalScore": 23.4,
-    "lineageScore": 17,
-    "tagScore": 12.8
+    "totalScore": 47.4,
+    "lineageScore": 41.2,
+    "tagScore": 12.4
   },
   {
     "filmId": "incendies-2010",
@@ -43,9 +31,9 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 23.2,
-    "lineageScore": 18,
-    "tagScore": 10.4
+    "totalScore": 32,
+    "lineageScore": 25.2,
+    "tagScore": 13.6
   },
   {
     "filmId": "civil-war-2024",
@@ -66,6 +54,18 @@
     "notes": "Added through candidate intake. Rated 4/5.",
     "title": "First Reformed",
     "year": 2017,
+    "confidence": "unscored",
+    "totalScore": 0,
+    "lineageScore": 0,
+    "tagScore": 0
+  },
+  {
+    "filmId": "high-life-2018",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake.",
+    "title": "High Life",
+    "year": 2018,
     "confidence": "unscored",
     "totalScore": 0,
     "lineageScore": 0,

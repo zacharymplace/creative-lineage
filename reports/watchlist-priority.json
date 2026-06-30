@@ -25,15 +25,15 @@
     "title": "Prisoners",
     "year": 2013,
     "confidence": "C",
-    "totalScore": 38.6,
-    "lineageScore": 34,
-    "tagScore": 9.2,
+    "totalScore": 47.4,
+    "lineageScore": 41.2,
+    "tagScore": 12.4,
     "strongestSignal": {
       "name": "Denis Villeneuve",
       "role": "Director",
-      "score": 18
+      "score": 25.2
     },
-    "priorityScore": 56.6
+    "priorityScore": 72.6
   },
   {
     "filmId": "incendies-2010",
@@ -43,15 +43,15 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 23.2,
-    "lineageScore": 18,
-    "tagScore": 10.4,
+    "totalScore": 32,
+    "lineageScore": 25.2,
+    "tagScore": 13.6,
     "strongestSignal": {
       "name": "Denis Villeneuve",
       "role": "Director",
-      "score": 18
+      "score": 25.2
     },
-    "priorityScore": 41.2
+    "priorityScore": 57.2
   },
   {
     "filmId": "high-life-2018",
@@ -60,15 +60,15 @@
     "notes": "Added through candidate intake.",
     "title": "High Life",
     "year": 2018,
-    "confidence": "D",
-    "totalScore": 23.4,
-    "lineageScore": 17,
-    "tagScore": 12.8,
+    "confidence": "unscored",
+    "totalScore": 0,
+    "lineageScore": 0,
+    "tagScore": 0,
     "strongestSignal": {
       "name": "A24",
       "role": "Production Company",
-      "score": 17
+      "score": 25
     },
-    "priorityScore": 40.4
+    "priorityScore": 25
   }
 ]
