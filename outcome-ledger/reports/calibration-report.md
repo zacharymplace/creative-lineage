@@ -1,6 +1,6 @@
 # Outcome Calibration Report
 
-- Resolved outcomes: **5**
+- Resolved outcomes: **6**
 - Calibration ready: **yes**
 
 ## Overall
@@ -16,7 +16,7 @@
 
 ### book
 
-- Resolved: **2**
+- Resolved: **3**
 - Mean error: **0.3**
 - Mean bias: **0.3**
 - Bias direction: **underpredicting**

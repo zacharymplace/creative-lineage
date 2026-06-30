@@ -1,22 +1,24 @@
 {
   "ok": true,
-  "status": "ready",
-  "blockers": [],
+  "status": "attention",
+  "blockers": [
+    "domain imbalance"
+  ],
   "summary": {
     "predictions": 9,
-    "resolved": 5,
-    "unresolved": 4,
+    "resolved": 6,
+    "unresolved": 3,
     "calibrationReady": true,
     "stale": 0,
     "undated": 0,
-    "domainWarnings": 0,
+    "domainWarnings": 1,
     "confidenceWarnings": 0,
     "highConfidenceWrong": 0,
-    "attributedSignals": 12,
-    "adaptiveSignals": 12
+    "attributedSignals": 15,
+    "adaptiveSignals": 15
   },
   "nextActions": [
-    "Continue resolving the oldest unresolved outcome and keep calibration fresh."
+    "Restore missing source reports before trusting the dashboard."
   ],
   "sources": {
     "outcome": {

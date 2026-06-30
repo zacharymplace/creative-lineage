@@ -1,31 +1,31 @@
 # Outcome Dashboard Index
 
-- Status: **ready**
+- Status: **attention**
 - Predictions: **9**
-- Resolved: **5**
-- Unresolved: **4**
+- Resolved: **6**
+- Unresolved: **3**
 - Calibration ready: **yes**
 
 ## Health
 
 - Stale predictions: **0**
 - Undated predictions: **0**
-- Domain warnings: **0**
+- Domain warnings: **1**
 - Confidence warnings: **0**
 - High-confidence misses: **0**
 
 ## Signal system
 
-- Attributed signals: **12**
-- Adaptive weighted signals: **12**
+- Attributed signals: **15**
+- Adaptive weighted signals: **15**
 
 ## Blockers
 
-- None.
+- domain imbalance
 
 ## Next actions
 
-- Continue resolving the oldest unresolved outcome and keep calibration fresh.
+- Restore missing source reports before trusting the dashboard.
 
 ## Source reports
 

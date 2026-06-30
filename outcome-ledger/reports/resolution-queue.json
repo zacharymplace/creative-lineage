@@ -1,16 +1,7 @@
 {
   "ok": true,
-  "unresolved": 4,
+  "unresolved": 3,
   "candidates": [
-    {
-      "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
-      "title": "Outline",
-      "domain": "book",
-      "confidence": 0.66,
-      "ageDays": 0,
-      "score": 66,
-      "reason": "age 0d, confidence 0.66"
-    },
     {
       "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
       "title": "Titanic Rising",
@@ -40,12 +31,12 @@
     }
   ],
   "next": {
-    "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
-    "title": "Outline",
-    "domain": "book",
-    "confidence": 0.66,
+    "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
+    "title": "Titanic Rising",
+    "domain": "music",
+    "confidence": 0.5,
     "ageDays": 0,
-    "score": 66,
-    "reason": "age 0d, confidence 0.66"
+    "score": 50,
+    "reason": "age 0d, confidence 0.5"
   }
 }
