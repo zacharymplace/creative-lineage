@@ -1,56 +1,54 @@
 {
   "ok": true,
-  "predictions": 5,
+  "predictions": 8,
   "resolved": 1,
-  "unresolved": 4,
+  "unresolved": 7,
   "meanError": 0.5,
   "latestPrediction": {
-    "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
-    "domain": "book",
-    "itemId": "outline-2014",
-    "title": "Outline",
-    "year": 2014,
-    "predictedRating": 3.6,
-    "predictedConfidence": 0.66,
-    "confidence": "B",
-    "score": 61,
+    "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
+    "domain": "music",
+    "itemId": "titanic-rising-2019",
+    "title": "Titanic Rising",
+    "year": 2019,
+    "artists": [
+      "Weyes Blood"
+    ],
+    "predictedRating": 3.1,
+    "predictedConfidence": 0.5,
+    "confidence": "C",
+    "score": 25,
     "strongestSignal": {
-      "category": "genres",
-      "value": "literary-fiction",
-      "signalScore": 19
+      "category": "moods",
+      "value": "melancholy",
+      "signalScore": 12
     },
     "reasoning": [
       {
-        "category": "genres",
-        "value": "literary-fiction",
-        "signalScore": 19
-      },
-      {
-        "category": "modes",
-        "value": "restrained",
-        "signalScore": 15
-      },
-      {
-        "category": "themes",
-        "value": "identity",
+        "category": "moods",
+        "value": "melancholy",
         "signalScore": 12
       },
       {
-        "category": "publishers",
-        "value": "Faber and Faber",
-        "signalScore": 10
+        "category": "genres",
+        "value": "baroque-pop",
+        "signalScore": 9
       },
       {
-        "category": "modes",
-        "value": "interior",
-        "signalScore": 5
+        "category": "labels",
+        "value": "Sub Pop",
+        "signalScore": 4
       }
     ],
-    "predictedAt": "2026-06-30T08:20:48.203Z",
+    "predictedAt": "2026-06-30T08:40:33.724Z",
+    "adaptiveWeightsApplied": {
+      "matchedSignals": 0,
+      "ratingAdjustment": 0,
+      "confidenceAdjustment": 0
+    },
     "calibrationApplied": {
-      "domain": "book",
-      "ratingAdjustment": 0.5,
-      "confidenceAdjustment": 0.05
+      "domain": "music",
+      "ratingAdjustment": 0,
+      "confidenceAdjustment": 0
     },
     "selection": {
       "skipped": 1,

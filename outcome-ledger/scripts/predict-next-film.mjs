@@ -28,8 +28,8 @@ const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.jso
   : null;
 
 const weighted = applyAdaptiveWeights({
-  predictedRating: weighted.predictedRating,
-  predictedConfidence: weighted.predictedConfidence,
+  predictedRating,
+  predictedConfidence,
   reasoning: [
     next.strongestSignal,
     {
@@ -48,8 +48,8 @@ const weighted = applyAdaptiveWeights({
 
 const calibrated = applyCalibration({
   domain: "film",
-  predictedRating: weighted.predictedRating,
-  predictedConfidence: weighted.predictedConfidence,
+  predictedRating,
+  predictedConfidence,
   calibration
 });
 
@@ -59,8 +59,8 @@ const prediction = {
   itemId: next.filmId,
   title: next.title,
   year: next.year,
-  predictedRating: calibrated.predictedRating: weighted.predictedRating,
-  predictedConfidence: calibrated.predictedConfidence: weighted.predictedConfidence,
+  predictedRating: calibrated.predictedRating,
+  predictedConfidence: calibrated.predictedConfidence,
   confidence: next.confidence,
   score: next.priorityScore,
   strongestSignal: next.strongestSignal ?? null,

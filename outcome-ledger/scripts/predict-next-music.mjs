@@ -28,16 +28,16 @@ const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.jso
   : null;
 
 const weighted = applyAdaptiveWeights({
-  predictedRating: weighted.predictedRating,
-  predictedConfidence: weighted.predictedConfidence,
+  predictedRating,
+  predictedConfidence,
   reasoning: next.reasons.slice(0, 5),
   adaptiveWeights
 });
 
 const calibrated = applyCalibration({
   domain: "music",
-  predictedRating: weighted.predictedRating,
-  predictedConfidence: weighted.predictedConfidence,
+  predictedRating,
+  predictedConfidence,
   calibration
 });
 
@@ -48,8 +48,8 @@ const prediction = {
   title: next.title,
   year: next.year,
   artists: next.artists,
-  predictedRating: calibrated.predictedRating: weighted.predictedRating,
-  predictedConfidence: calibrated.predictedConfidence: weighted.predictedConfidence,
+  predictedRating: calibrated.predictedRating,
+  predictedConfidence: calibrated.predictedConfidence,
   confidence: next.confidence,
   score: next.score,
   strongestSignal: next.reasons[0] ?? null,

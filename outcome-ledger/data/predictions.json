@@ -227,5 +227,168 @@
     },
     "actualRating": null,
     "outcomeAt": null
+  },
+  {
+    "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+    "domain": "book",
+    "itemId": "the-road-2006",
+    "title": "The Road",
+    "year": 2006,
+    "predictedRating": 2.6,
+    "predictedConfidence": 0.47,
+    "confidence": "B",
+    "score": 41.6,
+    "strongestSignal": {
+      "category": "genres",
+      "value": "literary-fiction",
+      "signalScore": 19
+    },
+    "reasoning": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "publishers",
+        "value": "Knopf",
+        "signalScore": 9
+      },
+      {
+        "category": "themes",
+        "value": "survival",
+        "signalScore": 4.8
+      },
+      {
+        "category": "themes",
+        "value": "collapse",
+        "signalScore": 4.8
+      },
+      {
+        "category": "genres",
+        "value": "post-apocalyptic-fiction",
+        "signalScore": 4
+      }
+    ],
+    "predictedAt": "2026-06-30T08:40:32.791Z",
+    "adaptiveWeightsApplied": {
+      "matchedSignals": 2,
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.01
+    },
+    "calibrationApplied": {
+      "domain": "book",
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.05
+    },
+    "selection": {
+      "skipped": 2,
+      "reason": "Skipped 2 candidate(s) with unresolved predictions."
+    },
+    "actualRating": null,
+    "outcomeAt": null
+  },
+  {
+    "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+    "domain": "film",
+    "itemId": "prisoners-2013",
+    "title": "Prisoners",
+    "year": 2013,
+    "predictedRating": 3.8,
+    "predictedConfidence": 0.75,
+    "confidence": "C",
+    "score": 75.4,
+    "strongestSignal": {
+      "name": "Denis Villeneuve",
+      "role": "Director",
+      "score": 25.2
+    },
+    "reasoning": [
+      {
+        "name": "Denis Villeneuve",
+        "role": "Director",
+        "score": 25.2
+      },
+      {
+        "category": "lineageScore",
+        "value": "lineage",
+        "signalScore": 41.2
+      },
+      {
+        "category": "tagScore",
+        "value": "tags",
+        "signalScore": 12.4
+      }
+    ],
+    "predictedAt": "2026-06-30T08:40:33.006Z",
+    "adaptiveWeightsApplied": {
+      "matchedSignals": 0,
+      "ratingAdjustment": 0,
+      "confidenceAdjustment": 0
+    },
+    "calibrationApplied": {
+      "domain": "film",
+      "ratingAdjustment": 0,
+      "confidenceAdjustment": 0
+    },
+    "selection": {
+      "skipped": 1,
+      "reason": "Skipped 1 candidate(s) with unresolved predictions."
+    },
+    "actualRating": null,
+    "outcomeAt": null
+  },
+  {
+    "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
+    "domain": "music",
+    "itemId": "titanic-rising-2019",
+    "title": "Titanic Rising",
+    "year": 2019,
+    "artists": [
+      "Weyes Blood"
+    ],
+    "predictedRating": 3.1,
+    "predictedConfidence": 0.5,
+    "confidence": "C",
+    "score": 25,
+    "strongestSignal": {
+      "category": "moods",
+      "value": "melancholy",
+      "signalScore": 12
+    },
+    "reasoning": [
+      {
+        "category": "moods",
+        "value": "melancholy",
+        "signalScore": 12
+      },
+      {
+        "category": "genres",
+        "value": "baroque-pop",
+        "signalScore": 9
+      },
+      {
+        "category": "labels",
+        "value": "Sub Pop",
+        "signalScore": 4
+      }
+    ],
+    "predictedAt": "2026-06-30T08:40:33.724Z",
+    "adaptiveWeightsApplied": {
+      "matchedSignals": 0,
+      "ratingAdjustment": 0,
+      "confidenceAdjustment": 0
+    },
+    "calibrationApplied": {
+      "domain": "music",
+      "ratingAdjustment": 0,
+      "confidenceAdjustment": 0
+    },
+    "selection": {
+      "skipped": 1,
+      "reason": "Skipped 1 candidate(s) with unresolved predictions."
+    },
+    "actualRating": null,
+    "outcomeAt": null
   }
 ]

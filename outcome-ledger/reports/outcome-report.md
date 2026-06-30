@@ -1,16 +1,16 @@
 # Outcome Ledger Report
 
-- Predictions: **5**
+- Predictions: **8**
 - Resolved: **1**
-- Unresolved: **4**
+- Unresolved: **7**
 - Mean prediction error: **0.5**
 
 ## Latest prediction
 
-- Domain: **book**
-- Item: **Outline (2014)**
-- Predicted rating: **3.6/5**
-- Predicted confidence: **0.66**
+- Domain: **music**
+- Item: **Titanic Rising (2019)**
+- Predicted rating: **3.1/5**
+- Predicted confidence: **0.5**
 - Actual rating: **unresolved**
 
 ## Resolved predictions
