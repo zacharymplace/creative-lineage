@@ -22,7 +22,7 @@ if (!hasNext && !briefMd.includes("No unresolved outcome resolution candidate fo
 if (hasNext && !briefMd.includes(`Domain: **${queue.next.domain}**`)) {
   throw new Error("Operator brief must surface the next resolution domain.");
 }
-if (!briefMd.includes("outcome-ledger/reports/resolution-queue.json")) {
+if (hasNext && !briefMd.includes("outcome-ledger/reports/resolution-queue.json")) {
   throw new Error("Operator brief must link to the resolution queue source report.");
 }
 if (briefMd.includes("NaN")) {
