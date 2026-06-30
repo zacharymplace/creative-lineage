@@ -3,12 +3,13 @@ import fs from "node:fs";
 
 function appendUniqueNote(notes, fragment) {
   const current = notes ?? "";
+  const cleaned = current
+    .split(fragment)
+    .join("")
+    .replace(/\s+/g, " ")
+    .trim();
 
-  if (current.includes(fragment)) {
-    return current;
-  }
-
-  return `${current} ${fragment}`.trim();
+  return `${cleaned} ${fragment}`.trim();
 }
 
 const filmId = process.argv[2];
