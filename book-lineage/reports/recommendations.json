@@ -1,0 +1,135 @@
+[
+  {
+    "bookId": "a-visit-from-the-goon-squad-2010",
+    "title": "A Visit from the Goon Squad",
+    "year": 2010,
+    "authors": [
+      "Jennifer Egan"
+    ],
+    "score": 70.8,
+    "confidence": "B",
+    "reasons": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "themes",
+        "value": "memory",
+        "signalScore": 16.8
+      },
+      {
+        "category": "modes",
+        "value": "melancholy",
+        "signalScore": 14
+      },
+      {
+        "category": "themes",
+        "value": "identity",
+        "signalScore": 12
+      },
+      {
+        "category": "publishers",
+        "value": "Knopf",
+        "signalScore": 9
+      }
+    ]
+  },
+  {
+    "bookId": "outline-2014",
+    "title": "Outline",
+    "year": 2014,
+    "authors": [
+      "Rachel Cusk"
+    ],
+    "score": 61,
+    "confidence": "B",
+    "reasons": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "modes",
+        "value": "restrained",
+        "signalScore": 15
+      },
+      {
+        "category": "themes",
+        "value": "identity",
+        "signalScore": 12
+      },
+      {
+        "category": "publishers",
+        "value": "Faber and Faber",
+        "signalScore": 10
+      },
+      {
+        "category": "modes",
+        "value": "interior",
+        "signalScore": 5
+      }
+    ]
+  },
+  {
+    "bookId": "the-road-2006",
+    "title": "The Road",
+    "year": 2006,
+    "authors": [
+      "Cormac McCarthy"
+    ],
+    "score": 41.6,
+    "confidence": "B",
+    "reasons": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "publishers",
+        "value": "Knopf",
+        "signalScore": 9
+      },
+      {
+        "category": "themes",
+        "value": "survival",
+        "signalScore": 4.8
+      },
+      {
+        "category": "themes",
+        "value": "collapse",
+        "signalScore": 4.8
+      },
+      {
+        "category": "genres",
+        "value": "post-apocalyptic-fiction",
+        "signalScore": 4
+      }
+    ]
+  },
+  {
+    "bookId": "cloud-atlas-2004",
+    "title": "Cloud Atlas",
+    "year": 2004,
+    "authors": [
+      "David Mitchell"
+    ],
+    "score": 24,
+    "confidence": "C",
+    "reasons": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "genres",
+        "value": "speculative-fiction",
+        "signalScore": 5
+      }
+    ]
+  }
+]
