@@ -1,0 +1,16 @@
+[
+  {
+    "adapter": "Letterboxd",
+    "preview": true,
+    "apply": true,
+    "guarded": true,
+    "docs": true
+  },
+  {
+    "adapter": "IMDb",
+    "preview": true,
+    "apply": false,
+    "guarded": false,
+    "docs": true
+  }
+]

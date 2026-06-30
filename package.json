@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph && npm run lineage:priority",
+    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph && npm run lineage:priority && npm run import:status && npm run lineage:questionnaires",
     "lineage:activity": "node scripts/build-activity-log.mjs",
     "lineage:profile": "node scripts/build-lineage-profile.mjs",
     "lineage:promote": "node scripts/promote-watchlist-rating.mjs",
@@ -27,7 +27,9 @@
     "import:letterboxd": "node scripts/import-letterboxd-ratings.mjs",
     "import:letterboxd:apply": "node scripts/apply-letterboxd-ratings.mjs",
     "test:letterboxd-apply": "node tests/letterboxd-apply-guard.mjs",
-    "import:imdb": "node scripts/import-imdb-ratings.mjs"
+    "import:imdb": "node scripts/import-imdb-ratings.mjs",
+    "import:status": "node scripts/build-import-status.mjs",
+    "lineage:questionnaires": "node scripts/build-questionnaire-report.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

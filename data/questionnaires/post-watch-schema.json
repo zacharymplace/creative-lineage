@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "scale": {
+    "min": 0,
+    "max": 5,
+    "meaning": "0 = did not matter, 5 = strongly drove the experience"
+  },
+  "fields": [
+    "filmId",
+    "watchedAt",
+    "overallRating",
+    "contributorSignals",
+    "notes"
+  ],
+  "contributorSignals": [
+    "direction",
+    "writing",
+    "cinematography",
+    "editing",
+    "scoreSound",
+    "actingCasting",
+    "productionDesign"
+  ]
+}
