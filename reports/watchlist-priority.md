@@ -4,19 +4,19 @@
 
 ### If Beale Street Could Talk
 
-Priority score: **79.2**
+Priority score: **79.4**
 Recommendation confidence: **B**
 Strongest lineage: **Barry Jenkins** (Director)
 
 ### Prisoners
 
-Priority score: **75.2**
+Priority score: **75.4**
 Recommendation confidence: **C**
 Strongest lineage: **Denis Villeneuve** (Director)
 
 ### Incendies
 
-Priority score: **59.8**
+Priority score: **60.0**
 Recommendation confidence: **D**
 Strongest lineage: **Denis Villeneuve** (Director)
 

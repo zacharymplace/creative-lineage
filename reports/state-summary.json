@@ -68,19 +68,19 @@
       "title": "If Beale Street Could Talk",
       "year": 2018,
       "confidence": "B",
-      "totalScore": 70.2
+      "totalScore": 70.4
     },
     {
       "title": "Prisoners",
       "year": 2013,
       "confidence": "C",
-      "totalScore": 50
+      "totalScore": 50.2
     },
     {
       "title": "Incendies",
       "year": 2010,
       "confidence": "D",
-      "totalScore": 34.6
+      "totalScore": 34.8
     }
   ],
   "recentActivity": [

@@ -7,7 +7,7 @@
     "title": "If Beale Street Could Talk",
     "year": 2018,
     "confidence": "B",
-    "totalScore": 70.2,
+    "totalScore": 70.4,
     "lineageScore": 64,
     "tagScore": 7.2,
     "strongestSignal": {
@@ -15,7 +15,7 @@
       "role": "Director",
       "score": 9
     },
-    "priorityScore": 79.2
+    "priorityScore": 79.4
   },
   {
     "filmId": "prisoners-2013",
@@ -25,7 +25,7 @@
     "title": "Prisoners",
     "year": 2013,
     "confidence": "C",
-    "totalScore": 50,
+    "totalScore": 50.2,
     "lineageScore": 41.2,
     "tagScore": 12.4,
     "strongestSignal": {
@@ -33,7 +33,7 @@
       "role": "Director",
       "score": 25.2
     },
-    "priorityScore": 75.2
+    "priorityScore": 75.4
   },
   {
     "filmId": "incendies-2010",
@@ -43,7 +43,7 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 34.6,
+    "totalScore": 34.8,
     "lineageScore": 25.2,
     "tagScore": 13.6,
     "strongestSignal": {
@@ -51,7 +51,7 @@
       "role": "Director",
       "score": 25.2
     },
-    "priorityScore": 59.8
+    "priorityScore": 60
   },
   {
     "filmId": "high-life-2018",

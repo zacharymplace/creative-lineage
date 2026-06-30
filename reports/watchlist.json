@@ -7,7 +7,7 @@
     "title": "If Beale Street Could Talk",
     "year": 2018,
     "confidence": "B",
-    "totalScore": 70.2,
+    "totalScore": 70.4,
     "lineageScore": 64,
     "tagScore": 7.2
   },
@@ -19,7 +19,7 @@
     "title": "Prisoners",
     "year": 2013,
     "confidence": "C",
-    "totalScore": 50,
+    "totalScore": 50.2,
     "lineageScore": 41.2,
     "tagScore": 12.4
   },
@@ -31,7 +31,7 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 34.6,
+    "totalScore": 34.8,
     "lineageScore": 25.2,
     "tagScore": 13.6
   },
