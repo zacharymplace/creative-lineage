@@ -32,6 +32,7 @@ const questionnaire = readJson("reports/questionnaires/post-watch-report.json", 
 });
 
 const nextWatch = priorities[0] ?? null;
+const interestStatus = readJson("interest-lanes/reports/status.json", null);
 const resolutionQueue = readJsonIfExists(resolutionQueuePath);
 const nextResolution = resolutionQueue?.next ?? null;
 
@@ -50,6 +51,7 @@ const brief = {
   topRecommendations: recommendations.slice(0, 3),
   imports,
   questionnaireAggregate: questionnaire.aggregate,
+  interestStatus,
   nextAction: nextWatch
     ? `Watch ${nextWatch.title} (${nextWatch.year}), then run questionnaire:add to capture contributor-specific signals.`
     : "Add more candidate films or ratings to restore the recommendation queue."
@@ -106,6 +108,24 @@ for (const [key, value] of Object.entries(brief.questionnaireAggregate)) {
 }
 
 lines.push("");
+lines.push("");
+lines.push("## Interest lanes");
+lines.push("");
+
+if (interestStatus?.counts) {
+  lines.push(`- Total lanes: **${interestStatus.counts.total}**`);
+  lines.push(`- Active: **${interestStatus.counts.active}**`);
+  lines.push(`- Seed: **${interestStatus.counts.seed}**`);
+  lines.push(`- Hold: **${interestStatus.counts.hold}**`);
+  if (interestStatus.nextLane) {
+    lines.push(`- Next lane: **${interestStatus.nextLane.name}**`);
+    lines.push(`- Lane action: ${interestStatus.nextLane.nextAction}`);
+  }
+  lines.push("- Source: `interest-lanes/reports/status.json`");
+} else {
+  lines.push("- Interest lane status has not been generated yet.");
+}
+
 lines.push("## Outcome resolution queue");
 lines.push("");
 

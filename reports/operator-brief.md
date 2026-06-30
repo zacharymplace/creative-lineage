@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T14:17:11.044Z
+Generated: 2026-06-30T14:20:01.900Z
 
 ## Status
 
@@ -37,6 +37,16 @@ Generated: 2026-06-30T14:17:11.044Z
 - actingCasting: **4.17**
 - productionDesign: **3.33**
 
+
+## Interest lanes
+
+- Total lanes: **8**
+- Active: **3**
+- Seed: **5**
+- Hold: **0**
+- Next lane: **Games**
+- Lane action: Create the first game registry with 5 played games and 5 candidates.
+- Source: `interest-lanes/reports/status.json`
 ## Outcome resolution queue
 
 - No unresolved outcome resolution candidate found.
