@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T09:59:01.527Z",
+  "staleDays": 14,
+  "unresolved": 6,
+  "stale": 0,
+  "undated": 0,
+  "byDomain": {
+    "book": {
+      "unresolved": 4,
+      "stale": 0,
+      "undated": 0
+    },
+    "film": {
+      "unresolved": 1,
+      "stale": 0,
+      "undated": 0
+    },
+    "music": {
+      "unresolved": 1,
+      "stale": 0,
+      "undated": 0
+    }
+  },
+  "nextToResolve": {
+    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+    "domain": "book",
+    "itemId": "a-visit-from-the-goon-squad-2010",
+    "title": "A Visit from the Goon Squad",
+    "year": 2010,
+    "predictedRating": 4,
+    "predictedConfidence": 0.76,
+    "predictedAt": "2026-06-30T07:50:47.129Z",
+    "ageDays": 0
+  },
+  "stalePredictions": [],
+  "undatedPredictions": []
+}
