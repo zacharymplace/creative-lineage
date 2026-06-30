@@ -60,7 +60,7 @@ const ranked = [...signals.values()]
 fs.mkdirSync("reports", { recursive: true });
 
 const lines = [
-  "# TasteGraph Profile",
+  "# Creative Lineage Profile",
   "",
   "## Strongest Taste Signals",
   ""
@@ -76,12 +76,12 @@ lines.push("## Interpretation");
 lines.push("");
 lines.push("This profile ranks recurring creative-lineage signals across highly rated films.");
 
-fs.writeFileSync("reports/taste-profile.md", `${lines.join("\n")}\n`);
-fs.writeFileSync("reports/taste-profile.json", JSON.stringify(ranked, null, 2) + "\n");
+fs.writeFileSync("reports/lineage-profile.md", `${lines.join("\n")}\n`);
+fs.writeFileSync("reports/lineage-profile.json", JSON.stringify(ranked, null, 2) + "\n");
 
 console.log(JSON.stringify({
   ok: true,
   signals: ranked.length,
-  report: "reports/taste-profile.md",
-  json: "reports/taste-profile.json"
+  report: "reports/lineage-profile.md",
+  json: "reports/lineage-profile.json"
 }, null, 2));

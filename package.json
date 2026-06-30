@@ -6,7 +6,7 @@
   "scripts": {
     "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary",
     "lineage:activity": "node scripts/build-activity-log.mjs",
-    "lineage:profile": "node scripts/build-taste-profile.mjs",
+    "lineage:profile": "node scripts/build-lineage-profile.mjs",
     "lineage:promote": "node scripts/promote-watchlist-rating.mjs",
     "lineage:recommend": "node scripts/recommend-films.mjs",
     "lineage:suggest": "node scripts/suggest-candidates.mjs",

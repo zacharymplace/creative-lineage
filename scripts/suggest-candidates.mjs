@@ -1,6 +1,6 @@
 import fs from "node:fs";
 
-const profile = JSON.parse(fs.readFileSync("reports/taste-profile.json", "utf8"));
+const profile = JSON.parse(fs.readFileSync("reports/lineage-profile.json", "utf8"));
 
 const strongest = profile
   .filter((signal) => signal.category !== "tags")

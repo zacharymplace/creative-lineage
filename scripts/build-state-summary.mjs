@@ -10,7 +10,7 @@ const films = readJson("data/films.json", []);
 const ratings = readJson("data/ratings.json", []);
 const watchlist = readJson("data/watchlist.json", []);
 const activityLog = readJson("data/activity-log.json", []);
-const profile = readJson("reports/taste-profile.json", []);
+const profile = readJson("reports/lineage-profile.json", []);
 const recommendations = readJson("reports/recommendations.json", []);
 const candidateSuggestions = fs.existsSync("reports/candidate-suggestions.md")
   ? fs.readFileSync("reports/candidate-suggestions.md", "utf8")
