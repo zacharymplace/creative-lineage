@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "lane": "Physical Builds / Robots",
+  "counts": {
+    "devices": 5,
+    "missions": 4,
+    "constraints": 5,
+    "signals": 20
+  },
+  "nextCandidate": {
+    "title": "Inspect property",
+    "id": "inspect-property",
+    "priority": 5,
+    "devices": [
+      "dji-neo",
+      "home-cameras"
+    ]
+  },
+  "topSignals": [
+    {
+      "signal": "property-awareness",
+      "score": 7
+    },
+    {
+      "signal": "aerial-inspection",
+      "score": 6
+    },
+    {
+      "signal": "passive-monitoring",
+      "score": 5
+    },
+    {
+      "signal": "repeatable-launch",
+      "score": 5
+    },
+    {
+      "signal": "safe-operation",
+      "score": 5
+    },
+    {
+      "signal": "safety",
+      "score": 4
+    },
+    {
+      "signal": "fabrication-support",
+      "score": 3
+    },
+    {
+      "signal": "remote-check",
+      "score": 3
+    },
+    {
+      "signal": "custom-fixtures",
+      "score": 1
+    },
+    {
+      "signal": "field-readiness",
+      "score": 1
+    },
+    {
+      "signal": "fixed-sensor-grid",
+      "score": 1
+    },
+    {
+      "signal": "indoor-outdoor",
+      "score": 1
+    }
+  ],
+  "constraints": [
+    "No autonomous escalation or confrontation.",
+    "Human approval required before physical action.",
+    "Prioritize sensing, inspection, and documentation before actuation.",
+    "Respect local drone, privacy, and property rules.",
+    "Prefer cheap, reversible, testable hardware additions."
+  ],
+  "generatedAt": "2026-06-30T15:14:26.679Z"
+}

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T15:08:17.051Z",
+  "generatedAt": "2026-06-30T15:14:26.344Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -139,29 +139,29 @@
     "ok": true,
     "counts": {
       "total": 8,
-      "active": 5,
-      "seed": 2,
+      "active": 6,
+      "seed": 1,
       "hold": 0,
       "external-active": 1
     },
     "nextLane": {
-      "id": "physical-builds-robots",
-      "name": "Physical Builds / Robots",
+      "id": "places-trips",
+      "name": "Places / Weekend Trips",
       "status": "seed",
-      "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
+      "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
       "inputs": [
-        "devices",
-        "parts",
-        "missions",
-        "constraints",
-        "budgets"
+        "locations",
+        "distance",
+        "dog-friendly notes",
+        "food stops",
+        "trip type"
       ],
       "outputs": [
-        "build queue",
-        "robot roadmap",
-        "purchase candidates"
+        "weekend shortlist",
+        "trip templates",
+        "local exploration queue"
       ],
-      "nextAction": "Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates."
+      "nextAction": "Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references."
     },
     "lanes": [
       {
@@ -282,7 +282,7 @@
       {
         "id": "physical-builds-robots",
         "name": "Physical Builds / Robots",
-        "status": "seed",
+        "status": "active",
         "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
         "inputs": [
           "devices",
@@ -296,7 +296,8 @@
           "robot roadmap",
           "purchase candidates"
         ],
-        "nextAction": "Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates."
+        "nextAction": "Install home cameras, then run the first property inspection mission.",
+        "report": "interest-lanes/physical-builds/reports/status.json"
       },
       {
         "id": "places-trips",

@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T15:08:17.051Z
+Generated: 2026-06-30T15:14:26.344Z
 
 ## Status
 
@@ -41,11 +41,11 @@ Generated: 2026-06-30T15:08:17.051Z
 ## Interest lanes
 
 - Total lanes: **8**
-- Active: **5**
-- Seed: **2**
+- Active: **6**
+- Seed: **1**
 - Hold: **0**
-- Next lane: **Physical Builds / Robots**
-- Lane action: Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates.
+- Next lane: **Places / Weekend Trips**
+- Lane action: Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references.
 - Source: `interest-lanes/reports/status.json`
 ## Outcome resolution queue
 

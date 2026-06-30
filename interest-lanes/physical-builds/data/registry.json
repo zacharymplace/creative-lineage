@@ -1,0 +1,81 @@
+{
+  "devices": [
+    {
+      "id": "dji-neo",
+      "name": "DJI Neo",
+      "type": "drone",
+      "status": "candidate",
+      "signals": ["low-cost", "aerial-inspection", "portable", "property-awareness"],
+      "notes": "Primary small drone candidate for property inspection and lightweight aerial experiments."
+    },
+    {
+      "id": "home-cameras",
+      "name": "Home cameras",
+      "type": "security",
+      "status": "owned-not-installed",
+      "signals": ["property-awareness", "passive-monitoring", "fixed-sensor-grid"],
+      "notes": "Existing cameras should be installed before adding higher-autonomy responses."
+    },
+    {
+      "id": "landing-pad",
+      "name": "Drone landing pad",
+      "type": "accessory",
+      "status": "needed",
+      "signals": ["safe-operation", "repeatable-launch", "field-readiness"],
+      "notes": "Supports safer drone takeoff and landing routines."
+    },
+    {
+      "id": "utility-ground-robot",
+      "name": "Utility ground robot",
+      "type": "robot",
+      "status": "research",
+      "signals": ["inspection", "payload", "indoor-outdoor", "low-speed-safety"],
+      "notes": "Candidate class for future property patrol, sensor carriage, or light utility tasks."
+    },
+    {
+      "id": "3d-printer",
+      "name": "3D printer",
+      "type": "fabrication",
+      "status": "owned-or-planned",
+      "signals": ["parts", "mounts", "rapid-prototyping", "custom-fixtures"],
+      "notes": "Useful for brackets, mounts, test fixtures, and robot/drone accessory prototyping."
+    }
+  ],
+  "missions": [
+    {
+      "id": "inspect-property",
+      "name": "Inspect property",
+      "priority": 5,
+      "devices": ["dji-neo", "home-cameras"],
+      "signals": ["property-awareness", "aerial-inspection"]
+    },
+    {
+      "id": "verify-door-closed",
+      "name": "Verify door closed",
+      "priority": 4,
+      "devices": ["home-cameras", "utility-ground-robot"],
+      "signals": ["safety", "passive-monitoring"]
+    },
+    {
+      "id": "check-3d-printer",
+      "name": "Check 3D printer",
+      "priority": 3,
+      "devices": ["home-cameras", "utility-ground-robot"],
+      "signals": ["fabrication-support", "remote-check"]
+    },
+    {
+      "id": "test-drone-launch-routine",
+      "name": "Test drone launch routine",
+      "priority": 4,
+      "devices": ["dji-neo", "landing-pad"],
+      "signals": ["safe-operation", "repeatable-launch"]
+    }
+  ],
+  "constraints": [
+    "No autonomous escalation or confrontation.",
+    "Human approval required before physical action.",
+    "Prioritize sensing, inspection, and documentation before actuation.",
+    "Respect local drone, privacy, and property rules.",
+    "Prefer cheap, reversible, testable hardware additions."
+  ]
+}

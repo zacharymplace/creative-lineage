@@ -1,13 +1,13 @@
 # Interest Lanes Status
 
 - Total lanes: **8**
-- Active lanes: **5**
-- Seed lanes: **2**
+- Active lanes: **6**
+- Seed lanes: **1**
 - Hold lanes: **0**
 
 ## Next lane action
 
-- **Physical Builds / Robots** — Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates.
+- **Places / Weekend Trips** — Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references.
 
 ## Lanes
 
@@ -63,11 +63,11 @@
 
 ### Physical Builds / Robots
 
-- Status: **seed**
+- Status: **active**
 - Purpose: Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.
 - Inputs: devices, parts, missions, constraints, budgets
 - Outputs: build queue, robot roadmap, purchase candidates
-- Next action: Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates.
+- Next action: Install home cameras, then run the first property inspection mission.
 
 ### Places / Weekend Trips
 

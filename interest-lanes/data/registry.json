@@ -117,7 +117,7 @@
   {
     "id": "physical-builds-robots",
     "name": "Physical Builds / Robots",
-    "status": "seed",
+    "status": "active",
     "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
     "inputs": [
       "devices",
@@ -131,7 +131,8 @@
       "robot roadmap",
       "purchase candidates"
     ],
-    "nextAction": "Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates."
+    "nextAction": "Install home cameras, then run the first property inspection mission.",
+    "report": "interest-lanes/physical-builds/reports/status.json"
   },
   {
     "id": "places-trips",
