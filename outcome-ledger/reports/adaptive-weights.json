@@ -1,13 +1,21 @@
 {
   "ok": true,
-  "resolved": 7,
+  "resolved": 8,
   "signalWeights": [
     {
       "key": "genres:literary-fiction",
+      "observations": 4,
+      "meanError": 0.57,
+      "meanBias": 0.57,
+      "adjustment": 0.57,
+      "confidence": "ready"
+    },
+    {
+      "key": "publishers:Knopf",
       "observations": 3,
-      "meanError": 0.3,
-      "meanBias": 0.3,
-      "adjustment": 0.3,
+      "meanError": 0.63,
+      "meanBias": 0.63,
+      "adjustment": 0.63,
       "confidence": "ready"
     },
     {
@@ -35,14 +43,6 @@
       "confidence": "low-sample"
     },
     {
-      "key": "publishers:Knopf",
-      "observations": 2,
-      "meanError": 0.25,
-      "meanBias": 0.25,
-      "adjustment": 0.25,
-      "confidence": "low-sample"
-    },
-    {
       "key": "lineageScore:lineage",
       "observations": 2,
       "meanError": 0.1,
@@ -56,6 +56,30 @@
       "meanError": 0.1,
       "meanBias": 0.1,
       "adjustment": 0.1,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "themes:survival",
+      "observations": 1,
+      "meanError": 1.4,
+      "meanBias": 1.4,
+      "adjustment": 1.4,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "themes:collapse",
+      "observations": 1,
+      "meanError": 1.4,
+      "meanBias": 1.4,
+      "adjustment": 1.4,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "genres:post-apocalyptic-fiction",
+      "observations": 1,
+      "meanError": 1.4,
+      "meanBias": 1.4,
+      "adjustment": 1.4,
       "confidence": "low-sample"
     },
     {

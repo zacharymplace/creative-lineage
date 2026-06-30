@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:28:11.472Z",
-  "resolved": 7,
+  "generatedAt": "2026-06-30T13:32:21.049Z",
+  "resolved": 8,
   "buckets": {
     "high": {
       "predictions": 3,
@@ -16,9 +16,9 @@
       "overconfident": 0
     },
     "low": {
-      "predictions": 0,
-      "meanError": 0,
-      "meanConfidence": 0,
+      "predictions": 1,
+      "meanError": 1.4,
+      "meanConfidence": 0.47,
       "overconfident": 0
     }
   },
@@ -84,6 +84,18 @@
       "predictedConfidence": 0.66,
       "confidenceBucket": "medium",
       "error": 0.4,
+      "overconfident": false
+    },
+    {
+      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+      "domain": "book",
+      "itemId": "the-road-2006",
+      "title": "The Road",
+      "predictedRating": 2.6,
+      "actualRating": 4,
+      "predictedConfidence": 0.47,
+      "confidenceBucket": "low",
+      "error": 1.4,
       "overconfident": false
     },
     {

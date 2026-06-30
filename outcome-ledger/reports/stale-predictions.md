@@ -1,13 +1,13 @@
 # Outcome Stale Predictions
 
 - Stale threshold: **14 day(s)**
-- Unresolved predictions: **2**
+- Unresolved predictions: **1**
 - Stale predictions: **0**
 - Undated predictions: **0**
 
 ## By domain
 
-- **book** — unresolved 2, stale 0, undated 0
+- **book** — unresolved 1, stale 0, undated 0
 
 ## Stale queue
 

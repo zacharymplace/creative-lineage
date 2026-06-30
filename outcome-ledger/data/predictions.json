@@ -293,8 +293,10 @@
       "skipped": 2,
       "reason": "Skipped 2 candidate(s) with unresolved predictions."
     },
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T13:32:07.456Z",
+    "error": 1.4,
+    "surprise": "medium"
   },
   {
     "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",

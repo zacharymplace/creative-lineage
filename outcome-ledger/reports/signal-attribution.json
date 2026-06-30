@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "resolved": 7,
-  "signals": 18,
+  "resolved": 8,
+  "signals": 21,
   "buckets": {
-    "helped": 15,
+    "helped": 18,
     "hurt": 0,
     "neutral": 3
   },
@@ -12,12 +12,12 @@
       "key": "genres:literary-fiction",
       "category": "genres",
       "value": "literary-fiction",
-      "observations": 3,
+      "observations": 4,
       "domains": {
-        "book": 3
+        "book": 4
       },
-      "meanBias": 0.3,
-      "meanError": 0.3,
+      "meanBias": 0.57,
+      "meanError": 0.57,
       "attribution": "helped",
       "confidence": "usable",
       "examples": [
@@ -47,6 +47,57 @@
           "actualRating": 4,
           "bias": 0.3999999999999999,
           "error": 0.3999999999999999
+        },
+        {
+          "domain": "book",
+          "itemId": "the-road-2006",
+          "title": "The Road",
+          "predictedRating": 2.6,
+          "actualRating": 4,
+          "bias": 1.4,
+          "error": 1.4
+        }
+      ]
+    },
+    {
+      "key": "publishers:Knopf",
+      "category": "publishers",
+      "value": "Knopf",
+      "observations": 3,
+      "domains": {
+        "book": 3
+      },
+      "meanBias": 0.63,
+      "meanError": 0.63,
+      "attribution": "helped",
+      "confidence": "usable",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        },
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
+        },
+        {
+          "domain": "book",
+          "itemId": "the-road-2006",
+          "title": "The Road",
+          "predictedRating": 2.6,
+          "actualRating": 4,
+          "bias": 1.4,
+          "error": 1.4
         }
       ]
     },
@@ -159,39 +210,6 @@
       ]
     },
     {
-      "key": "publishers:Knopf",
-      "category": "publishers",
-      "value": "Knopf",
-      "observations": 2,
-      "domains": {
-        "book": 2
-      },
-      "meanBias": 0.25,
-      "meanError": 0.25,
-      "attribution": "helped",
-      "confidence": "low-sample",
-      "examples": [
-        {
-          "domain": "book",
-          "itemId": "a-visit-from-the-goon-squad-2010",
-          "title": "A Visit from the Goon Squad",
-          "predictedRating": 3.5,
-          "actualRating": 4,
-          "bias": 0.5,
-          "error": 0.5
-        },
-        {
-          "domain": "book",
-          "itemId": "a-visit-from-the-goon-squad-2010",
-          "title": "A Visit from the Goon Squad",
-          "predictedRating": 4,
-          "actualRating": 4,
-          "bias": 0,
-          "error": 0
-        }
-      ]
-    },
-    {
       "key": "lineageScore:lineage",
       "category": "lineageScore",
       "value": "lineage",
@@ -254,6 +272,78 @@
           "actualRating": 4,
           "bias": 0.20000000000000018,
           "error": 0.20000000000000018
+        }
+      ]
+    },
+    {
+      "key": "themes:survival",
+      "category": "themes",
+      "value": "survival",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 1.4,
+      "meanError": 1.4,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "the-road-2006",
+          "title": "The Road",
+          "predictedRating": 2.6,
+          "actualRating": 4,
+          "bias": 1.4,
+          "error": 1.4
+        }
+      ]
+    },
+    {
+      "key": "themes:collapse",
+      "category": "themes",
+      "value": "collapse",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 1.4,
+      "meanError": 1.4,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "the-road-2006",
+          "title": "The Road",
+          "predictedRating": 2.6,
+          "actualRating": 4,
+          "bias": 1.4,
+          "error": 1.4
+        }
+      ]
+    },
+    {
+      "key": "genres:post-apocalyptic-fiction",
+      "category": "genres",
+      "value": "post-apocalyptic-fiction",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 1.4,
+      "meanError": 1.4,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "the-road-2006",
+          "title": "The Road",
+          "predictedRating": 2.6,
+          "actualRating": 4,
+          "bias": 1.4,
+          "error": 1.4
         }
       ]
     },

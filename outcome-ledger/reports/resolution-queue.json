@@ -1,16 +1,7 @@
 {
   "ok": true,
-  "unresolved": 2,
+  "unresolved": 1,
   "candidates": [
-    {
-      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
-      "title": "The Road",
-      "domain": "book",
-      "confidence": 0.47,
-      "ageDays": 0,
-      "score": 47,
-      "reason": "age 0d, confidence 0.47"
-    },
     {
       "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
       "title": "Cloud Atlas",
@@ -22,12 +13,12 @@
     }
   ],
   "next": {
-    "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
-    "title": "The Road",
+    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+    "title": "Cloud Atlas",
     "domain": "book",
-    "confidence": 0.47,
+    "confidence": 0.29,
     "ageDays": 0,
-    "score": 47,
-    "reason": "age 0d, confidence 0.47"
+    "score": 28.999999999999996,
+    "reason": "age 0d, confidence 0.29"
   }
 }

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:28:13.988Z",
+  "generatedAt": "2026-06-30T13:32:21.467Z",
   "counts": {
     "films": 15,
     "ratings": 12,
@@ -27,13 +27,13 @@
     "priorityScore": 79.4
   },
   "nextResolution": {
-    "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
-    "title": "The Road",
+    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+    "title": "Cloud Atlas",
     "domain": "book",
-    "confidence": 0.47,
+    "confidence": 0.29,
     "ageDays": 0,
-    "score": 47,
-    "reason": "age 0d, confidence 0.47"
+    "score": 28.999999999999996,
+    "reason": "age 0d, confidence 0.29"
   },
   "topRecommendations": [
     {

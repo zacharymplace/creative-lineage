@@ -1,9 +1,9 @@
 {
   "ok": true,
   "predictions": 9,
-  "resolved": 7,
-  "unresolved": 2,
-  "meanError": 0.4,
+  "resolved": 8,
+  "unresolved": 1,
+  "meanError": 0.5,
   "latestPrediction": {
     "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
     "domain": "book",
@@ -286,6 +286,68 @@
       "outcomeAt": "2026-06-30T13:15:11.763Z",
       "error": 0.4,
       "surprise": "low"
+    },
+    {
+      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+      "domain": "book",
+      "itemId": "the-road-2006",
+      "title": "The Road",
+      "year": 2006,
+      "predictedRating": 2.6,
+      "predictedConfidence": 0.47,
+      "confidence": "B",
+      "score": 41.6,
+      "strongestSignal": {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      "reasoning": [
+        {
+          "category": "genres",
+          "value": "literary-fiction",
+          "signalScore": 19
+        },
+        {
+          "category": "publishers",
+          "value": "Knopf",
+          "signalScore": 9
+        },
+        {
+          "category": "themes",
+          "value": "survival",
+          "signalScore": 4.8
+        },
+        {
+          "category": "themes",
+          "value": "collapse",
+          "signalScore": 4.8
+        },
+        {
+          "category": "genres",
+          "value": "post-apocalyptic-fiction",
+          "signalScore": 4
+        }
+      ],
+      "predictedAt": "2026-06-30T08:40:32.791Z",
+      "adaptiveWeightsApplied": {
+        "matchedSignals": 2,
+        "ratingAdjustment": 0.5,
+        "confidenceAdjustment": 0.01
+      },
+      "calibrationApplied": {
+        "domain": "book",
+        "ratingAdjustment": 0.5,
+        "confidenceAdjustment": 0.05
+      },
+      "selection": {
+        "skipped": 2,
+        "reason": "Skipped 2 candidate(s) with unresolved predictions."
+      },
+      "actualRating": 4,
+      "outcomeAt": "2026-06-30T13:32:07.456Z",
+      "error": 1.4,
+      "surprise": "medium"
     },
     {
       "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",

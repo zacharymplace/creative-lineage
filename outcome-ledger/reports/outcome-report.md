@@ -1,9 +1,9 @@
 # Outcome Ledger Report
 
 - Predictions: **9**
-- Resolved: **7**
-- Unresolved: **2**
-- Mean prediction error: **0.4**
+- Resolved: **8**
+- Unresolved: **1**
+- Mean prediction error: **0.5**
 
 ## Latest prediction
 
@@ -20,5 +20,6 @@
 - **If Beale Street Could Talk** — predicted 4/5, actual 4/5, error 0, surprise low
 - **A Visit from the Goon Squad** — predicted 4/5, actual 4/5, error 0, surprise low
 - **Outline** — predicted 3.6/5, actual 4/5, error 0.4, surprise low
+- **The Road** — predicted 2.6/5, actual 4/5, error 1.4, surprise medium
 - **Prisoners** — predicted 3.8/5, actual 4/5, error 0.2, surprise low
 - **Titanic Rising** — predicted 3.1/5, actual 4/5, error 0.9, surprise medium

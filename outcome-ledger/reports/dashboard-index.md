@@ -2,8 +2,8 @@
 
 - Status: **attention**
 - Predictions: **9**
-- Resolved: **7**
-- Unresolved: **2**
+- Resolved: **8**
+- Unresolved: **1**
 - Calibration ready: **yes**
 
 ## Health
@@ -16,8 +16,8 @@
 
 ## Signal system
 
-- Attributed signals: **18**
-- Adaptive weighted signals: **18**
+- Attributed signals: **21**
+- Adaptive weighted signals: **21**
 
 ## Blockers
 
