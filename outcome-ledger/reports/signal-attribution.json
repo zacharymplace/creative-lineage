@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "resolved": 1,
+  "signals": 5,
+  "buckets": {
+    "helped": 5,
+    "hurt": 0,
+    "neutral": 0
+  },
+  "signalAttributions": [
+    {
+      "key": "genres:literary-fiction",
+      "category": "genres",
+      "value": "literary-fiction",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.5,
+      "meanError": 0.5,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        }
+      ]
+    },
+    {
+      "key": "themes:memory",
+      "category": "themes",
+      "value": "memory",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.5,
+      "meanError": 0.5,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        }
+      ]
+    },
+    {
+      "key": "modes:melancholy",
+      "category": "modes",
+      "value": "melancholy",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.5,
+      "meanError": 0.5,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        }
+      ]
+    },
+    {
+      "key": "themes:identity",
+      "category": "themes",
+      "value": "identity",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.5,
+      "meanError": 0.5,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        }
+      ]
+    },
+    {
+      "key": "publishers:Knopf",
+      "category": "publishers",
+      "value": "Knopf",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.5,
+      "meanError": 0.5,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        }
+      ]
+    }
+  ]
+}
