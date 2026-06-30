@@ -19,7 +19,7 @@ const lanes = interestStatus.lanes.map((lane) => {
     name: lane.name,
     status: lane.status,
     nextAction: lane.nextAction,
-    report: lane.report ?? null,
+    report: laneReportPath(lane),
     nextCandidate: reportStatus?.nextCandidate ?? reportStatus?.nextMission ?? null,
     counts: reportStatus?.counts ?? null
   };
