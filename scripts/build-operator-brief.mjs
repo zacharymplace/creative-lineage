@@ -13,10 +13,6 @@ function readJson(path, fallback) {
     : fallback;
 }
 
-execFileSync("node", ["scripts/build-watchlist-priority.mjs"], { stdio: "pipe" });
-execFileSync("node", ["scripts/build-import-status.mjs"], { stdio: "pipe" });
-execFileSync("node", ["scripts/build-questionnaire-report.mjs"], { stdio: "pipe" });
-execFileSync("node", ["scripts/recommend-films.mjs"], { stdio: "pipe" });
 
 const films = readJson("data/films.json", []);
 const ratings = readJson("data/ratings.json", []);
