@@ -149,13 +149,21 @@ if (interestNext?.next) {
   lines.push("- No interest lane action available.");
 }
 
-lines.push("## Interest rotation pressure
+lines.push("");
+lines.push("## Interest rotation pressure");
+lines.push("");
 
-${rotationPressure?.recommendedRotation ? `- Recommended: **${rotationPressure.recommendedRotation.name ?? rotationPressure.recommendedRotation}**
-- Pressure: **${rotationPressure.recommendedRotation.pressure ?? "n/a"}**
-- Action: ${rotationPressure.recommendedRotation.nextAction ?? rotationPressure.recommendedRotation.action ?? "n/a"}` : "- No rotation pressure report found."}
+if (rotationPressure?.recommendedRotation) {
+  const rotation = rotationPressure.recommendedRotation;
+  lines.push(`- Recommended: **${rotation.name ?? rotation}**`);
+  lines.push(`- Pressure: **${rotation.pressure ?? "n/a"}**`);
+  lines.push(`- Action: ${rotation.nextAction ?? rotation.action ?? "n/a"}`);
+} else {
+  lines.push("- No rotation pressure report found.");
+}
 
-## Outcome resolution queue");
+lines.push("");
+lines.push("## Outcome resolution queue");
 lines.push("");
 
 if (nextResolution) {
