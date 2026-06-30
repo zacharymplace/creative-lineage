@@ -1,19 +1,19 @@
 {
   "ok": true,
-  "predictions": 4,
+  "predictions": 5,
   "resolved": 1,
-  "unresolved": 3,
+  "unresolved": 4,
   "meanError": 0.5,
   "latestPrediction": {
-    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+    "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
     "domain": "book",
-    "itemId": "a-visit-from-the-goon-squad-2010",
-    "title": "A Visit from the Goon Squad",
-    "year": 2010,
-    "predictedRating": 4,
-    "predictedConfidence": 0.76,
+    "itemId": "outline-2014",
+    "title": "Outline",
+    "year": 2014,
+    "predictedRating": 3.6,
+    "predictedConfidence": 0.66,
     "confidence": "B",
-    "score": 70.8,
+    "score": 61,
     "strongestSignal": {
       "category": "genres",
       "value": "literary-fiction",
@@ -26,14 +26,9 @@
         "signalScore": 19
       },
       {
-        "category": "themes",
-        "value": "memory",
-        "signalScore": 16.8
-      },
-      {
         "category": "modes",
-        "value": "melancholy",
-        "signalScore": 14
+        "value": "restrained",
+        "signalScore": 15
       },
       {
         "category": "themes",
@@ -42,15 +37,24 @@
       },
       {
         "category": "publishers",
-        "value": "Knopf",
-        "signalScore": 9
+        "value": "Faber and Faber",
+        "signalScore": 10
+      },
+      {
+        "category": "modes",
+        "value": "interior",
+        "signalScore": 5
       }
     ],
-    "predictedAt": "2026-06-30T07:50:47.129Z",
+    "predictedAt": "2026-06-30T08:20:48.203Z",
     "calibrationApplied": {
       "domain": "book",
       "ratingAdjustment": 0.5,
       "confidenceAdjustment": 0.05
+    },
+    "selection": {
+      "skipped": 1,
+      "reason": "Skipped 1 candidate(s) with unresolved predictions."
     },
     "actualRating": null,
     "outcomeAt": null

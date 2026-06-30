@@ -2,14 +2,16 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { applyCalibration } from "./apply-calibration.mjs";
 import { appendPredictionIfNew } from "./prediction-ledger.mjs";
+import { selectNextPredictionCandidate } from "./select-next-prediction-candidate.mjs";
 
 execFileSync("npm", ["run", "book:check"], { stdio: "pipe" });
 
 const recommendations = JSON.parse(fs.readFileSync("book-lineage/reports/recommendations.json", "utf8"));
-const next = recommendations[0];
+const selected = selectNextPredictionCandidate(recommendations, "book");
+const next = selected.candidate;
 
 if (!next) {
-  throw new Error("No book recommendation available.");
+  throw new Error(selected.reason);
 }
 
 const predictedRating = Math.min(5, Math.max(1, Math.round((next.score / 20) * 10) / 10));
@@ -40,6 +42,10 @@ const prediction = {
   reasoning: next.reasons.slice(0, 5),
   predictedAt: new Date().toISOString(),
   calibrationApplied: calibrated.calibrationApplied,
+  selection: {
+    skipped: selected.skipped,
+    reason: selected.reason
+  },
   actualRating: null,
   outcomeAt: null
 };
