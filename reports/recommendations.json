@@ -1,0 +1,175 @@
+[
+  {
+    "title": "If Beale Street Could Talk",
+    "year": 2018,
+    "lineageScore": 64,
+    "tagScore": 7.2,
+    "totalScore": 67.6,
+    "confidence": "B",
+    "lineageReasons": [
+      {
+        "category": "directors",
+        "value": "Barry Jenkins",
+        "signalScore": 9
+      },
+      {
+        "category": "writers",
+        "value": "Barry Jenkins",
+        "signalScore": 8
+      },
+      {
+        "category": "producers",
+        "value": "Adele Romanski",
+        "signalScore": 7
+      },
+      {
+        "category": "producers",
+        "value": "Dede Gardner",
+        "signalScore": 7
+      },
+      {
+        "category": "producers",
+        "value": "Jeremy Kleiner",
+        "signalScore": 7
+      },
+      {
+        "category": "cinematographers",
+        "value": "James Laxton",
+        "signalScore": 6
+      },
+      {
+        "category": "productionCompanies",
+        "value": "Plan B Entertainment",
+        "signalScore": 5
+      },
+      {
+        "category": "editors",
+        "value": "Joi McMillon",
+        "signalScore": 5
+      },
+      {
+        "category": "editors",
+        "value": "Nat Sanders",
+        "signalScore": 5
+      },
+      {
+        "category": "composers",
+        "value": "Nicholas Britell",
+        "signalScore": 5
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "memory",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "intimate-drama",
+        "signalScore": 2
+      },
+      {
+        "category": "tags",
+        "value": "romance",
+        "signalScore": 1.6
+      }
+    ]
+  },
+  {
+    "title": "Prisoners",
+    "year": 2013,
+    "lineageScore": 34,
+    "tagScore": 7.6,
+    "totalScore": 37.8,
+    "confidence": "C",
+    "lineageReasons": [
+      {
+        "category": "directors",
+        "value": "Denis Villeneuve",
+        "signalScore": 18
+      },
+      {
+        "category": "composers",
+        "value": "Jóhann Jóhannsson",
+        "signalScore": 10
+      },
+      {
+        "category": "cinematographers",
+        "value": "Roger Deakins",
+        "signalScore": 6
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "crime",
+        "signalScore": 2
+      },
+      {
+        "category": "tags",
+        "value": "grief",
+        "signalScore": 2
+      }
+    ]
+  },
+  {
+    "title": "The Zone of Interest",
+    "year": 2023,
+    "lineageScore": 18,
+    "tagScore": 5.2,
+    "totalScore": 20.6,
+    "confidence": "D",
+    "lineageReasons": [
+      {
+        "category": "productionCompanies",
+        "value": "A24",
+        "signalScore": 13
+      },
+      {
+        "category": "productionCompanies",
+        "value": "Film4",
+        "signalScore": 5
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "horror",
+        "signalScore": 1.6
+      }
+    ]
+  },
+  {
+    "title": "Enemy",
+    "year": 2013,
+    "lineageScore": 18,
+    "tagScore": 3.6,
+    "totalScore": 19.8,
+    "confidence": "D",
+    "lineageReasons": [
+      {
+        "category": "directors",
+        "value": "Denis Villeneuve",
+        "signalScore": 18
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "identity",
+        "signalScore": 3.6
+      }
+    ]
+  }
+]

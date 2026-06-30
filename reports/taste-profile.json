@@ -1,0 +1,248 @@
+[
+  {
+    "category": "directors",
+    "label": "Director",
+    "name": "Alex Garland",
+    "score": 23.4,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Alex Garland",
+    "score": 20.8,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "producers",
+    "label": "Producer",
+    "name": "Allon Reich",
+    "score": 18.200000000000003,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "producers",
+    "label": "Producer",
+    "name": "Andrew Macdonald",
+    "score": 18.200000000000003,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "directors",
+    "label": "Director",
+    "name": "Denis Villeneuve",
+    "score": 18,
+    "appearances": 2,
+    "films": [
+      "Arrival (2016)",
+      "Sicario (2015)"
+    ]
+  },
+  {
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "name": "Rob Hardy",
+    "score": 15.600000000000001,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "A24",
+    "score": 13,
+    "appearances": 3,
+    "films": [
+      "Civil War (2024)",
+      "Moonlight (2016)",
+      "Past Lives (2023)"
+    ]
+  },
+  {
+    "category": "composers",
+    "label": "Composer",
+    "name": "Ben Salisbury",
+    "score": 13,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "DNA Films",
+    "score": 13,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "composers",
+    "label": "Composer",
+    "name": "Geoff Barrow",
+    "score": 13,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Civil War (2024)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "editors",
+    "label": "Editor",
+    "name": "Joe Walker",
+    "score": 10,
+    "appearances": 2,
+    "films": [
+      "Arrival (2016)",
+      "Sicario (2015)"
+    ]
+  },
+  {
+    "category": "composers",
+    "label": "Composer",
+    "name": "Jóhann Jóhannsson",
+    "score": 10,
+    "appearances": 2,
+    "films": [
+      "Arrival (2016)",
+      "Sicario (2015)"
+    ]
+  },
+  {
+    "category": "directors",
+    "label": "Director",
+    "name": "Barry Jenkins",
+    "score": 9,
+    "appearances": 1,
+    "films": [
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "sci-fi",
+    "score": 8.4,
+    "appearances": 3,
+    "films": [
+      "Annihilation (2018)",
+      "Arrival (2016)",
+      "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Barry Jenkins",
+    "score": 8,
+    "appearances": 1,
+    "films": [
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Eric Heisserer",
+    "score": 8,
+    "appearances": 1,
+    "films": [
+      "Arrival (2016)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Tarell Alvin McCraney",
+    "score": 8,
+    "appearances": 1,
+    "films": [
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Taylor Sheridan",
+    "score": 8,
+    "appearances": 1,
+    "films": [
+      "Sicario (2015)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Ted Chiang",
+    "score": 8,
+    "appearances": 1,
+    "films": [
+      "Arrival (2016)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "identity",
+    "score": 5.4,
+    "appearances": 2,
+    "films": [
+      "Annihilation (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "memory",
+    "score": 5.4,
+    "appearances": 2,
+    "films": [
+      "Moonlight (2016)",
+      "Past Lives (2023)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "moral-ambiguity",
+    "score": 5.4,
+    "appearances": 2,
+    "films": [
+      "Civil War (2024)",
+      "Sicario (2015)"
+    ]
+  }
+]

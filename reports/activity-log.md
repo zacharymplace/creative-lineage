@@ -1,0 +1,16 @@
+# TasteGraph Activity Log
+
+## promote-watchlist-rating
+
+Timestamp: 2026-06-30T03:24:35.322Z
+Film: Civil War (civil-war-2024)
+Rating: 4
+Status: candidate → rated
+
+## unpromote-watchlist-rating
+
+Timestamp: 2026-06-30T03:24:35.208Z
+Film: Civil War (civil-war-2024)
+Removed rating: 4
+Status: rated → candidate
+

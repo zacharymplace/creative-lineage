@@ -1,0 +1,109 @@
+{
+  "films": 11,
+  "ratings": 7,
+  "watchlistItems": 3,
+  "watchlistStatusCounts": {
+    "rated": 1,
+    "candidate": 2
+  },
+  "profileSignals": 22,
+  "recommendations": 4,
+  "candidateSuggestions": 12,
+  "activityEvents": 2,
+  "topSignals": [
+    {
+      "name": "Alex Garland",
+      "label": "Director",
+      "score": 23.4,
+      "appearances": 3
+    },
+    {
+      "name": "Alex Garland",
+      "label": "Writer",
+      "score": 20.8,
+      "appearances": 3
+    },
+    {
+      "name": "Allon Reich",
+      "label": "Producer",
+      "score": 18.2,
+      "appearances": 3
+    },
+    {
+      "name": "Andrew Macdonald",
+      "label": "Producer",
+      "score": 18.2,
+      "appearances": 3
+    },
+    {
+      "name": "Denis Villeneuve",
+      "label": "Director",
+      "score": 18,
+      "appearances": 2
+    },
+    {
+      "name": "Rob Hardy",
+      "label": "Cinematographer",
+      "score": 15.6,
+      "appearances": 3
+    },
+    {
+      "name": "A24",
+      "label": "Production Company",
+      "score": 13,
+      "appearances": 3
+    },
+    {
+      "name": "Ben Salisbury",
+      "label": "Composer",
+      "score": 13,
+      "appearances": 3
+    }
+  ],
+  "topRecommendations": [
+    {
+      "title": "If Beale Street Could Talk",
+      "year": 2018,
+      "confidence": "B",
+      "totalScore": 67.6
+    },
+    {
+      "title": "Prisoners",
+      "year": 2013,
+      "confidence": "C",
+      "totalScore": 37.8
+    },
+    {
+      "title": "The Zone of Interest",
+      "year": 2023,
+      "confidence": "D",
+      "totalScore": 20.6
+    },
+    {
+      "title": "Enemy",
+      "year": 2013,
+      "confidence": "D",
+      "totalScore": 19.8
+    }
+  ],
+  "recentActivity": [
+    {
+      "ts": "2026-06-30T03:24:35.322Z",
+      "action": "promote-watchlist-rating",
+      "filmId": "civil-war-2024",
+      "title": "Civil War",
+      "rating": 4,
+      "previousStatus": "candidate",
+      "nextStatus": "rated"
+    },
+    {
+      "ts": "2026-06-30T03:24:35.208Z",
+      "action": "unpromote-watchlist-rating",
+      "filmId": "civil-war-2024",
+      "title": "Civil War",
+      "removedRating": 4,
+      "previousStatus": "rated",
+      "nextStatus": "candidate"
+    }
+  ]
+}
