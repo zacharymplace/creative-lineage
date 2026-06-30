@@ -1,4 +1,4 @@
-# TasteGraph Candidate Research Suggestions
+# Creative Lineage Candidate Research Suggestions
 
 ## Alex Garland
 

@@ -1,4 +1,4 @@
-# TasteGraph State Summary
+# Creative Lineage State Summary
 
 ## System Counts
 
@@ -40,4 +40,4 @@
 
 ## Operating Interpretation
 
-TasteGraph is operating as a closed creative-lineage loop: rated films generate profile signals, profile signals score recommendations, recommendations feed the watchlist, and promotion/correction actions update ratings with an activity trail.
+Creative Lineage is operating as a closed creative-lineage loop: rated films generate profile signals, profile signals score recommendations, recommendations feed the watchlist, and promotion/correction actions update ratings with an activity trail.

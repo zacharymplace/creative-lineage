@@ -6,7 +6,7 @@ const strongest = profile
   .filter((signal) => signal.category !== "tags")
   .slice(0, 12);
 
-const lines = ["# TasteGraph Candidate Research Suggestions", ""];
+const lines = ["# Creative Lineage Candidate Research Suggestions", ""];
 
 for (const signal of strongest) {
   lines.push(`## ${signal.name}`);

@@ -1,4 +1,4 @@
-# TasteGraph Activity Log
+# Creative Lineage Activity Log
 
 ## promote-watchlist-rating
 

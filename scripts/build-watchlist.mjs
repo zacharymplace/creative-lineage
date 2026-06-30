@@ -31,7 +31,7 @@ const rows = watchlist.map((entry) => {
 
 rows.sort((a, b) => b.totalScore - a.totalScore || a.title.localeCompare(b.title));
 
-const lines = ["# TasteGraph Watchlist", ""];
+const lines = ["# Creative Lineage Watchlist", ""];
 
 for (const row of rows) {
   lines.push(`## ${row.title} (${row.year})`);
