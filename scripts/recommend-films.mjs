@@ -79,7 +79,7 @@ const recommendations = films
       }
     }
 
-    const totalScore = lineageScore + tagScore * 0.5;
+    const totalScore = lineageScore + tagScore * 0.5 + questionnaireBoost * 0.1;
 
     return {
       title: film.title,
