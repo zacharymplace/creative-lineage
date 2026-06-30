@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T15:53:24.196Z",
+  "generatedAt": "2026-06-30T15:55:39.173Z",
   "source": "interest-lanes/reports/summary.json",
   "next": {
     "id": "film",
@@ -9,7 +9,7 @@
     "priority": 0,
     "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
     "nextCandidate": null,
-    "source": null
+    "source": "reports/operator-brief.json"
   },
   "candidates": [
     {
@@ -19,7 +19,7 @@
       "priority": 0,
       "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
       "nextCandidate": null,
-      "source": null
+      "source": "reports/operator-brief.json"
     },
     {
       "id": "physical-builds-robots",
@@ -45,7 +45,7 @@
       "priority": 2,
       "nextAction": "Connect TasteGraph status output into the interest lane registry.",
       "nextCandidate": null,
-      "source": null
+      "source": "external:TasteGraph"
     },
     {
       "id": "places-trips",
@@ -93,7 +93,7 @@
       "priority": 6,
       "nextAction": "Use the next music recommendation after the film queue is stable.",
       "nextCandidate": null,
-      "source": null
+      "source": "music-lineage/reports/status.json"
     },
     {
       "id": "books",
@@ -102,7 +102,7 @@
       "priority": 7,
       "nextAction": "Use the next book recommendation when the film lane needs rest.",
       "nextCandidate": null,
-      "source": null
+      "source": "book-lineage/reports/profile.json"
     }
   ]
 }

@@ -1,4 +1,21 @@
 import fs from "node:fs";
+function laneReportPath(lane) {
+  if (lane.report) return lane.report;
+
+  const fallbackReports = {
+    film: "reports/operator-brief.json",
+    music: "music-lineage/reports/status.json",
+    books: "book-lineage/reports/profile.json",
+    games: "interest-lanes/games/reports/status.json",
+    "visual-culture": "interest-lanes/visual-culture/reports/status.json",
+    "food-restaurants": "external:TasteGraph",
+    "physical-builds": "interest-lanes/physical-builds/reports/status.json",
+    places: "interest-lanes/places/reports/status.json"
+  };
+
+  return fallbackReports[lane.id] ?? null;
+}
+
 
 function readJson(path, fallback = null) {
   if (!fs.existsSync(path)) return fallback;

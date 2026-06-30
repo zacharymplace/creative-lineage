@@ -1,6 +1,6 @@
 # Interest Lanes Next Action
 
-Generated: 2026-06-30T15:53:24.196Z
+Generated: 2026-06-30T15:55:39.173Z
 
 ## Next action
 
@@ -8,7 +8,7 @@ Generated: 2026-06-30T15:53:24.196Z
 
 - Action: Watch Prisoners (2013), then capture a post-watch questionnaire.
 - Status: **active**
-- Source: `null`
+- Source: `reports/operator-brief.json`
 
 ## Queue
 
