@@ -2,12 +2,12 @@
 
 - Total lanes: **8**
 - Active lanes: **5**
-- Seed lanes: **3**
+- Seed lanes: **2**
 - Hold lanes: **0**
 
 ## Next lane action
 
-- **Food / Restaurants** — Seed with favorite restaurants, dishes, and repeatable home meals.
+- **Physical Builds / Robots** — Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates.
 
 ## Lanes
 
@@ -53,11 +53,13 @@
 
 ### Food / Restaurants
 
-- Status: **seed**
+- Status: **external-active**
 - Purpose: Track restaurants, meals, cuisines, cooking ideas, and taste patterns.
 - Inputs: restaurants, dishes, locations, cuisine tags
 - Outputs: food recommendations, home cooking ideas, local shortlist
-- Next action: Seed with favorite restaurants, dishes, and repeatable home meals.
+- Next action: Connect TasteGraph status output into the interest lane registry.
+- External system: **TasteGraph**
+- External role: food and restaurant recommendation engine
 
 ### Physical Builds / Robots
 

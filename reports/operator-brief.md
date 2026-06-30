@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T15:02:30.522Z
+Generated: 2026-06-30T15:04:23.319Z
 
 ## Status
 
@@ -42,10 +42,10 @@ Generated: 2026-06-30T15:02:30.522Z
 
 - Total lanes: **8**
 - Active: **5**
-- Seed: **3**
+- Seed: **2**
 - Hold: **0**
-- Next lane: **Food / Restaurants**
-- Lane action: Seed with favorite restaurants, dishes, and repeatable home meals.
+- Next lane: **Physical Builds / Robots**
+- Lane action: Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates.
 - Source: `interest-lanes/reports/status.json`
 ## Outcome resolution queue
 

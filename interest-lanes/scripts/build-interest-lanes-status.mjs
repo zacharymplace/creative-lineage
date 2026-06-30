@@ -7,7 +7,7 @@ const jsonPath = "interest-lanes/reports/status.json";
 const lanes = JSON.parse(fs.readFileSync(registryPath, "utf8"));
 
 const required = ["id", "name", "status", "purpose", "inputs", "outputs", "nextAction"];
-const allowedStatuses = new Set(["active", "seed", "hold"]);
+const allowedStatuses = new Set(["active", "external-active", "seed", "hold"]);
 
 for (const lane of lanes) {
   for (const key of required) {

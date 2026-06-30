@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T15:02:30.522Z",
+  "generatedAt": "2026-06-30T15:04:23.319Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -140,26 +140,28 @@
     "counts": {
       "total": 8,
       "active": 5,
-      "seed": 3,
-      "hold": 0
+      "seed": 2,
+      "hold": 0,
+      "external-active": 1
     },
     "nextLane": {
-      "id": "food-restaurants",
-      "name": "Food / Restaurants",
+      "id": "physical-builds-robots",
+      "name": "Physical Builds / Robots",
       "status": "seed",
-      "purpose": "Track restaurants, meals, cuisines, cooking ideas, and taste patterns.",
+      "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
       "inputs": [
-        "restaurants",
-        "dishes",
-        "locations",
-        "cuisine tags"
+        "devices",
+        "parts",
+        "missions",
+        "constraints",
+        "budgets"
       ],
       "outputs": [
-        "food recommendations",
-        "home cooking ideas",
-        "local shortlist"
+        "build queue",
+        "robot roadmap",
+        "purchase candidates"
       ],
-      "nextAction": "Seed with favorite restaurants, dishes, and repeatable home meals."
+      "nextAction": "Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates."
     },
     "lanes": [
       {
@@ -256,7 +258,7 @@
       {
         "id": "food-restaurants",
         "name": "Food / Restaurants",
-        "status": "seed",
+        "status": "external-active",
         "purpose": "Track restaurants, meals, cuisines, cooking ideas, and taste patterns.",
         "inputs": [
           "restaurants",
@@ -269,7 +271,13 @@
           "home cooking ideas",
           "local shortlist"
         ],
-        "nextAction": "Seed with favorite restaurants, dishes, and repeatable home meals."
+        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
+        "externalSystem": {
+          "name": "TasteGraph",
+          "type": "repo",
+          "role": "food and restaurant recommendation engine"
+        },
+        "report": null
       },
       {
         "id": "physical-builds-robots",
