@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T20:01:14.772Z",
+  "generatedAt": "2026-06-30T20:18:53.324Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-06-30T20:01:14.464Z",
+    "generatedAt": "2026-06-30T20:18:52.996Z",
     "counts": {
       "total": 8,
       "active": 8,
@@ -513,7 +513,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-06-30T20:01:14.569Z",
+    "generatedAt": "2026-06-30T20:18:53.105Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -621,7 +621,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-06-30T20:01:14.670Z",
+    "generatedAt": "2026-06-30T20:18:53.210Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -754,6 +754,12 @@
         "rotationPressure": 5.03
       }
     ]
+  },
+  "governedAction": {
+    "mode": "rotate",
+    "lane": "Music",
+    "action": "Use the next music recommendation after the film queue is stable.",
+    "reason": "Rotation pressure exceeds current next by 7.07."
   },
   "nextAction": "Watch Prisoners (2013), then run questionnaire:add to capture contributor-specific signals."
 }

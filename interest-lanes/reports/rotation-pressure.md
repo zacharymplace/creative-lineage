@@ -1,6 +1,6 @@
 # Interest Lane Rotation Pressure
 
-Generated: 2026-06-30T20:01:14.670Z
+Generated: 2026-06-30T20:18:53.210Z
 
 ## Recommended rotation
 

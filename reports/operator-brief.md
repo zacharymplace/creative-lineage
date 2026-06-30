@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T20:01:14.772Z
+Generated: 2026-06-30T20:18:53.324Z
 
 ## Status
 
@@ -64,6 +64,13 @@ Generated: 2026-06-30T20:01:14.772Z
 ## Outcome resolution queue
 
 - No unresolved outcome resolution candidate found.
+
+## Recommended governed action
+
+- Mode: **rotate**
+- Lane: **Music**
+- Action: Use the next music recommendation after the film queue is stable.
+- Reason: Rotation pressure exceeds current next by 7.07.
 
 ## Recommended next action
 

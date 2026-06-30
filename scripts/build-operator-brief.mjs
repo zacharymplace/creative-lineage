@@ -31,8 +31,40 @@ const interestNext = readJson("interest-lanes/reports/next.json", null);
 const resolutionQueue = readJsonIfExists(resolutionQueuePath);
 const nextResolution = resolutionQueue?.next ?? null;
 
+function pressureValue(item) {
+  return item?.pressure ?? item?.rotationPressure ?? item?.score ?? item?.pressureScore ?? item?.priority ?? null;
+}
+
+function buildGovernedAction({ interestNext, rotationPressure }) {
+  const current = interestNext?.next ?? null;
+  const rotation = rotationPressure?.recommendedRotation ?? null;
+  const currentPressure = pressureValue(rotationPressure?.currentNext) ?? pressureValue(current);
+  const rotationValue = pressureValue(rotation);
+
+  if (rotation && Number.isFinite(rotationValue) && Number.isFinite(currentPressure)) {
+    const delta = rotationValue - currentPressure;
+    if (delta >= 1) {
+      return {
+        mode: "rotate",
+        lane: rotation.name ?? rotation.id,
+        action: rotation.nextAction ?? rotation.action,
+        reason: `Rotation pressure exceeds current next by ${delta.toFixed(2)}.`
+      };
+    }
+  }
+
+  return {
+    mode: "continue",
+    lane: current?.name ?? "Film",
+    action: current?.nextAction ?? "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+    reason: "Current next action remains inside rotation tolerance."
+  };
+}
+
 const rotationPressurePath = "interest-lanes/reports/rotation-pressure.json";
 const rotationPressure = readJson(rotationPressurePath, null);
+
+const governedAction = buildGovernedAction({ interestNext, rotationPressure });
 
 const brief = {
   ok: true,
@@ -53,6 +85,7 @@ const brief = {
   interestSummary,
   interestNext,
   rotationPressure,
+  governedAction,
   nextAction: nextWatch
     ? `Watch ${nextWatch.title} (${nextWatch.year}), then run questionnaire:add to capture contributor-specific signals.`
     : "Add more candidate films or ratings to restore the recommendation queue."
@@ -182,6 +215,14 @@ if (nextResolution) {
 }
 
 lines.push("");
+lines.push("## Recommended governed action");
+lines.push("");
+lines.push(`- Mode: **${brief.governedAction.mode}**`);
+lines.push(`- Lane: **${brief.governedAction.lane}**`);
+lines.push(`- Action: ${brief.governedAction.action}`);
+lines.push(`- Reason: ${brief.governedAction.reason}`);
+lines.push("");
+
 lines.push("## Recommended next action");
 lines.push("");
 lines.push(brief.nextAction);
