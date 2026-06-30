@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { applyCalibration } from "./apply-calibration.mjs";
+import { appendPredictionIfNew } from "./prediction-ledger.mjs";
 
 execFileSync("npm", ["run", "book:check"], { stdio: "pipe" });
 
@@ -43,12 +44,6 @@ const prediction = {
   outcomeAt: null
 };
 
-const predictions = JSON.parse(fs.readFileSync("outcome-ledger/data/predictions.json", "utf8"));
-predictions.push(prediction);
+const result = appendPredictionIfNew(prediction);
 
-fs.writeFileSync("outcome-ledger/data/predictions.json", JSON.stringify(predictions, null, 2) + "\n");
-
-console.log(JSON.stringify({
-  ok: true,
-  prediction
-}, null, 2));
+console.log(JSON.stringify(result, null, 2));
