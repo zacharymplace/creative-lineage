@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "counts": {
+    "played": 5,
+    "candidates": 5,
+    "signals": 24
+  },
+  "topSignals": [
+    {
+      "signal": "exploration",
+      "score": 9.5
+    },
+    {
+      "signal": "boss-design",
+      "score": 5
+    },
+    {
+      "signal": "character-writing",
+      "score": 5
+    },
+    {
+      "signal": "choice-consequence",
+      "score": 5
+    },
+    {
+      "signal": "combat-feel",
+      "score": 5
+    },
+    {
+      "signal": "environmental-storytelling",
+      "score": 5
+    },
+    {
+      "signal": "fast-iteration",
+      "score": 5
+    },
+    {
+      "signal": "identity-systems",
+      "score": 5
+    },
+    {
+      "signal": "meta-progression",
+      "score": 5
+    },
+    {
+      "signal": "open-world",
+      "score": 5
+    }
+  ],
+  "nextCandidate": {
+    "id": "outer-wilds-2019",
+    "title": "Outer Wilds",
+    "year": 2019,
+    "reason": "High-signal exploration and knowledge-loop design."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "played": [
+    {
+      "id": "elden-ring-2022",
+      "title": "Elden Ring",
+      "year": 2022,
+      "rating": 5,
+      "signals": ["open-world", "systems-depth", "exploration", "boss-design", "environmental-storytelling"]
+    },
+    {
+      "id": "hades-2020",
+      "title": "Hades",
+      "year": 2020,
+      "rating": 5,
+      "signals": ["roguelite", "fast-iteration", "character-writing", "combat-feel", "meta-progression"]
+    },
+    {
+      "id": "stardew-valley-2016",
+      "title": "Stardew Valley",
+      "year": 2016,
+      "rating": 4.5,
+      "signals": ["cozy-systems", "progression", "routine-loop", "crafting", "low-friction-play"]
+    },
+    {
+      "id": "disco-elysium-2019",
+      "title": "Disco Elysium",
+      "year": 2019,
+      "rating": 5,
+      "signals": ["writing", "roleplay", "identity-systems", "political-worldbuilding", "choice-consequence"]
+    },
+    {
+      "id": "zelda-breath-of-the-wild-2017",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "year": 2017,
+      "rating": 4.5,
+      "signals": ["exploration", "physics-sandbox", "emergent-play", "minimal-guidance", "world-feel"]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "outer-wilds-2019",
+      "title": "Outer Wilds",
+      "year": 2019,
+      "reason": "High-signal exploration and knowledge-loop design."
+    },
+    {
+      "id": "balatro-2024",
+      "title": "Balatro",
+      "year": 2024,
+      "reason": "Compact mechanical depth and repeatable scoring loops."
+    },
+    {
+      "id": "hollow-knight-2017",
+      "title": "Hollow Knight",
+      "year": 2017,
+      "reason": "Strong exploration, atmosphere, progression, and boss design."
+    },
+    {
+      "id": "return-of-the-obra-dinn-2018",
+      "title": "Return of the Obra Dinn",
+      "year": 2018,
+      "reason": "Deduction-first design and unusual information architecture."
+    },
+    {
+      "id": "factorio-2020",
+      "title": "Factorio",
+      "year": 2020,
+      "reason": "Automation, optimization, systems thinking, and scaling pressure."
+    }
+  ]
+}
