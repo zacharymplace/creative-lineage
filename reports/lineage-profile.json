@@ -59,6 +59,19 @@
     ]
   },
   {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "A24",
+    "score": 17,
+    "appearances": 4,
+    "films": [
+      "Civil War (2024)",
+      "First Reformed (2017)",
+      "Moonlight (2016)",
+      "Past Lives (2023)"
+    ]
+  },
+  {
     "category": "cinematographers",
     "label": "Cinematographer",
     "name": "Rob Hardy",
@@ -68,18 +81,6 @@
       "Annihilation (2018)",
       "Civil War (2024)",
       "Ex Machina (2014)"
-    ]
-  },
-  {
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "name": "A24",
-    "score": 13,
-    "appearances": 3,
-    "films": [
-      "Civil War (2024)",
-      "Moonlight (2016)",
-      "Past Lives (2023)"
     ]
   },
   {
@@ -119,6 +120,28 @@
     ]
   },
   {
+    "category": "producers",
+    "label": "Producer",
+    "name": "Christine Vachon",
+    "score": 11.200000000000001,
+    "appearances": 2,
+    "films": [
+      "First Reformed (2017)",
+      "Past Lives (2023)"
+    ]
+  },
+  {
+    "category": "producers",
+    "label": "Producer",
+    "name": "David Hinojosa",
+    "score": 11.200000000000001,
+    "appearances": 2,
+    "films": [
+      "First Reformed (2017)",
+      "Past Lives (2023)"
+    ]
+  },
+  {
     "category": "editors",
     "label": "Editor",
     "name": "Joe Walker",
@@ -141,6 +164,17 @@
     ]
   },
   {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "Film4",
+    "score": 9,
+    "appearances": 2,
+    "films": [
+      "Ex Machina (2014)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
     "category": "directors",
     "label": "Director",
     "name": "Barry Jenkins",
@@ -160,6 +194,17 @@
       "Annihilation (2018)",
       "Arrival (2016)",
       "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "Killer Films",
+    "score": 8,
+    "appearances": 2,
+    "films": [
+      "First Reformed (2017)",
+      "Past Lives (2023)"
     ]
   },
   {
@@ -216,11 +261,24 @@
     "category": "tags",
     "label": "Taste Tag",
     "name": "identity",
-    "score": 5.4,
-    "appearances": 2,
+    "score": 7.800000000000001,
+    "appearances": 3,
     "films": [
       "Annihilation (2018)",
-      "Moonlight (2016)"
+      "Moonlight (2016)",
+      "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "moral-ambiguity",
+    "score": 7.800000000000001,
+    "appearances": 3,
+    "films": [
+      "Civil War (2024)",
+      "First Reformed (2017)",
+      "Sicario (2015)"
     ]
   },
   {
@@ -237,12 +295,12 @@
   {
     "category": "tags",
     "label": "Taste Tag",
-    "name": "moral-ambiguity",
-    "score": 5.4,
+    "name": "horror",
+    "score": 4.800000000000001,
     "appearances": 2,
     "films": [
-      "Civil War (2024)",
-      "Sicario (2015)"
+      "Annihilation (2018)",
+      "Under the Skin (2013)"
     ]
   }
 ]

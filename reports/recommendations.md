@@ -22,12 +22,33 @@ Taste-tag reasons:
 - intimate-drama; signal 2.0
 - romance; signal 1.6
 
+## The Zone of Interest (2023)
+
+Confidence: **B**
+Total score: **58.2**
+Lineage score: **53.2**
+Tag score: **10.0**
+
+Lineage reasons:
+- A24 via productionCompanies; signal 17.0
+- Film4 via productionCompanies; signal 9.0
+- Jonathan Glazer via directors; signal 7.2
+- Jonathan Glazer via writers; signal 6.4
+- James Wilson via producers; signal 5.6
+- Paul Watts via editors; signal 4.0
+- Mica Levi via composers; signal 4.0
+
+Taste-tag reasons:
+- moral-ambiguity; signal 5.2
+- horror; signal 3.2
+- formalism; signal 1.6
+
 ## Prisoners (2013)
 
 Confidence: **C**
-Total score: **37.8**
+Total score: **38.6**
 Lineage score: **34.0**
-Tag score: **7.6**
+Tag score: **9.2**
 
 Lineage reasons:
 - Denis Villeneuve via directors; signal 18.0
@@ -35,42 +56,41 @@ Lineage reasons:
 - Roger Deakins via cinematographers; signal 6.0
 
 Taste-tag reasons:
-- moral-ambiguity; signal 3.6
+- moral-ambiguity; signal 5.2
 - crime; signal 2.0
 - grief; signal 2.0
 
-## First Reformed (2017)
+## High Life (2018)
 
-Confidence: **C**
-Total score: **30.0**
-Lineage score: **28.2**
-Tag score: **3.6**
+Confidence: **D**
+Total score: **23.4**
+Lineage score: **17.0**
+Tag score: **12.8**
 
 Lineage reasons:
-- A24 via productionCompanies; signal 13.0
-- Christine Vachon via producers; signal 5.6
-- David Hinojosa via producers; signal 5.6
-- Killer Films via productionCompanies; signal 4.0
+- A24 via productionCompanies; signal 17.0
 
 Taste-tag reasons:
-- moral-ambiguity; signal 3.6
+- sci-fi; signal 5.6
+- moral-ambiguity; signal 5.2
+- isolation; signal 2.0
 
 ## Incendies (2010)
 
 Confidence: **D**
-Total score: **22.4**
+Total score: **23.2**
 Lineage score: **18.0**
-Tag score: **8.8**
+Tag score: **10.4**
 
 Lineage reasons:
 - Denis Villeneuve via directors; signal 18.0
 
 Taste-tag reasons:
+- moral-ambiguity; signal 5.2
 - memory; signal 3.6
-- moral-ambiguity; signal 3.6
 - war; signal 1.6
 
-## The Zone of Interest (2023)
+## Enemy (2013)
 
 Confidence: **D**
 Total score: **20.6**
@@ -78,52 +98,8 @@ Lineage score: **18.0**
 Tag score: **5.2**
 
 Lineage reasons:
-- A24 via productionCompanies; signal 13.0
-- Film4 via productionCompanies; signal 5.0
-
-Taste-tag reasons:
-- moral-ambiguity; signal 3.6
-- horror; signal 1.6
-
-## Enemy (2013)
-
-Confidence: **D**
-Total score: **19.8**
-Lineage score: **18.0**
-Tag score: **3.6**
-
-Lineage reasons:
 - Denis Villeneuve via directors; signal 18.0
 
 Taste-tag reasons:
-- identity; signal 3.6
-
-## High Life (2018)
-
-Confidence: **D**
-Total score: **18.6**
-Lineage score: **13.0**
-Tag score: **11.2**
-
-Lineage reasons:
-- A24 via productionCompanies; signal 13.0
-
-Taste-tag reasons:
-- sci-fi; signal 5.6
-- moral-ambiguity; signal 3.6
-- isolation; signal 2.0
-
-## Under the Skin (2013)
-
-Confidence: **Low**
-Total score: **7.6**
-Lineage score: **5.0**
-Tag score: **5.2**
-
-Lineage reasons:
-- Film4 via productionCompanies; signal 5.0
-
-Taste-tag reasons:
-- identity; signal 3.6
-- horror; signal 1.6
+- identity; signal 5.2
 

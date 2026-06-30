@@ -404,7 +404,7 @@
       "label": "First Reformed",
       "title": "First Reformed",
       "year": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "film:high-life-2018",
@@ -476,7 +476,7 @@
       "label": "Under the Skin",
       "title": "Under the Skin",
       "year": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:aaron-ryder",
@@ -1219,7 +1219,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "cinematographers:andr-turpin->film:incendies-2010",
@@ -1258,7 +1258,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "cinematographers:james-laxton->film:if-beale-street-could-talk-2018",
@@ -1453,7 +1453,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:christopher-bear->film:past-lives-2023",
@@ -1609,7 +1609,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:nicholas-britell->film:if-beale-street-could-talk-2018",
@@ -1843,7 +1843,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "directors:paul-schrader->film:first-reformed-2017",
@@ -1856,7 +1856,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:barney-pilling->film:annihilation-2018",
@@ -1882,7 +1882,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:gary-d-roach->film:prisoners-2013",
@@ -2090,7 +2090,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:aaron-ryder->film:arrival-2016",
@@ -2298,7 +2298,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:christine-vachon->film:past-lives-2023",
@@ -2376,7 +2376,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:david-hinojosa->film:past-lives-2023",
@@ -2441,7 +2441,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:edward-mcdonnell->film:sicario-2015",
@@ -2493,7 +2493,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:gary-hamilton->film:first-reformed-2017",
@@ -2506,7 +2506,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:greg-clark->film:first-reformed-2017",
@@ -2519,7 +2519,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:gregory-goodman->film:civil-war-2024",
@@ -2545,7 +2545,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:james-wilson->film:the-zone-of-interest-2023",
@@ -2571,7 +2571,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:jeremy-kleiner->film:if-beale-street-could-talk-2018",
@@ -2701,7 +2701,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:niv-fichman->film:enemy-2013",
@@ -2844,7 +2844,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:a24->film:high-life-2018",
@@ -2961,7 +2961,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:black-label-media->film:sicario-2015",
@@ -3065,7 +3065,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:filmnation-entertainment->film:arrival-2016",
@@ -3091,7 +3091,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:killer-films->film:past-lives-2023",
@@ -3195,7 +3195,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:skydance-media->film:annihilation-2018",
@@ -3468,7 +3468,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:jos-saramago->film:enemy-2013",
@@ -3507,7 +3507,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:paul-schrader->film:first-reformed-2017",
@@ -3520,7 +3520,7 @@
       "filmId": "first-reformed-2017",
       "filmTitle": "First Reformed",
       "filmYear": 2017,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:tarell-alvin-mccraney->film:moonlight-2016",
@@ -3598,7 +3598,7 @@
       "filmId": "under-the-skin-2013",
       "filmTitle": "Under the Skin",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     }
   ]
 }

@@ -5,9 +5,9 @@
     "category": "productionCompanies",
     "label": "Production Company",
     "filmCount": 6,
-    "ratedFilmCount": 3,
+    "ratedFilmCount": 4,
     "averageRating": 4.3,
-    "ratedScoreTotal": 13,
+    "ratedScoreTotal": 17,
     "films": [
       {
         "id": "moonlight-2016",
@@ -19,7 +19,7 @@
         "id": "first-reformed-2017",
         "title": "First Reformed",
         "year": 2017,
-        "rating": null
+        "rating": 4
       },
       {
         "id": "high-life-2018",
@@ -360,6 +360,36 @@
     ]
   },
   {
+    "id": "productionCompanies:Film4",
+    "name": "Film4",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 3,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "ex-machina-2014",
+        "title": "Ex Machina",
+        "year": 2014,
+        "rating": 5
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": null
+      }
+    ]
+  },
+  {
     "id": "editors:Joe Walker",
     "name": "Joe Walker",
     "category": "editors",
@@ -384,32 +414,74 @@
     ]
   },
   {
-    "id": "productionCompanies:Film4",
-    "name": "Film4",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 3,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
+    "id": "producers:Christine Vachon",
+    "name": "Christine Vachon",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
     "films": [
       {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
       },
       {
-        "id": "ex-machina-2014",
-        "title": "Ex Machina",
-        "year": 2014,
-        "rating": 5
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
+        "id": "past-lives-2023",
+        "title": "Past Lives",
         "year": 2023,
-        "rating": null
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:David Hinojosa",
+    "name": "David Hinojosa",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      },
+      {
+        "id": "past-lives-2023",
+        "title": "Past Lives",
+        "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Killer Films",
+    "name": "Killer Films",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4,
+    "ratedScoreTotal": 8,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      },
+      {
+        "id": "past-lives-2023",
+        "title": "Past Lives",
+        "year": 2023,
+        "rating": 4
       }
     ]
   },
@@ -678,8 +750,8 @@
     ]
   },
   {
-    "id": "producers:Christine Vachon",
-    "name": "Christine Vachon",
+    "id": "producers:James Wilson",
+    "name": "James Wilson",
     "category": "producers",
     "label": "Producer",
     "filmCount": 2,
@@ -688,64 +760,112 @@
     "ratedScoreTotal": 4,
     "films": [
       {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
       },
       {
-        "id": "past-lives-2023",
-        "title": "Past Lives",
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
         "year": 2023,
-        "rating": 4
+        "rating": null
       }
     ]
   },
   {
-    "id": "producers:David Hinojosa",
-    "name": "David Hinojosa",
-    "category": "producers",
-    "label": "Producer",
+    "id": "directors:Jonathan Glazer",
+    "name": "Jonathan Glazer",
+    "category": "directors",
+    "label": "Director",
     "filmCount": 2,
     "ratedFilmCount": 1,
     "averageRating": 4,
     "ratedScoreTotal": 4,
     "films": [
       {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
       },
       {
-        "id": "past-lives-2023",
-        "title": "Past Lives",
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
         "year": 2023,
-        "rating": 4
+        "rating": null
       }
     ]
   },
   {
-    "id": "productionCompanies:Killer Films",
-    "name": "Killer Films",
-    "category": "productionCompanies",
-    "label": "Production Company",
+    "id": "writers:Jonathan Glazer",
+    "name": "Jonathan Glazer",
+    "category": "writers",
+    "label": "Writer",
     "filmCount": 2,
     "ratedFilmCount": 1,
     "averageRating": 4,
     "ratedScoreTotal": 4,
     "films": [
       {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
       },
       {
-        "id": "past-lives-2023",
-        "title": "Past Lives",
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
         "year": 2023,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "composers:Mica Levi",
+    "name": "Mica Levi",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 2,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
         "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "editors:Paul Watts",
+    "name": "Paul Watts",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 2,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "the-zone-of-interest-2023",
+        "title": "The Zone of Interest",
+        "year": 2023,
+        "rating": null
       }
     ]
   },
@@ -1092,6 +1212,24 @@
     ]
   },
   {
+    "id": "cinematographers:Alexander Dynan",
+    "name": "Alexander Dynan",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "editors:Barney Pilling",
     "name": "Barney Pilling",
     "category": "editors",
@@ -1105,6 +1243,60 @@
         "id": "annihilation-2018",
         "title": "Annihilation",
         "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "editors:Benjamin Rodriguez Jr.",
+    "name": "Benjamin Rodriguez Jr.",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:BFI",
+    "name": "BFI",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "composers:Brian Williams",
+    "name": "Brian Williams",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
         "rating": 4
       }
     ]
@@ -1182,6 +1374,24 @@
     ]
   },
   {
+    "id": "cinematographers:Daniel Landin",
+    "name": "Daniel Landin",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "composers:Daniel Rossen",
     "name": "Daniel Rossen",
     "category": "composers",
@@ -1195,6 +1405,24 @@
         "id": "past-lives-2023",
         "title": "Past Lives",
         "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Deepak Sikka",
+    "name": "Deepak Sikka",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
         "rating": 4
       }
     ]
@@ -1218,6 +1446,60 @@
     ]
   },
   {
+    "id": "producers:Frank Murray",
+    "name": "Frank Murray",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Gary Hamilton",
+    "name": "Gary Hamilton",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Greg Clark",
+    "name": "Greg Clark",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Gregory Goodman",
     "name": "Gregory Goodman",
     "category": "producers",
@@ -1231,6 +1513,24 @@
         "id": "civil-war-2024",
         "title": "Civil War",
         "year": 2024,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Jack Binder",
+    "name": "Jack Binder",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
         "rating": 4
       }
     ]
@@ -1290,6 +1590,42 @@
     ]
   },
   {
+    "id": "writers:Michel Faber",
+    "name": "Michel Faber",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Nick Wechsler",
+    "name": "Nick Wechsler",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Pamela Koffler",
     "name": "Pamela Koffler",
     "category": "producers",
@@ -1303,6 +1639,42 @@
         "id": "past-lives-2023",
         "title": "Past Lives",
         "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "directors:Paul Schrader",
+    "name": "Paul Schrader",
+    "category": "directors",
+    "label": "Director",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Paul Schrader",
+    "name": "Paul Schrader",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "first-reformed-2017",
+        "title": "First Reformed",
+        "year": 2017,
         "rating": 4
       }
     ]
@@ -1344,6 +1716,24 @@
     ]
   },
   {
+    "id": "productionCompanies:Silver Reel",
+    "name": "Silver Reel",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "under-the-skin-2013",
+        "title": "Under the Skin",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "productionCompanies:Skydance Media",
     "name": "Skydance Media",
     "category": "productionCompanies",
@@ -1362,122 +1752,20 @@
     ]
   },
   {
-    "id": "producers:James Wilson",
-    "name": "James Wilson",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 2,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "directors:Jonathan Glazer",
-    "name": "Jonathan Glazer",
-    "category": "directors",
-    "label": "Director",
-    "filmCount": 2,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Jonathan Glazer",
-    "name": "Jonathan Glazer",
+    "id": "writers:Walter Campbell",
+    "name": "Walter Campbell",
     "category": "writers",
     "label": "Writer",
-    "filmCount": 2,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
     "films": [
       {
         "id": "under-the-skin-2013",
         "title": "Under the Skin",
         "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Mica Levi",
-    "name": "Mica Levi",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 2,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Paul Watts",
-    "name": "Paul Watts",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 2,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "the-zone-of-interest-2023",
-        "title": "The Zone of Interest",
-        "year": 2023,
-        "rating": null
+        "rating": 4
       }
     ]
   },
@@ -1590,24 +1878,6 @@
     ]
   },
   {
-    "id": "cinematographers:Alexander Dynan",
-    "name": "Alexander Dynan",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "cinematographers:André Turpin",
     "name": "André Turpin",
     "category": "cinematographers",
@@ -1693,60 +1963,6 @@
         "id": "if-beale-street-could-talk-2018",
         "title": "If Beale Street Could Talk",
         "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Benjamin Rodriguez Jr.",
-    "name": "Benjamin Rodriguez Jr.",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:BFI",
-    "name": "BFI",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Brian Williams",
-    "name": "Brian Williams",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
         "rating": null
       }
     ]
@@ -1860,24 +2076,6 @@
     ]
   },
   {
-    "id": "cinematographers:Daniel Landin",
-    "name": "Daniel Landin",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "composers:Danny Bensi",
     "name": "Danny Bensi",
     "category": "composers",
@@ -1891,24 +2089,6 @@
         "id": "enemy-2013",
         "title": "Enemy",
         "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Deepak Sikka",
-    "name": "Deepak Sikka",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
         "rating": null
       }
     ]
@@ -1950,24 +2130,6 @@
     ]
   },
   {
-    "id": "producers:Frank Murray",
-    "name": "Frank Murray",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "editors:Gary D. Roach",
     "name": "Gary D. Roach",
     "category": "editors",
@@ -1981,24 +2143,6 @@
         "id": "prisoners-2013",
         "title": "Prisoners",
         "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Gary Hamilton",
-    "name": "Gary Hamilton",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
         "rating": null
       }
     ]
@@ -2022,24 +2166,6 @@
     ]
   },
   {
-    "id": "producers:Greg Clark",
-    "name": "Greg Clark",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "composers:Grégoire Hetzel",
     "name": "Grégoire Hetzel",
     "category": "composers",
@@ -2053,24 +2179,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Jack Binder",
-    "name": "Jack Binder",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
         "rating": null
       }
     ]
@@ -2310,24 +2418,6 @@
     ]
   },
   {
-    "id": "writers:Michel Faber",
-    "name": "Michel Faber",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "productionCompanies:micro_scope",
     "name": "micro_scope",
     "category": "productionCompanies",
@@ -2395,24 +2485,6 @@
         "id": "high-life-2018",
         "title": "High Life",
         "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Nick Wechsler",
-    "name": "Nick Wechsler",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
         "rating": null
       }
     ]
@@ -2490,42 +2562,6 @@
     ]
   },
   {
-    "id": "directors:Paul Schrader",
-    "name": "Paul Schrader",
-    "category": "directors",
-    "label": "Director",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Paul Schrader",
-    "name": "Paul Schrader",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "first-reformed-2017",
-        "title": "First Reformed",
-        "year": 2017,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "productionCompanies:Rhombus Media",
     "name": "Rhombus Media",
     "category": "productionCompanies",
@@ -2574,24 +2610,6 @@
       {
         "id": "enemy-2013",
         "title": "Enemy",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Silver Reel",
-    "name": "Silver Reel",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
         "year": 2013,
         "rating": null
       }
@@ -2665,24 +2683,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Walter Campbell",
-    "name": "Walter Campbell",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "under-the-skin-2013",
-        "title": "Under the Skin",
-        "year": 2013,
         "rating": null
       }
     ]
