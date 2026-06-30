@@ -7,7 +7,7 @@ const activityLog = fs.existsSync(activityLogPath)
 
 const sorted = [...activityLog].sort((a, b) => new Date(b.ts).getTime() - new Date(a.ts).getTime());
 
-const lines = ["# TasteGraph Activity Log", ""];
+const lines = ["# Creative Lineage Activity Log", ""];
 
 if (sorted.length === 0) {
   lines.push("No activity recorded yet.");

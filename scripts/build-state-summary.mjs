@@ -53,7 +53,7 @@ const summary = {
   recentActivity
 };
 
-const lines = ["# TasteGraph State Summary", ""];
+const lines = ["# Creative Lineage State Summary", ""];
 
 lines.push("## System Counts");
 lines.push("");
@@ -104,7 +104,7 @@ if (recentActivity.length === 0) {
 lines.push("");
 lines.push("## Operating Interpretation");
 lines.push("");
-lines.push("TasteGraph is operating as a closed creative-lineage loop: rated films generate profile signals, profile signals score recommendations, recommendations feed the watchlist, and promotion/correction actions update ratings with an activity trail.");
+lines.push("Creative Lineage is operating as a closed creative-lineage loop: rated films generate profile signals, profile signals score recommendations, recommendations feed the watchlist, and promotion/correction actions update ratings with an activity trail.");
 
 fs.writeFileSync("reports/state-summary.md", `${lines.join("\n")}\n`);
 fs.writeFileSync("reports/state-summary.json", JSON.stringify(summary, null, 2) + "\n");

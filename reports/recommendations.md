@@ -1,4 +1,4 @@
-# TasteGraph Recommendations
+# Creative Lineage Recommendations
 
 ## If Beale Street Could Talk (2018)
 

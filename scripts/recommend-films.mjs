@@ -95,7 +95,7 @@ const recommendations = films
   .filter((film) => film.totalScore > 0)
   .sort((a, b) => b.totalScore - a.totalScore || a.title.localeCompare(b.title));
 
-const lines = ["# TasteGraph Recommendations", ""];
+const lines = ["# Creative Lineage Recommendations", ""];
 
 if (recommendations.length === 0) {
   lines.push("No recommendations yet. Add more unrated films to `data/films.json`.");
