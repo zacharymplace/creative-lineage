@@ -1,0 +1,162 @@
+[
+  {
+    "category": "genres",
+    "value": "literary-fiction",
+    "score": 19
+  },
+  {
+    "category": "authors",
+    "value": "Kazuo Ishiguro",
+    "score": 18
+  },
+  {
+    "category": "themes",
+    "value": "memory",
+    "score": 16.8
+  },
+  {
+    "category": "modes",
+    "value": "restrained",
+    "score": 15
+  },
+  {
+    "category": "modes",
+    "value": "melancholy",
+    "score": 14
+  },
+  {
+    "category": "themes",
+    "value": "identity",
+    "score": 12
+  },
+  {
+    "category": "publishers",
+    "value": "Faber and Faber",
+    "score": 10
+  },
+  {
+    "category": "publishers",
+    "value": "Knopf",
+    "score": 9
+  },
+  {
+    "category": "authors",
+    "value": "Ursula K. Le Guin",
+    "score": 9
+  },
+  {
+    "category": "authors",
+    "value": "Emily St. John Mandel",
+    "score": 7.2
+  },
+  {
+    "category": "themes",
+    "value": "alienation",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "anthropology",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "class",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "duty",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "institutional-cruelty",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "mortality",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "politics",
+    "score": 6
+  },
+  {
+    "category": "themes",
+    "value": "regret",
+    "score": 6
+  },
+  {
+    "category": "imprints",
+    "value": "Ace",
+    "score": 5
+  },
+  {
+    "category": "publishers",
+    "value": "Ace Books",
+    "score": 5
+  },
+  {
+    "category": "modes",
+    "value": "interior",
+    "score": 5
+  },
+  {
+    "category": "modes",
+    "value": "intimate",
+    "score": 5
+  },
+  {
+    "category": "modes",
+    "value": "philosophical",
+    "score": 5
+  },
+  {
+    "category": "genres",
+    "value": "science-fiction",
+    "score": 5
+  },
+  {
+    "category": "genres",
+    "value": "speculative-fiction",
+    "score": 5
+  },
+  {
+    "category": "modes",
+    "value": "worldbuilding",
+    "score": 5
+  },
+  {
+    "category": "themes",
+    "value": "art",
+    "score": 4.8
+  },
+  {
+    "category": "themes",
+    "value": "collapse",
+    "score": 4.8
+  },
+  {
+    "category": "themes",
+    "value": "survival",
+    "score": 4.8
+  },
+  {
+    "category": "modes",
+    "value": "atmospheric",
+    "score": 4
+  },
+  {
+    "category": "modes",
+    "value": "ensemble",
+    "score": 4
+  },
+  {
+    "category": "genres",
+    "value": "post-apocalyptic-fiction",
+    "score": 4
+  }
+]

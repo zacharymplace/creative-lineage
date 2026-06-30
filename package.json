@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run book:check",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -47,7 +47,12 @@
     "test:music-next": "node tests/music-next-smoke.mjs",
     "music:questionnaire:add": "node music-lineage/scripts/add-questionnaire-response.mjs",
     "music:questionnaires": "node music-lineage/scripts/build-questionnaire-report.mjs",
-    "identity:build": "node creative-identity/scripts/build-creative-identity.mjs"
+    "identity:build": "node creative-identity/scripts/build-creative-identity.mjs",
+    "book:validate": "node book-lineage/scripts/validate-book-data.mjs",
+    "book:profile": "node book-lineage/scripts/build-book-profile.mjs",
+    "book:recommend": "node book-lineage/scripts/recommend-books.mjs",
+    "book:next": "node book-lineage/scripts/show-next-book.mjs",
+    "book:check": "npm run book:validate && npm run book:profile && npm run book:recommend"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
