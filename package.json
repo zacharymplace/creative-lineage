@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph",
+    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph && npm run lineage:priority",
     "lineage:activity": "node scripts/build-activity-log.mjs",
     "lineage:profile": "node scripts/build-lineage-profile.mjs",
     "lineage:promote": "node scripts/promote-watchlist-rating.mjs",
@@ -22,7 +22,8 @@
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
     "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
-    "test:intake": "node tests/intake-smoke.mjs"
+    "test:intake": "node tests/intake-smoke.mjs",
+    "lineage:priority": "node scripts/build-watchlist-priority.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
