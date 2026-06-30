@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve && npm run test:calibrated-prediction && npm run test:outcome-duplicate-guard && npm run test:outcome-next-candidate && npm run test:adaptive-weighted-predictions && npm run test:outcome-signal-attribution && npm run test:outcome-calibration-ready && npm run test:outcome-confidence-accuracy",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve && npm run test:calibrated-prediction && npm run test:outcome-duplicate-guard && npm run test:outcome-next-candidate && npm run test:adaptive-weighted-predictions && npm run test:outcome-signal-attribution && npm run test:outcome-calibration-ready && npm run test:outcome-confidence-accuracy && npm run test:outcome-dashboard",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -80,7 +80,8 @@
     "outcome:domain-balance": "node outcome-ledger/scripts/build-domain-balance.mjs",
     "outcome:confidence": "node outcome-ledger/scripts/build-confidence-accuracy.mjs",
     "test:outcome-confidence-accuracy": "node tests/outcome-confidence-accuracy-smoke.mjs",
-    "outcome:dashboard": "node outcome-ledger/scripts/build-outcome-dashboard.mjs"
+    "outcome:dashboard": "node outcome-ledger/scripts/build-outcome-dashboard.mjs",
+    "test:outcome-dashboard": "node tests/outcome-dashboard-smoke.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
