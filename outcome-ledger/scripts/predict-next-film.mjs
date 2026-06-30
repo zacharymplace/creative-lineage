@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
+import { applyCalibration } from "./apply-calibration.mjs";
 
 execFileSync("npm", ["run", "lineage:priority"], { stdio: "pipe" });
 
@@ -22,8 +23,8 @@ const prediction = {
   itemId: next.filmId,
   title: next.title,
   year: next.year,
-  predictedRating,
-  predictedConfidence,
+  predictedRating: calibrated.predictedRating,
+  predictedConfidence: calibrated.predictedConfidence,
   confidence: next.confidence,
   score: next.priorityScore,
   strongestSignal: next.strongestSignal ?? null,
@@ -41,9 +42,21 @@ const prediction = {
     }
   ].filter(Boolean),
   predictedAt: new Date().toISOString(),
+  calibrationApplied: calibrated.calibrationApplied,
   actualRating: null,
   outcomeAt: null
 };
+
+const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.json")
+  ? JSON.parse(fs.readFileSync("outcome-ledger/reports/calibration-report.json", "utf8"))
+  : null;
+
+const calibrated = applyCalibration({
+  domain: "film",
+  predictedRating: calibrated.predictedRating,
+  predictedConfidence: calibrated.predictedConfidence,
+  calibration
+});
 
 const predictions = JSON.parse(
   fs.readFileSync("outcome-ledger/data/predictions.json", "utf8")
