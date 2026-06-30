@@ -76,7 +76,6 @@ const filmCount = nodes.filter((node) => node.type === "film").length;
 
 const graph = {
   meta: {
-    generatedAt: new Date().toISOString(),
     filmCount,
     contributorCount,
     nodeCount: nodes.length,
