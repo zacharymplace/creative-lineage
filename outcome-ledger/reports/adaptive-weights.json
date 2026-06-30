@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "resolved": 1,
+  "signalWeights": [
+    {
+      "key": "genres:literary-fiction",
+      "observations": 1,
+      "meanError": 0.5,
+      "meanBias": 0.5,
+      "adjustment": 0.5,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "themes:memory",
+      "observations": 1,
+      "meanError": 0.5,
+      "meanBias": 0.5,
+      "adjustment": 0.5,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "modes:melancholy",
+      "observations": 1,
+      "meanError": 0.5,
+      "meanBias": 0.5,
+      "adjustment": 0.5,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "themes:identity",
+      "observations": 1,
+      "meanError": 0.5,
+      "meanBias": 0.5,
+      "adjustment": 0.5,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "publishers:Knopf",
+      "observations": 1,
+      "meanError": 0.5,
+      "meanBias": 0.5,
+      "adjustment": 0.5,
+      "confidence": "low-sample"
+    }
+  ]
+}
