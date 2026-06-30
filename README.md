@@ -16,6 +16,6 @@ For movies, that may be production companies, producers, writers, editors, cinem
 
 ```bash
 npm run check
-npm run taste:profile
-npm run taste:recommend
+npm run lineage:profile
+npm run lineage:recommend
 ```

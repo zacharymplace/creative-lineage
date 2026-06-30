@@ -4,16 +4,16 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "taste:profile": "node scripts/build-taste-profile.mjs",
-    "taste:recommend": "node scripts/recommend-films.mjs",
-    "taste:validate": "node scripts/validate-data.mjs",
-    "check": "npm run taste:validate && npm run taste:profile && npm run taste:recommend && npm run taste:suggest && npm run taste:watchlist && npm run taste:activity && npm run taste:summary",
-    "taste:suggest": "node scripts/suggest-candidates.mjs",
-    "taste:watchlist": "node scripts/build-watchlist.mjs",
-    "taste:promote": "node scripts/promote-watchlist-rating.mjs",
-    "taste:unpromote": "node scripts/unpromote-watchlist-rating.mjs",
-    "taste:activity": "node scripts/build-activity-log.mjs",
-    "taste:summary": "node scripts/build-state-summary.mjs"
+    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary",
+    "lineage:activity": "node scripts/build-activity-log.mjs",
+    "lineage:profile": "node scripts/build-taste-profile.mjs",
+    "lineage:promote": "node scripts/promote-watchlist-rating.mjs",
+    "lineage:recommend": "node scripts/recommend-films.mjs",
+    "lineage:suggest": "node scripts/suggest-candidates.mjs",
+    "lineage:summary": "node scripts/build-state-summary.mjs",
+    "lineage:unpromote": "node scripts/unpromote-watchlist-rating.mjs",
+    "lineage:validate": "node scripts/validate-data.mjs",
+    "lineage:watchlist": "node scripts/build-watchlist.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
