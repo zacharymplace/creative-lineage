@@ -26,7 +26,8 @@
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
     "import:letterboxd": "node scripts/import-letterboxd-ratings.mjs",
     "import:letterboxd:apply": "node scripts/apply-letterboxd-ratings.mjs",
-    "test:letterboxd-apply": "node tests/letterboxd-apply-guard.mjs"
+    "test:letterboxd-apply": "node tests/letterboxd-apply-guard.mjs",
+    "import:imdb": "node scripts/import-imdb-ratings.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

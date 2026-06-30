@@ -1,0 +1,35 @@
+[
+  {
+    "source": "imdb",
+    "title": "Soul",
+    "year": 2020,
+    "imdbId": "tt2948372",
+    "uri": "https://www.imdb.com/title/tt2948372/",
+    "matched": false,
+    "filmId": null,
+    "sourceRating": 4,
+    "normalizedRating": 2
+  },
+  {
+    "source": "imdb",
+    "title": "The Zone of Interest",
+    "year": 2023,
+    "imdbId": "tt7160372",
+    "uri": "https://www.imdb.com/title/tt7160372/",
+    "matched": true,
+    "filmId": "the-zone-of-interest-2023",
+    "sourceRating": 4,
+    "normalizedRating": 2
+  },
+  {
+    "source": "imdb",
+    "title": "Enemy",
+    "year": 2013,
+    "imdbId": "tt2316411",
+    "uri": "https://www.imdb.com/title/tt2316411/",
+    "matched": true,
+    "filmId": "enemy-2013",
+    "sourceRating": 4,
+    "normalizedRating": 2
+  }
+]
