@@ -56,7 +56,7 @@
     "outcome:predict:book": "node outcome-ledger/scripts/predict-next-book.mjs",
     "outcome:record": "node outcome-ledger/scripts/record-outcome.mjs",
     "outcome:report": "node outcome-ledger/scripts/build-outcome-report.mjs",
-    "outcome:check": "npm run outcome:report",
+    "outcome:check": "npm run outcome:report && npm run outcome:calibrate",
     "test:outcome-ledger": "node tests/outcome-ledger-smoke.mjs",
     "outcome:predict:music": "node outcome-ledger/scripts/predict-next-music.mjs",
     "outcome:predict:film": "node outcome-ledger/scripts/predict-next-film.mjs",
@@ -66,7 +66,8 @@
     "outcome:resolve:book": "node outcome-ledger/scripts/resolve-book-outcome.mjs",
     "outcome:resolve:film": "node outcome-ledger/scripts/resolve-film-outcome.mjs",
     "outcome:resolve:music": "node outcome-ledger/scripts/resolve-music-outcome.mjs",
-    "test:outcome-resolve": "node tests/outcome-resolve-smoke.mjs"
+    "test:outcome-resolve": "node tests/outcome-resolve-smoke.mjs",
+    "outcome:calibrate": "node outcome-ledger/scripts/build-calibration-report.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
