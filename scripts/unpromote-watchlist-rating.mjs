@@ -31,7 +31,7 @@ if (!watchlistEntry) {
   watchlist.push({
     filmId,
     status: "candidate",
-    source: "TasteGraph correction",
+    source: "Creative Lineage correction",
     notes: `Rating ${rating.rating}/5 removed; returned to candidate status.`
   });
 } else {
