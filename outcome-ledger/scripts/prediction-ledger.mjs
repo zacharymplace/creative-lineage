@@ -18,8 +18,9 @@ export function findUnresolvedPrediction(predictions, domain, itemId) {
   ) ?? null;
 }
 
-export function appendPredictionIfNew(prediction) {
-  const predictions = readPredictions();
+export function appendPredictionIfNew(prediction, options = {}) {
+  const injectedPredictions = options.predictions ?? null;
+  const predictions = injectedPredictions ?? readPredictions();
   const existing = findUnresolvedPrediction(predictions, prediction.domain, prediction.itemId);
 
   if (existing) {
@@ -31,8 +32,11 @@ export function appendPredictionIfNew(prediction) {
     };
   }
 
-  predictions.push(prediction);
-  writePredictions(predictions);
+  const nextPredictions = [...predictions, prediction];
+
+  if (!injectedPredictions) {
+    writePredictions(nextPredictions);
+  }
 
   return {
     ok: true,
