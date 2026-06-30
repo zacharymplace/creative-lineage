@@ -70,6 +70,10 @@ for (const lane of lanes) {
   lines.push(`- Inputs: ${lane.inputs.join(", ")}`);
   lines.push(`- Outputs: ${lane.outputs.join(", ")}`);
   lines.push(`- Next action: ${lane.nextAction}`);
+  if (lane.externalSystem) {
+    lines.push(`- External system: **${lane.externalSystem.name}**`);
+    lines.push(`- External role: ${lane.externalSystem.role}`);
+  }
   if (lane.reportStatus?.nextCandidate) {
     lines.push(`- Next candidate: **${lane.reportStatus.nextCandidate.title}**`);
   }

@@ -93,7 +93,7 @@
   {
     "id": "food-restaurants",
     "name": "Food / Restaurants",
-    "status": "seed",
+    "status": "external-active",
     "purpose": "Track restaurants, meals, cuisines, cooking ideas, and taste patterns.",
     "inputs": [
       "restaurants",
@@ -106,7 +106,13 @@
       "home cooking ideas",
       "local shortlist"
     ],
-    "nextAction": "Seed with favorite restaurants, dishes, and repeatable home meals."
+    "nextAction": "Connect TasteGraph status output into the interest lane registry.",
+    "externalSystem": {
+      "name": "TasteGraph",
+      "type": "repo",
+      "role": "food and restaurant recommendation engine"
+    },
+    "report": null
   },
   {
     "id": "physical-builds-robots",

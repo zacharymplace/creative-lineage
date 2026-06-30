@@ -115,6 +115,9 @@ lines.push("");
 if (interestStatus?.counts) {
   lines.push(`- Total lanes: **${interestStatus.counts.total}**`);
   lines.push(`- Active: **${interestStatus.counts.active}**`);
+  if (interestStatus.counts.externalActive !== undefined) {
+    lines.push(`- External active: **${interestStatus.counts.externalActive}**`);
+  }
   lines.push(`- Seed: **${interestStatus.counts.seed}**`);
   lines.push(`- Hold: **${interestStatus.counts.hold}**`);
   if (interestStatus.nextLane) {
