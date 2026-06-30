@@ -70,8 +70,22 @@
       "lane": "Film",
       "action": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
       "reason": "Current next action remains inside rotation tolerance."
+    },
+    {
+      "recordedAt": "2026-06-30T21:46:27.193Z",
+      "generatedAt": "2026-06-30T21:46:27.162Z",
+      "mode": "human-approved-action",
+      "currentNext": "Film",
+      "currentNextPressure": 6.08,
+      "recommendedLane": "Music",
+      "recommendedPressure": 7.07,
+      "delta": 0.9900000000000002,
+      "threshold": 1,
+      "lane": "Film",
+      "action": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "reason": "Current next action remains inside rotation tolerance."
     }
   ],
-  "count": 5,
-  "updatedAt": "2026-06-30T21:42:57.320Z"
+  "count": 6,
+  "updatedAt": "2026-06-30T21:46:27.194Z"
 }
