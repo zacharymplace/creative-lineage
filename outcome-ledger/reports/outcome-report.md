@@ -1,16 +1,16 @@
 # Outcome Ledger Report
 
-- Predictions: **1**
+- Predictions: **2**
 - Resolved: **0**
-- Unresolved: **1**
+- Unresolved: **2**
 - Mean prediction error: **n/a**
 
 ## Latest prediction
 
-- Domain: **book**
-- Item: **A Visit from the Goon Squad (2010)**
-- Predicted rating: **3.5/5**
-- Predicted confidence: **0.71**
+- Domain: **music**
+- Item: **Carrie & Lowell (2015)**
+- Predicted rating: **3.4/5**
+- Predicted confidence: **0.54**
 - Actual rating: **unresolved**
 
 ## Resolved predictions

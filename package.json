@@ -57,7 +57,8 @@
     "outcome:record": "node outcome-ledger/scripts/record-outcome.mjs",
     "outcome:report": "node outcome-ledger/scripts/build-outcome-report.mjs",
     "outcome:check": "npm run outcome:report",
-    "test:outcome-ledger": "node tests/outcome-ledger-smoke.mjs"
+    "test:outcome-ledger": "node tests/outcome-ledger-smoke.mjs",
+    "outcome:predict:music": "node outcome-ledger/scripts/predict-next-music.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

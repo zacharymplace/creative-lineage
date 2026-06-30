@@ -44,5 +44,44 @@
     "predictedAt": "2026-06-30T06:30:46.391Z",
     "actualRating": null,
     "outcomeAt": null
+  },
+  {
+    "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
+    "domain": "music",
+    "itemId": "carrie-and-lowell-2015",
+    "title": "Carrie & Lowell",
+    "year": 2015,
+    "artists": [
+      "Sufjan Stevens"
+    ],
+    "predictedRating": 3.4,
+    "predictedConfidence": 0.54,
+    "confidence": "C",
+    "score": 27,
+    "strongestSignal": {
+      "category": "genres",
+      "value": "indie-folk",
+      "signalScore": 14
+    },
+    "reasoning": [
+      {
+        "category": "genres",
+        "value": "indie-folk",
+        "signalScore": 14
+      },
+      {
+        "category": "moods",
+        "value": "intimate",
+        "signalScore": 8
+      },
+      {
+        "category": "genres",
+        "value": "singer-songwriter",
+        "signalScore": 5
+      }
+    ],
+    "predictedAt": "2026-06-30T06:56:36.587Z",
+    "actualRating": null,
+    "outcomeAt": null
   }
 ]
