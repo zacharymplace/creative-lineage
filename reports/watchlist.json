@@ -24,6 +24,18 @@
     "tagScore": 7.6
   },
   {
+    "filmId": "incendies-2010",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake.",
+    "title": "Incendies",
+    "year": 2010,
+    "confidence": "D",
+    "totalScore": 22.4,
+    "lineageScore": 18,
+    "tagScore": 8.8
+  },
+  {
     "filmId": "civil-war-2024",
     "status": "rated",
     "source": "Creative Lineage recommendation",

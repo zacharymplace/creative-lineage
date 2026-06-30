@@ -2,25 +2,25 @@
 
 ## Graph Counts
 
-- Film nodes: **11**
-- Contributor nodes: **92**
-- Total nodes: **103**
-- Contributor-to-film edges: **129**
+- Film nodes: **12**
+- Contributor nodes: **102**
+- Total nodes: **114**
+- Contributor-to-film edges: **140**
 
 ## Edge Counts by Role
 
-- Producer: **36**
-- Production Company: **24**
-- Writer: **17**
-- Composer: **16**
-- Editor: **14**
-- Cinematographer: **11**
-- Director: **11**
+- Producer: **38**
+- Production Company: **26**
+- Writer: **20**
+- Composer: **17**
+- Editor: **15**
+- Cinematographer: **12**
+- Director: **12**
 
 ## Most Connected Contributors
 
+- **Denis Villeneuve** — Director; 5 edge(s)
 - **A24** — Production Company; 4 edge(s)
-- **Denis Villeneuve** — Director; 4 edge(s)
 - **Alex Garland** — Director; 3 edge(s)
 - **Alex Garland** — Writer; 3 edge(s)
 - **Allon Reich** — Producer; 3 edge(s)

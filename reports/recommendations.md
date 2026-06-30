@@ -39,6 +39,21 @@ Taste-tag reasons:
 - crime; signal 2.0
 - grief; signal 2.0
 
+## Incendies (2010)
+
+Confidence: **D**
+Total score: **22.4**
+Lineage score: **18.0**
+Tag score: **8.8**
+
+Lineage reasons:
+- Denis Villeneuve via directors; signal 18.0
+
+Taste-tag reasons:
+- memory; signal 3.6
+- moral-ambiguity; signal 3.6
+- war; signal 1.6
+
 ## The Zone of Interest (2023)
 
 Confidence: **D**

@@ -1,13 +1,13 @@
 {
-  "films": 11,
+  "films": 12,
   "ratings": 7,
-  "watchlistItems": 3,
+  "watchlistItems": 4,
   "watchlistStatusCounts": {
     "rated": 1,
-    "candidate": 2
+    "candidate": 3
   },
   "profileSignals": 22,
-  "recommendations": 4,
+  "recommendations": 5,
   "candidateSuggestions": 12,
   "activityEvents": 2,
   "contributors": 92,
@@ -75,6 +75,12 @@
       "year": 2013,
       "confidence": "C",
       "totalScore": 37.8
+    },
+    {
+      "title": "Incendies",
+      "year": 2010,
+      "confidence": "D",
+      "totalScore": 22.4
     },
     {
       "title": "The Zone of Interest",

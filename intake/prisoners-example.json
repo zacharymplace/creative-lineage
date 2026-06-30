@@ -1,0 +1,13 @@
+{
+  "id": "incendies-2010",
+  "title": "Incendies",
+  "year": 2010,
+  "productionCompanies": ["micro_scope", "TS Productions"],
+  "producers": ["Luc Déry", "Kim McCraw"],
+  "directors": ["Denis Villeneuve"],
+  "writers": ["Denis Villeneuve", "Wajdi Mouawad", "Valérie Beaugrand-Champagne"],
+  "cinematographers": ["André Turpin"],
+  "editors": ["Monique Dartonne"],
+  "composers": ["Grégoire Hetzel"],
+  "tags": ["family", "war", "memory", "moral-ambiguity"]
+}
