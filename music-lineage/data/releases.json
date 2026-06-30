@@ -3,14 +3,270 @@
     "id": "for-emma-forever-ago-2007",
     "title": "For Emma, Forever Ago",
     "year": 2007,
-    "artists": ["Bon Iver"],
-    "labels": ["Jagjaguwar", "4AD"],
-    "producers": ["Justin Vernon"],
-    "songwriters": ["Justin Vernon"],
+    "artists": [
+      "Bon Iver"
+    ],
+    "labels": [
+      "Jagjaguwar",
+      "4AD"
+    ],
+    "producers": [
+      "Justin Vernon"
+    ],
+    "songwriters": [
+      "Justin Vernon"
+    ],
     "engineers": [],
     "mixers": [],
     "masteringEngineers": [],
-    "genres": ["indie-folk", "chamber-folk"],
-    "moods": ["winter", "intimate", "melancholy"]
+    "genres": [
+      "indie-folk",
+      "chamber-folk"
+    ],
+    "moods": [
+      "winter",
+      "intimate",
+      "melancholy"
+    ]
+  },
+  {
+    "id": "if-youre-feeling-sinister-1996",
+    "title": "If You're Feeling Sinister",
+    "year": 1996,
+    "artists": [
+      "Belle and Sebastian"
+    ],
+    "labels": [
+      "Jeepster Records",
+      "Matador Records"
+    ],
+    "producers": [
+      "Tony Doogan"
+    ],
+    "songwriters": [
+      "Stuart Murdoch"
+    ],
+    "engineers": [
+      "Tony Doogan"
+    ],
+    "mixers": [
+      "Tony Doogan"
+    ],
+    "masteringEngineers": [],
+    "genres": [
+      "indie-pop",
+      "twee-pop",
+      "baroque-pop"
+    ],
+    "moods": [
+      "literate",
+      "melancholy",
+      "warm"
+    ]
+  },
+  {
+    "id": "either-or-1997",
+    "title": "Either/Or",
+    "year": 1997,
+    "artists": [
+      "Elliott Smith"
+    ],
+    "labels": [
+      "Kill Rock Stars"
+    ],
+    "producers": [
+      "Elliott Smith"
+    ],
+    "songwriters": [
+      "Elliott Smith"
+    ],
+    "engineers": [
+      "Elliott Smith"
+    ],
+    "mixers": [
+      "Elliott Smith"
+    ],
+    "masteringEngineers": [],
+    "genres": [
+      "indie-folk",
+      "singer-songwriter"
+    ],
+    "moods": [
+      "intimate",
+      "melancholy",
+      "spare"
+    ]
+  },
+  {
+    "id": "the-moon-and-antarctica-2000",
+    "title": "The Moon & Antarctica",
+    "year": 2000,
+    "artists": [
+      "Modest Mouse"
+    ],
+    "labels": [
+      "Epic Records"
+    ],
+    "producers": [
+      "Brian Deck"
+    ],
+    "songwriters": [
+      "Isaac Brock"
+    ],
+    "engineers": [
+      "Brian Deck"
+    ],
+    "mixers": [
+      "Brian Deck"
+    ],
+    "masteringEngineers": [],
+    "genres": [
+      "indie-rock",
+      "post-hardcore"
+    ],
+    "moods": [
+      "cosmic",
+      "anxious",
+      "expansive"
+    ]
+  },
+  {
+    "id": "fleet-foxes-2008",
+    "title": "Fleet Foxes",
+    "year": 2008,
+    "artists": [
+      "Fleet Foxes"
+    ],
+    "labels": [
+      "Sub Pop",
+      "Bella Union"
+    ],
+    "producers": [
+      "Phil Ek"
+    ],
+    "songwriters": [
+      "Robin Pecknold"
+    ],
+    "engineers": [
+      "Phil Ek"
+    ],
+    "mixers": [
+      "Phil Ek"
+    ],
+    "masteringEngineers": [],
+    "genres": [
+      "indie-folk",
+      "baroque-pop"
+    ],
+    "moods": [
+      "pastoral",
+      "harmonic",
+      "warm"
+    ]
+  },
+  {
+    "id": "titanic-rising-2019",
+    "title": "Titanic Rising",
+    "year": 2019,
+    "artists": [
+      "Weyes Blood"
+    ],
+    "labels": [
+      "Sub Pop"
+    ],
+    "producers": [
+      "Natalie Mering",
+      "Jonathan Rado"
+    ],
+    "songwriters": [
+      "Natalie Mering"
+    ],
+    "engineers": [
+      "Kenny Gilmore"
+    ],
+    "mixers": [
+      "Kenny Gilmore"
+    ],
+    "masteringEngineers": [
+      "Emily Lazar"
+    ],
+    "genres": [
+      "baroque-pop",
+      "art-pop",
+      "soft-rock"
+    ],
+    "moods": [
+      "cinematic",
+      "melancholy",
+      "romantic"
+    ]
+  },
+  {
+    "id": "carrie-and-lowell-2015",
+    "title": "Carrie & Lowell",
+    "year": 2015,
+    "artists": [
+      "Sufjan Stevens"
+    ],
+    "labels": [
+      "Asthmatic Kitty"
+    ],
+    "producers": [
+      "Sufjan Stevens",
+      "Thomas Bartlett"
+    ],
+    "songwriters": [
+      "Sufjan Stevens"
+    ],
+    "engineers": [
+      "Sufjan Stevens"
+    ],
+    "mixers": [
+      "Sufjan Stevens"
+    ],
+    "masteringEngineers": [],
+    "genres": [
+      "indie-folk",
+      "singer-songwriter"
+    ],
+    "moods": [
+      "grief",
+      "intimate",
+      "spiritual"
+    ]
+  },
+  {
+    "id": "jubilee-2021",
+    "title": "Jubilee",
+    "year": 2021,
+    "artists": [
+      "Japanese Breakfast"
+    ],
+    "labels": [
+      "Dead Oceans"
+    ],
+    "producers": [
+      "Michelle Zauner",
+      "Craig Hendrix"
+    ],
+    "songwriters": [
+      "Michelle Zauner"
+    ],
+    "engineers": [
+      "Craig Hendrix"
+    ],
+    "mixers": [
+      "Craig Hendrix"
+    ],
+    "masteringEngineers": [],
+    "genres": [
+      "indie-pop",
+      "art-pop"
+    ],
+    "moods": [
+      "bright",
+      "grief",
+      "lush"
+    ]
   }
 ]

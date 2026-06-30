@@ -1,6 +1,6 @@
 # Music Lineage Status
 
-- Releases: **1**
-- Ratings: **1**
-- Unrated releases: **0**
+- Releases: **8**
+- Ratings: **4**
+- Unrated releases: **4**
 - Strongest lane: **label / producer / songwriter lineage**

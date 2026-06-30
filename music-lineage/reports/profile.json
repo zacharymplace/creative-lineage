@@ -1,0 +1,177 @@
+[
+  {
+    "category": "genres",
+    "value": "indie-folk",
+    "score": 14
+  },
+  {
+    "category": "moods",
+    "value": "melancholy",
+    "score": 12
+  },
+  {
+    "category": "genres",
+    "value": "baroque-pop",
+    "score": 9
+  },
+  {
+    "category": "songwriters",
+    "value": "Elliott Smith",
+    "score": 8
+  },
+  {
+    "category": "moods",
+    "value": "intimate",
+    "score": 8
+  },
+  {
+    "category": "songwriters",
+    "value": "Justin Vernon",
+    "score": 8
+  },
+  {
+    "category": "songwriters",
+    "value": "Stuart Murdoch",
+    "score": 8
+  },
+  {
+    "category": "moods",
+    "value": "warm",
+    "score": 7.2
+  },
+  {
+    "category": "producers",
+    "value": "Elliott Smith",
+    "score": 7
+  },
+  {
+    "category": "producers",
+    "value": "Justin Vernon",
+    "score": 7
+  },
+  {
+    "category": "producers",
+    "value": "Tony Doogan",
+    "score": 7
+  },
+  {
+    "category": "songwriters",
+    "value": "Robin Pecknold",
+    "score": 6.4
+  },
+  {
+    "category": "producers",
+    "value": "Phil Ek",
+    "score": 5.6
+  },
+  {
+    "category": "labels",
+    "value": "4AD",
+    "score": 5
+  },
+  {
+    "category": "genres",
+    "value": "chamber-folk",
+    "score": 5
+  },
+  {
+    "category": "genres",
+    "value": "indie-pop",
+    "score": 5
+  },
+  {
+    "category": "labels",
+    "value": "Jagjaguwar",
+    "score": 5
+  },
+  {
+    "category": "labels",
+    "value": "Jeepster Records",
+    "score": 5
+  },
+  {
+    "category": "labels",
+    "value": "Kill Rock Stars",
+    "score": 5
+  },
+  {
+    "category": "labels",
+    "value": "Matador Records",
+    "score": 5
+  },
+  {
+    "category": "genres",
+    "value": "singer-songwriter",
+    "score": 5
+  },
+  {
+    "category": "genres",
+    "value": "twee-pop",
+    "score": 5
+  },
+  {
+    "category": "labels",
+    "value": "Bella Union",
+    "score": 4
+  },
+  {
+    "category": "engineers",
+    "value": "Elliott Smith",
+    "score": 4
+  },
+  {
+    "category": "mixers",
+    "value": "Elliott Smith",
+    "score": 4
+  },
+  {
+    "category": "moods",
+    "value": "literate",
+    "score": 4
+  },
+  {
+    "category": "moods",
+    "value": "spare",
+    "score": 4
+  },
+  {
+    "category": "labels",
+    "value": "Sub Pop",
+    "score": 4
+  },
+  {
+    "category": "engineers",
+    "value": "Tony Doogan",
+    "score": 4
+  },
+  {
+    "category": "mixers",
+    "value": "Tony Doogan",
+    "score": 4
+  },
+  {
+    "category": "moods",
+    "value": "winter",
+    "score": 4
+  },
+  {
+    "category": "moods",
+    "value": "harmonic",
+    "score": 3.2
+  },
+  {
+    "category": "moods",
+    "value": "pastoral",
+    "score": 3.2
+  },
+  {
+    "category": "engineers",
+    "value": "Phil Ek",
+    "score": 3.2
+  },
+  {
+    "category": "mixers",
+    "value": "Phil Ek",
+    "score": 3.2
+  }
+]

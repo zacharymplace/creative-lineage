@@ -1,0 +1,73 @@
+[
+  {
+    "releaseId": "carrie-and-lowell-2015",
+    "title": "Carrie & Lowell",
+    "year": 2015,
+    "artists": [
+      "Sufjan Stevens"
+    ],
+    "score": 27,
+    "confidence": "C",
+    "reasons": [
+      {
+        "category": "genres",
+        "value": "indie-folk",
+        "signalScore": 14
+      },
+      {
+        "category": "moods",
+        "value": "intimate",
+        "signalScore": 8
+      },
+      {
+        "category": "genres",
+        "value": "singer-songwriter",
+        "signalScore": 5
+      }
+    ]
+  },
+  {
+    "releaseId": "titanic-rising-2019",
+    "title": "Titanic Rising",
+    "year": 2019,
+    "artists": [
+      "Weyes Blood"
+    ],
+    "score": 25,
+    "confidence": "C",
+    "reasons": [
+      {
+        "category": "moods",
+        "value": "melancholy",
+        "signalScore": 12
+      },
+      {
+        "category": "genres",
+        "value": "baroque-pop",
+        "signalScore": 9
+      },
+      {
+        "category": "labels",
+        "value": "Sub Pop",
+        "signalScore": 4
+      }
+    ]
+  },
+  {
+    "releaseId": "jubilee-2021",
+    "title": "Jubilee",
+    "year": 2021,
+    "artists": [
+      "Japanese Breakfast"
+    ],
+    "score": 5,
+    "confidence": "D",
+    "reasons": [
+      {
+        "category": "genres",
+        "value": "indie-pop",
+        "signalScore": 5
+      }
+    ]
+  }
+]
