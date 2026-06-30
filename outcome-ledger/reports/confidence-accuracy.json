@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:12:02.428Z",
-  "resolved": 5,
+  "generatedAt": "2026-06-30T13:15:19.787Z",
+  "resolved": 6,
   "buckets": {
     "high": {
       "predictions": 3,
@@ -10,9 +10,9 @@
       "overconfident": 0
     },
     "medium": {
-      "predictions": 2,
-      "meanError": 0.55,
-      "meanConfidence": 0.625,
+      "predictions": 3,
+      "meanError": 0.5,
+      "meanConfidence": 0.637,
       "overconfident": 0
     },
     "low": {
@@ -72,6 +72,18 @@
       "predictedConfidence": 0.76,
       "confidenceBucket": "high",
       "error": 0,
+      "overconfident": false
+    },
+    {
+      "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
+      "domain": "book",
+      "itemId": "outline-2014",
+      "title": "Outline",
+      "predictedRating": 3.6,
+      "actualRating": 4,
+      "predictedConfidence": 0.66,
+      "confidenceBucket": "medium",
+      "error": 0.4,
       "overconfident": false
     },
     {

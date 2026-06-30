@@ -1,8 +1,8 @@
 {
   "ok": true,
   "predictions": 9,
-  "resolved": 5,
-  "unresolved": 4,
+  "resolved": 6,
+  "unresolved": 3,
   "meanError": 0.3,
   "latestPrediction": {
     "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
@@ -228,6 +228,63 @@
       "actualRating": 4,
       "outcomeAt": "2026-06-30T10:23:28.986Z",
       "error": 0,
+      "surprise": "low"
+    },
+    {
+      "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
+      "domain": "book",
+      "itemId": "outline-2014",
+      "title": "Outline",
+      "year": 2014,
+      "predictedRating": 3.6,
+      "predictedConfidence": 0.66,
+      "confidence": "B",
+      "score": 61,
+      "strongestSignal": {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      "reasoning": [
+        {
+          "category": "genres",
+          "value": "literary-fiction",
+          "signalScore": 19
+        },
+        {
+          "category": "modes",
+          "value": "restrained",
+          "signalScore": 15
+        },
+        {
+          "category": "themes",
+          "value": "identity",
+          "signalScore": 12
+        },
+        {
+          "category": "publishers",
+          "value": "Faber and Faber",
+          "signalScore": 10
+        },
+        {
+          "category": "modes",
+          "value": "interior",
+          "signalScore": 5
+        }
+      ],
+      "predictedAt": "2026-06-30T08:20:48.203Z",
+      "calibrationApplied": {
+        "domain": "book",
+        "ratingAdjustment": 0.5,
+        "confidenceAdjustment": 0.05
+      },
+      "selection": {
+        "skipped": 1,
+        "reason": "Skipped 1 candidate(s) with unresolved predictions."
+      },
+      "actualRating": 4,
+      "outcomeAt": "2026-06-30T13:15:11.763Z",
+      "error": 0.4,
       "surprise": "low"
     },
     {

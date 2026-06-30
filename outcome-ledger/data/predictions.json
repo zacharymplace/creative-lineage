@@ -231,8 +231,10 @@
       "skipped": 1,
       "reason": "Skipped 1 candidate(s) with unresolved predictions."
     },
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T13:15:11.763Z",
+    "error": 0.4,
+    "surprise": "low"
   },
   {
     "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",

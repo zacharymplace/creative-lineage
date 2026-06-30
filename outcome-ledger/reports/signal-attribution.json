@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "resolved": 5,
-  "signals": 12,
+  "resolved": 6,
+  "signals": 15,
   "buckets": {
-    "helped": 9,
+    "helped": 12,
     "hurt": 0,
     "neutral": 3
   },
@@ -12,14 +12,14 @@
       "key": "genres:literary-fiction",
       "category": "genres",
       "value": "literary-fiction",
-      "observations": 2,
+      "observations": 3,
       "domains": {
-        "book": 2
+        "book": 3
       },
-      "meanBias": 0.25,
-      "meanError": 0.25,
+      "meanBias": 0.3,
+      "meanError": 0.3,
       "attribution": "helped",
-      "confidence": "low-sample",
+      "confidence": "usable",
       "examples": [
         {
           "domain": "book",
@@ -38,6 +38,57 @@
           "actualRating": 4,
           "bias": 0,
           "error": 0
+        },
+        {
+          "domain": "book",
+          "itemId": "outline-2014",
+          "title": "Outline",
+          "predictedRating": 3.6,
+          "actualRating": 4,
+          "bias": 0.3999999999999999,
+          "error": 0.3999999999999999
+        }
+      ]
+    },
+    {
+      "key": "themes:identity",
+      "category": "themes",
+      "value": "identity",
+      "observations": 3,
+      "domains": {
+        "book": 3
+      },
+      "meanBias": 0.3,
+      "meanError": 0.3,
+      "attribution": "helped",
+      "confidence": "usable",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 3.5,
+          "actualRating": 4,
+          "bias": 0.5,
+          "error": 0.5
+        },
+        {
+          "domain": "book",
+          "itemId": "a-visit-from-the-goon-squad-2010",
+          "title": "A Visit from the Goon Squad",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
+        },
+        {
+          "domain": "book",
+          "itemId": "outline-2014",
+          "title": "Outline",
+          "predictedRating": 3.6,
+          "actualRating": 4,
+          "bias": 0.3999999999999999,
+          "error": 0.3999999999999999
         }
       ]
     },
@@ -78,39 +129,6 @@
       "key": "modes:melancholy",
       "category": "modes",
       "value": "melancholy",
-      "observations": 2,
-      "domains": {
-        "book": 2
-      },
-      "meanBias": 0.25,
-      "meanError": 0.25,
-      "attribution": "helped",
-      "confidence": "low-sample",
-      "examples": [
-        {
-          "domain": "book",
-          "itemId": "a-visit-from-the-goon-squad-2010",
-          "title": "A Visit from the Goon Squad",
-          "predictedRating": 3.5,
-          "actualRating": 4,
-          "bias": 0.5,
-          "error": 0.5
-        },
-        {
-          "domain": "book",
-          "itemId": "a-visit-from-the-goon-squad-2010",
-          "title": "A Visit from the Goon Squad",
-          "predictedRating": 4,
-          "actualRating": 4,
-          "bias": 0,
-          "error": 0
-        }
-      ]
-    },
-    {
-      "key": "themes:identity",
-      "category": "themes",
-      "value": "identity",
       "observations": 2,
       "domains": {
         "book": 2
@@ -308,6 +326,78 @@
           "actualRating": 4,
           "bias": 0.6000000000000001,
           "error": 0.6000000000000001
+        }
+      ]
+    },
+    {
+      "key": "modes:restrained",
+      "category": "modes",
+      "value": "restrained",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.4,
+      "meanError": 0.4,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "outline-2014",
+          "title": "Outline",
+          "predictedRating": 3.6,
+          "actualRating": 4,
+          "bias": 0.3999999999999999,
+          "error": 0.3999999999999999
+        }
+      ]
+    },
+    {
+      "key": "publishers:Faber and Faber",
+      "category": "publishers",
+      "value": "Faber and Faber",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.4,
+      "meanError": 0.4,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "outline-2014",
+          "title": "Outline",
+          "predictedRating": 3.6,
+          "actualRating": 4,
+          "bias": 0.3999999999999999,
+          "error": 0.3999999999999999
+        }
+      ]
+    },
+    {
+      "key": "modes:interior",
+      "category": "modes",
+      "value": "interior",
+      "observations": 1,
+      "domains": {
+        "book": 1
+      },
+      "meanBias": 0.4,
+      "meanError": 0.4,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "book",
+          "itemId": "outline-2014",
+          "title": "Outline",
+          "predictedRating": 3.6,
+          "actualRating": 4,
+          "bias": 0.3999999999999999,
+          "error": 0.3999999999999999
         }
       ]
     },

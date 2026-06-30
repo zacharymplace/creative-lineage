@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "resolved": 5,
+  "resolved": 6,
   "calibrationReady": true,
   "overall": {
-    "resolved": 5,
+    "resolved": 6,
     "meanError": 0.3,
     "meanBias": 0.3,
     "biasDirection": "underpredicting",
@@ -13,7 +13,7 @@
   },
   "domains": {
     "book": {
-      "resolved": 2,
+      "resolved": 3,
       "meanError": 0.3,
       "meanBias": 0.3,
       "biasDirection": "underpredicting",

@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T13:12:08.926Z
+Generated: 2026-06-30T13:15:23.883Z
 
 ## Status
 
@@ -40,11 +40,11 @@ Generated: 2026-06-30T13:12:08.926Z
 
 ## Outcome resolution queue
 
-- Next resolution: **Outline**
-- Domain: **book**
-- Confidence: **0.66**
+- Next resolution: **Titanic Rising**
+- Domain: **music**
+- Confidence: **0.5**
 - Age: **0d**
-- Queue score: **66**
+- Queue score: **50**
 - Source: `outcome-ledger/reports/resolution-queue.json`
 
 ## Recommended next action

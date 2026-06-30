@@ -86,7 +86,8 @@
     "test:outcome-report-freshness": "node tests/outcome-report-freshness-smoke.mjs",
     "outcome:resolution-queue": "node outcome-ledger/scripts/build-resolution-queue.mjs",
     "test:outcome-resolution-queue": "node tests/outcome-resolution-queue-smoke.mjs",
-    "test:operator-brief-resolution-queue": "node tests/operator-brief-resolution-queue-smoke.mjs"
+    "test:operator-brief-resolution-queue": "node tests/operator-brief-resolution-queue-smoke.mjs",
+    "outcome:resolve-next": "node outcome-ledger/scripts/resolve-next-outcome.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

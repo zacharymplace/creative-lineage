@@ -1,14 +1,22 @@
 {
   "ok": true,
-  "resolved": 5,
+  "resolved": 6,
   "signalWeights": [
     {
       "key": "genres:literary-fiction",
-      "observations": 2,
-      "meanError": 0.25,
-      "meanBias": 0.25,
-      "adjustment": 0.25,
-      "confidence": "low-sample"
+      "observations": 3,
+      "meanError": 0.3,
+      "meanBias": 0.3,
+      "adjustment": 0.3,
+      "confidence": "ready"
+    },
+    {
+      "key": "themes:identity",
+      "observations": 3,
+      "meanError": 0.3,
+      "meanBias": 0.3,
+      "adjustment": 0.3,
+      "confidence": "ready"
     },
     {
       "key": "themes:memory",
@@ -20,14 +28,6 @@
     },
     {
       "key": "modes:melancholy",
-      "observations": 2,
-      "meanError": 0.25,
-      "meanBias": 0.25,
-      "adjustment": 0.25,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "themes:identity",
       "observations": 2,
       "meanError": 0.25,
       "meanBias": 0.25,
@@ -80,6 +80,30 @@
       "meanError": 0.6,
       "meanBias": 0.6,
       "adjustment": 0.6,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "modes:restrained",
+      "observations": 1,
+      "meanError": 0.4,
+      "meanBias": 0.4,
+      "adjustment": 0.4,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "publishers:Faber and Faber",
+      "observations": 1,
+      "meanError": 0.4,
+      "meanBias": 0.4,
+      "adjustment": 0.4,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "modes:interior",
+      "observations": 1,
+      "meanError": 0.4,
+      "meanBias": 0.4,
+      "adjustment": 0.4,
       "confidence": "low-sample"
     },
     {
