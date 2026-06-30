@@ -42,8 +42,10 @@
       }
     ],
     "predictedAt": "2026-06-30T06:30:46.391Z",
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T07:38:50.842Z",
+    "error": 0.5,
+    "surprise": "low"
   },
   {
     "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",

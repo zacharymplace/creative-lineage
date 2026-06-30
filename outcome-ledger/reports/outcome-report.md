@@ -1,9 +1,9 @@
 # Outcome Ledger Report
 
 - Predictions: **3**
-- Resolved: **0**
-- Unresolved: **3**
-- Mean prediction error: **n/a**
+- Resolved: **1**
+- Unresolved: **2**
+- Mean prediction error: **0.5**
 
 ## Latest prediction
 
@@ -15,4 +15,4 @@
 
 ## Resolved predictions
 
-No resolved predictions yet.
+- **A Visit from the Goon Squad** — predicted 3.5/5, actual 4/5, error 0.5, surprise low
