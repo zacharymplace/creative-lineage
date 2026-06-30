@@ -14,7 +14,8 @@
     "lineage:unpromote": "node scripts/unpromote-watchlist-rating.mjs",
     "lineage:validate": "node scripts/validate-data.mjs",
     "lineage:watchlist": "node scripts/build-watchlist.mjs",
-    "lineage:contributors": "node scripts/build-contributor-index.mjs"
+    "lineage:contributors": "node scripts/build-contributor-index.mjs",
+    "lineage:contributor": "node scripts/show-contributor.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
