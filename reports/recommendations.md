@@ -3,9 +3,10 @@
 ## If Beale Street Could Talk (2018)
 
 Confidence: **B**
-Total score: **67.6**
+Total score: **70.2**
 Lineage score: **64.0**
 Tag score: **7.2**
+Questionnaire boost: **26.0**
 
 Lineage reasons:
 - Barry Jenkins via directors; signal 9.0
@@ -25,9 +26,10 @@ Taste-tag reasons:
 ## Prisoners (2013)
 
 Confidence: **C**
-Total score: **47.4**
+Total score: **50.0**
 Lineage score: **41.2**
 Tag score: **12.4**
+Questionnaire boost: **26.0**
 
 Lineage reasons:
 - Denis Villeneuve via directors; signal 25.2
@@ -42,9 +44,10 @@ Taste-tag reasons:
 ## Incendies (2010)
 
 Confidence: **D**
-Total score: **32.0**
+Total score: **34.6**
 Lineage score: **25.2**
 Tag score: **13.6**
+Questionnaire boost: **26.0**
 
 Lineage reasons:
 - Denis Villeneuve via directors; signal 25.2
