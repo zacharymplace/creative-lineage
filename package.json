@@ -20,12 +20,13 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
     "import:letterboxd": "node scripts/import-letterboxd-ratings.mjs",
-    "import:letterboxd:apply": "node scripts/apply-letterboxd-ratings.mjs"
+    "import:letterboxd:apply": "node scripts/apply-letterboxd-ratings.mjs",
+    "test:letterboxd-apply": "node tests/letterboxd-apply-guard.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
