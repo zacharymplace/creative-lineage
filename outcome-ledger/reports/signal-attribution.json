@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "resolved": 2,
-  "signals": 8,
+  "resolved": 3,
+  "signals": 11,
   "buckets": {
     "helped": 8,
     "hurt": 0,
-    "neutral": 0
+    "neutral": 3
   },
   "signalAttributions": [
     {
@@ -197,6 +197,78 @@
           "actualRating": 4,
           "bias": 0.5,
           "error": 0.5
+        }
+      ]
+    },
+    {
+      "key": "Director:Barry Jenkins",
+      "category": "Director",
+      "value": "Barry Jenkins",
+      "observations": 1,
+      "domains": {
+        "film": 1
+      },
+      "meanBias": 0,
+      "meanError": 0,
+      "attribution": "neutral",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "film",
+          "itemId": "if-beale-street-could-talk-2018",
+          "title": "If Beale Street Could Talk",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "key": "lineageScore:lineage",
+      "category": "lineageScore",
+      "value": "lineage",
+      "observations": 1,
+      "domains": {
+        "film": 1
+      },
+      "meanBias": 0,
+      "meanError": 0,
+      "attribution": "neutral",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "film",
+          "itemId": "if-beale-street-could-talk-2018",
+          "title": "If Beale Street Could Talk",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
+        }
+      ]
+    },
+    {
+      "key": "tagScore:tags",
+      "category": "tagScore",
+      "value": "tags",
+      "observations": 1,
+      "domains": {
+        "film": 1
+      },
+      "meanBias": 0,
+      "meanError": 0,
+      "attribution": "neutral",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "film",
+          "itemId": "if-beale-street-could-talk-2018",
+          "title": "If Beale Street Could Talk",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
         }
       ]
     }

@@ -121,8 +121,10 @@
       }
     ],
     "predictedAt": "2026-06-30T07:05:39.896Z",
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T09:46:51.876Z",
+    "error": 0,
+    "surprise": "low"
   },
   {
     "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",

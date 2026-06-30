@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "resolved": 2,
-  "calibrationReady": false,
+  "resolved": 3,
+  "calibrationReady": true,
   "overall": {
-    "resolved": 2,
-    "meanError": 0.6,
-    "meanBias": 0.6,
+    "resolved": 3,
+    "meanError": 0.4,
+    "meanBias": 0.4,
     "biasDirection": "underpredicting",
-    "ratingAdjustment": 0.5,
-    "confidenceAdjustment": 0,
-    "recommendation": "Increase future predicted ratings by 0.5."
+    "ratingAdjustment": 0.4,
+    "confidenceAdjustment": 0.05,
+    "recommendation": "Increase future predicted ratings by 0.4."
   },
   "domains": {
     "book": {
@@ -22,13 +22,13 @@
       "recommendation": "Increase future predicted ratings by 0.5."
     },
     "film": {
-      "resolved": 0,
-      "meanError": null,
-      "meanBias": null,
-      "biasDirection": "insufficient-data",
+      "resolved": 1,
+      "meanError": 0,
+      "meanBias": 0,
+      "biasDirection": "well-calibrated",
       "ratingAdjustment": 0,
-      "confidenceAdjustment": 0,
-      "recommendation": "Insufficient resolved outcomes."
+      "confidenceAdjustment": 0.05,
+      "recommendation": "Keep future predicted ratings unchanged."
     },
     "music": {
       "resolved": 1,

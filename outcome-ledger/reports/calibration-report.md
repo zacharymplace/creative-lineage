@@ -1,16 +1,16 @@
 # Outcome Calibration Report
 
-- Resolved outcomes: **2**
-- Calibration ready: **no**
+- Resolved outcomes: **3**
+- Calibration ready: **yes**
 
 ## Overall
 
-- Mean error: **0.6**
-- Mean bias: **0.6**
+- Mean error: **0.4**
+- Mean bias: **0.4**
 - Bias direction: **underpredicting**
-- Rating adjustment: **0.5**
-- Confidence adjustment: **0**
-- Recommendation: Increase future predicted ratings by 0.5.
+- Rating adjustment: **0.4**
+- Confidence adjustment: **0.05**
+- Recommendation: Increase future predicted ratings by 0.4.
 
 ## Domains
 
@@ -26,13 +26,13 @@
 
 ### film
 
-- Resolved: **0**
-- Mean error: **n/a**
-- Mean bias: **n/a**
-- Bias direction: **insufficient-data**
+- Resolved: **1**
+- Mean error: **0**
+- Mean bias: **0**
+- Bias direction: **well-calibrated**
 - Rating adjustment: **0**
-- Confidence adjustment: **0**
-- Recommendation: Insufficient resolved outcomes.
+- Confidence adjustment: **0.05**
+- Recommendation: Keep future predicted ratings unchanged.
 
 ### music
 

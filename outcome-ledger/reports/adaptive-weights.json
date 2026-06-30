@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "resolved": 2,
+  "resolved": 3,
   "signalWeights": [
     {
       "key": "genres:indie-folk",
@@ -64,6 +64,30 @@
       "meanError": 0.5,
       "meanBias": 0.5,
       "adjustment": 0.5,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "Director:Barry Jenkins",
+      "observations": 1,
+      "meanError": 0,
+      "meanBias": 0,
+      "adjustment": 0,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "lineageScore:lineage",
+      "observations": 1,
+      "meanError": 0,
+      "meanBias": 0,
+      "adjustment": 0,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "tagScore:tags",
+      "observations": 1,
+      "meanError": 0,
+      "meanBias": 0,
+      "adjustment": 0,
       "confidence": "low-sample"
     }
   ]

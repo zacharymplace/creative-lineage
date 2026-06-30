@@ -1,10 +1,10 @@
 # Outcome Signal Attribution
 
-- Resolved outcomes: **2**
-- Signals attributed: **8**
+- Resolved outcomes: **3**
+- Signals attributed: **11**
 - Helped: **8**
 - Hurt: **0**
-- Neutral: **0**
+- Neutral: **3**
 
 ## Helped
 
@@ -23,4 +23,6 @@
 
 ## Neutral
 
-- None yet.
+- **Director:Barry Jenkins** — observations 1, mean bias 0, mean error 0, confidence low-sample
+- **lineageScore:lineage** — observations 1, mean bias 0, mean error 0, confidence low-sample
+- **tagScore:tags** — observations 1, mean bias 0, mean error 0, confidence low-sample

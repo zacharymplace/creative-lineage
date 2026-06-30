@@ -1,7 +1,7 @@
 # Outcome Adaptive Weights
 
-- Resolved outcomes: **2**
-- Signals tracked: **8**
+- Resolved outcomes: **3**
+- Signals tracked: **11**
 
 ## Signal weights
 
@@ -13,3 +13,6 @@
 - **modes:melancholy** — observations 1, mean error 0.5, mean bias 0.5, adjustment 0.5, confidence low-sample
 - **themes:identity** — observations 1, mean error 0.5, mean bias 0.5, adjustment 0.5, confidence low-sample
 - **publishers:Knopf** — observations 1, mean error 0.5, mean bias 0.5, adjustment 0.5, confidence low-sample
+- **Director:Barry Jenkins** — observations 1, mean error 0, mean bias 0, adjustment 0, confidence low-sample
+- **lineageScore:lineage** — observations 1, mean error 0, mean bias 0, adjustment 0, confidence low-sample
+- **tagScore:tags** — observations 1, mean error 0, mean bias 0, adjustment 0, confidence low-sample
