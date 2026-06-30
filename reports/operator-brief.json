@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T19:14:30.851Z",
+  "generatedAt": "2026-06-30T19:57:01.822Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-06-30T19:14:30.639Z",
+    "generatedAt": "2026-06-30T19:57:01.521Z",
     "counts": {
       "total": 8,
       "active": 8,
@@ -513,7 +513,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-06-30T19:14:30.744Z",
+    "generatedAt": "2026-06-30T19:57:01.621Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -616,6 +616,142 @@
         "nextAction": "Use the next book recommendation when the film lane needs rest.",
         "nextCandidate": null,
         "source": "book-lineage/reports/profile.json"
+      }
+    ]
+  },
+  "rotationPressure": {
+    "ok": true,
+    "generatedAt": "2026-06-30T19:57:01.722Z",
+    "source": {
+      "summary": "interest-lanes/reports/summary.json",
+      "next": "interest-lanes/reports/next.json"
+    },
+    "currentNext": {
+      "id": "film",
+      "name": "Film",
+      "status": "active",
+      "priority": 0,
+      "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "nextCandidate": null,
+      "source": "reports/operator-brief.json"
+    },
+    "recommendedRotation": {
+      "id": "music",
+      "name": "Music",
+      "status": "active",
+      "nextAction": "Use the next music recommendation after the film queue is stable.",
+      "report": "music-lineage/reports/status.json",
+      "lastTouched": null,
+      "staleAfterDays": 14,
+      "ageDays": null,
+      "stalePressure": 2,
+      "isCurrentNext": false,
+      "rotationPressure": 7.07
+    },
+    "lanes": [
+      {
+        "id": "music",
+        "name": "Music",
+        "status": "active",
+        "nextAction": "Use the next music recommendation after the film queue is stable.",
+        "report": "music-lineage/reports/status.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.07
+      },
+      {
+        "id": "books",
+        "name": "Books",
+        "status": "active",
+        "nextAction": "Use the next book recommendation when the film lane needs rest.",
+        "report": "book-lineage/reports/profile.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.06
+      },
+      {
+        "id": "games",
+        "name": "Games",
+        "status": "active",
+        "nextAction": "Play Outer Wilds, then capture completion/design signals.",
+        "report": "interest-lanes/games/reports/status.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.05
+      },
+      {
+        "id": "graphic-tees-visual-culture",
+        "name": "Graphic Tees / Visual Culture",
+        "status": "active",
+        "nextAction": "Create the screenwear source list and tee wishlist.",
+        "report": "interest-lanes/visual-culture/reports/status.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.04
+      },
+      {
+        "id": "physical-builds-robots",
+        "name": "Physical Builds / Robots",
+        "status": "active",
+        "nextAction": "Install home cameras, then run the first property inspection mission.",
+        "report": "interest-lanes/physical-builds/reports/status.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.02
+      },
+      {
+        "id": "places-trips",
+        "name": "Places / Weekend Trips",
+        "status": "active",
+        "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
+        "report": "interest-lanes/places/reports/status.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.01
+      },
+      {
+        "id": "film",
+        "name": "Film",
+        "status": "active",
+        "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+        "report": "reports/operator-brief.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": true,
+        "rotationPressure": 6.08
+      },
+      {
+        "id": "food-restaurants",
+        "name": "Food / Restaurants",
+        "status": "external-active",
+        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
+        "report": "external:TasteGraph",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 5.03
       }
     ]
   },

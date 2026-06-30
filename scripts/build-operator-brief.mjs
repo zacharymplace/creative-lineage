@@ -31,6 +31,9 @@ const interestNext = readJson("interest-lanes/reports/next.json", null);
 const resolutionQueue = readJsonIfExists(resolutionQueuePath);
 const nextResolution = resolutionQueue?.next ?? null;
 
+const rotationPressurePath = "interest-lanes/reports/rotation-pressure.json";
+const rotationPressure = readJson(rotationPressurePath, null);
+
 const brief = {
   ok: true,
   generatedAt: new Date().toISOString(),
