@@ -39,6 +39,22 @@ Taste-tag reasons:
 - crime; signal 2.0
 - grief; signal 2.0
 
+## First Reformed (2017)
+
+Confidence: **C**
+Total score: **30.0**
+Lineage score: **28.2**
+Tag score: **3.6**
+
+Lineage reasons:
+- A24 via productionCompanies; signal 13.0
+- Christine Vachon via producers; signal 5.6
+- David Hinojosa via producers; signal 5.6
+- Killer Films via productionCompanies; signal 4.0
+
+Taste-tag reasons:
+- moral-ambiguity; signal 3.6
+
 ## Incendies (2010)
 
 Confidence: **D**
@@ -81,4 +97,33 @@ Lineage reasons:
 
 Taste-tag reasons:
 - identity; signal 3.6
+
+## High Life (2018)
+
+Confidence: **D**
+Total score: **18.6**
+Lineage score: **13.0**
+Tag score: **11.2**
+
+Lineage reasons:
+- A24 via productionCompanies; signal 13.0
+
+Taste-tag reasons:
+- sci-fi; signal 5.6
+- moral-ambiguity; signal 3.6
+- isolation; signal 2.0
+
+## Under the Skin (2013)
+
+Confidence: **Low**
+Total score: **7.6**
+Lineage score: **5.0**
+Tag score: **5.2**
+
+Lineage reasons:
+- Film4 via productionCompanies; signal 5.0
+
+Taste-tag reasons:
+- identity; signal 3.6
+- horror; signal 1.6
 

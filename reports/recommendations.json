@@ -119,6 +119,43 @@
     ]
   },
   {
+    "title": "First Reformed",
+    "year": 2017,
+    "lineageScore": 28.2,
+    "tagScore": 3.6,
+    "totalScore": 30,
+    "confidence": "C",
+    "lineageReasons": [
+      {
+        "category": "productionCompanies",
+        "value": "A24",
+        "signalScore": 13
+      },
+      {
+        "category": "producers",
+        "value": "Christine Vachon",
+        "signalScore": 5.6
+      },
+      {
+        "category": "producers",
+        "value": "David Hinojosa",
+        "signalScore": 5.6
+      },
+      {
+        "category": "productionCompanies",
+        "value": "Killer Films",
+        "signalScore": 4
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 3.6
+      }
+    ]
+  },
+  {
     "title": "Incendies",
     "year": 2010,
     "lineageScore": 18,
@@ -201,6 +238,65 @@
         "category": "tags",
         "value": "identity",
         "signalScore": 3.6
+      }
+    ]
+  },
+  {
+    "title": "High Life",
+    "year": 2018,
+    "lineageScore": 13,
+    "tagScore": 11.2,
+    "totalScore": 18.6,
+    "confidence": "D",
+    "lineageReasons": [
+      {
+        "category": "productionCompanies",
+        "value": "A24",
+        "signalScore": 13
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "sci-fi",
+        "signalScore": 5.6
+      },
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "isolation",
+        "signalScore": 2
+      }
+    ]
+  },
+  {
+    "title": "Under the Skin",
+    "year": 2013,
+    "lineageScore": 5,
+    "tagScore": 5.2,
+    "totalScore": 7.6,
+    "confidence": "Low",
+    "lineageReasons": [
+      {
+        "category": "productionCompanies",
+        "value": "Film4",
+        "signalScore": 5
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "identity",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "horror",
+        "signalScore": 1.6
       }
     ]
   }

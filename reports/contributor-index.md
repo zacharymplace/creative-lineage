@@ -3,12 +3,14 @@
 ## A24
 
 Role: **Production Company**
-Films indexed: **4**
+Films indexed: **6**
 Rated films: **3**
 Average rating: **4.3**
 
 Films:
 - Moonlight (2016) — 5/5
+- First Reformed (2017) — unrated
+- High Life (2018) — unrated
 - Past Lives (2023) — 4/5
 - The Zone of Interest (2023) — unrated
 - Civil War (2024) — 4/5
@@ -146,6 +148,18 @@ Films:
 - Sicario (2015) — 5/5
 - Arrival (2016) — 5/5
 
+## Film4
+
+Role: **Production Company**
+Films indexed: **3**
+Rated films: **1**
+Average rating: **5**
+
+Films:
+- Under the Skin (2013) — unrated
+- Ex Machina (2014) — 5/5
+- The Zone of Interest (2023) — unrated
+
 ## Adele Romanski
 
 Role: **Producer**
@@ -189,17 +203,6 @@ Average rating: **5**
 Films:
 - Moonlight (2016) — 5/5
 - If Beale Street Could Talk (2018) — unrated
-
-## Film4
-
-Role: **Production Company**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Ex Machina (2014) — 5/5
-- The Zone of Interest (2023) — unrated
 
 ## James Laxton
 
@@ -277,6 +280,39 @@ Average rating: **5**
 Films:
 - Prisoners (2013) — unrated
 - Sicario (2015) — 5/5
+
+## Christine Vachon
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **1**
+Average rating: **4**
+
+Films:
+- First Reformed (2017) — unrated
+- Past Lives (2023) — 4/5
+
+## David Hinojosa
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **1**
+Average rating: **4**
+
+Films:
+- First Reformed (2017) — unrated
+- Past Lives (2023) — 4/5
+
+## Killer Films
+
+Role: **Production Company**
+Films indexed: **2**
+Rated films: **1**
+Average rating: **4**
+
+Films:
+- First Reformed (2017) — unrated
+- Past Lives (2023) — 4/5
 
 ## 21 Laps Entertainment
 
@@ -401,36 +437,6 @@ Films:
 ## Shawn Levy
 
 Role: **Producer**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Arrival (2016) — 5/5
-
-## Tarell Alvin McCraney
-
-Role: **Writer**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-
-## Taylor Sheridan
-
-Role: **Writer**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Sicario (2015) — 5/5
-
-## Ted Chiang
-
-Role: **Writer**
 Films indexed: **1**
 Rated films: **1**
 Average rating: **5**

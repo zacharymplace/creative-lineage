@@ -1,13 +1,13 @@
 {
-  "films": 12,
+  "films": 15,
   "ratings": 7,
-  "watchlistItems": 4,
+  "watchlistItems": 7,
   "watchlistStatusCounts": {
     "rated": 1,
-    "candidate": 3
+    "candidate": 6
   },
   "profileSignals": 22,
-  "recommendations": 5,
+  "recommendations": 8,
   "candidateSuggestions": 12,
   "activityEvents": 2,
   "contributors": 102,
@@ -77,6 +77,12 @@
       "totalScore": 37.8
     },
     {
+      "title": "First Reformed",
+      "year": 2017,
+      "confidence": "C",
+      "totalScore": 30
+    },
+    {
       "title": "Incendies",
       "year": 2010,
       "confidence": "D",
@@ -87,12 +93,6 @@
       "year": 2023,
       "confidence": "D",
       "totalScore": 20.6
-    },
-    {
-      "title": "Enemy",
-      "year": 2013,
-      "confidence": "D",
-      "totalScore": 19.8
     }
   ],
   "recentActivity": [
