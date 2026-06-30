@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "unresolved": 5,
+  "candidates": [
+    {
+      "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+      "title": "Prisoners",
+      "domain": "film",
+      "confidence": 0.75,
+      "ageDays": 0,
+      "score": 75,
+      "reason": "age 0d, confidence 0.75"
+    },
+    {
+      "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
+      "title": "Outline",
+      "domain": "book",
+      "confidence": 0.66,
+      "ageDays": 0,
+      "score": 66,
+      "reason": "age 0d, confidence 0.66"
+    },
+    {
+      "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
+      "title": "Titanic Rising",
+      "domain": "music",
+      "confidence": 0.5,
+      "ageDays": 0,
+      "score": 50,
+      "reason": "age 0d, confidence 0.5"
+    },
+    {
+      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+      "title": "The Road",
+      "domain": "book",
+      "confidence": 0.47,
+      "ageDays": 0,
+      "score": 47,
+      "reason": "age 0d, confidence 0.47"
+    },
+    {
+      "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+      "title": "Cloud Atlas",
+      "domain": "book",
+      "confidence": 0.29,
+      "ageDays": 0,
+      "score": 28.999999999999996,
+      "reason": "age 0d, confidence 0.29"
+    }
+  ],
+  "next": {
+    "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+    "title": "Prisoners",
+    "domain": "film",
+    "confidence": 0.75,
+    "ageDays": 0,
+    "score": 75,
+    "reason": "age 0d, confidence 0.75"
+  }
+}
