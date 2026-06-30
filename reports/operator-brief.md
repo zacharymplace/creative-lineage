@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T20:57:43.936Z
+Generated: 2026-06-30T21:05:23.769Z
 
 ## Status
 
@@ -67,10 +67,14 @@ Generated: 2026-06-30T20:57:43.936Z
 
 ## Recommended governed action
 
-- Mode: **rotate**
-- Lane: **Music**
-- Action: Use the next music recommendation after the film queue is stable.
-- Reason: Rotation pressure exceeds current next by 7.07.
+- Mode: **continue**
+- Current next: **Film** (6.08)
+- Rotation candidate: **Music** (7.07)
+- Delta: **0.99**
+- Threshold: **1.00**
+- Lane: **Film**
+- Action: Watch Prisoners (2013), then capture a post-watch questionnaire.
+- Reason: Current next action remains inside rotation tolerance.
 
 ## Recommended next action
 

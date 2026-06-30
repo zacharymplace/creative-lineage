@@ -35,29 +35,42 @@ function pressureValue(item) {
   return item?.pressure ?? item?.rotationPressure ?? item?.score ?? item?.pressureScore ?? item?.priority ?? null;
 }
 
+function formatPressure(value) {
+  return Number.isFinite(value) ? value.toFixed(2) : "n/a";
+}
+
 function buildGovernedAction({ interestNext, rotationPressure }) {
+  const threshold = 1;
   const current = interestNext?.next ?? null;
   const rotation = rotationPressure?.recommendedRotation ?? null;
-  const currentPressure = pressureValue(rotationPressure?.currentNext) ?? pressureValue(current);
-  const rotationValue = pressureValue(rotation);
+  const currentFromQueue = Array.isArray(rotationPressure?.lanes)
+    ? rotationPressure.lanes.find((lane) => lane.id === current?.id || lane.name === current?.name)
+    : null;
 
-  if (rotation && Number.isFinite(rotationValue) && Number.isFinite(currentPressure)) {
-    const delta = rotationValue - currentPressure;
-    if (delta >= 1) {
-      return {
-        mode: "rotate",
-        lane: rotation.name ?? rotation.id,
-        action: rotation.nextAction ?? rotation.action,
-        reason: `Rotation pressure exceeds current next by ${delta.toFixed(2)}.`
-      };
-    }
-  }
+  const currentNextPressure = pressureValue(currentFromQueue) ?? pressureValue(rotationPressure?.currentNext) ?? pressureValue(current);
+  const recommendedPressure = pressureValue(rotation);
+  const delta =
+    Number.isFinite(recommendedPressure) && Number.isFinite(currentNextPressure)
+      ? recommendedPressure - currentNextPressure
+      : null;
+
+  const shouldRotate = rotation && Number.isFinite(delta) && delta >= threshold;
 
   return {
-    mode: "continue",
-    lane: current?.name ?? "Film",
-    action: current?.nextAction ?? "Watch Prisoners (2013), then capture a post-watch questionnaire.",
-    reason: "Current next action remains inside rotation tolerance."
+    mode: shouldRotate ? "rotate" : "continue",
+    currentNext: current?.name ?? "Film",
+    currentNextPressure,
+    recommendedLane: rotation?.name ?? rotation?.id ?? null,
+    recommendedPressure,
+    delta,
+    threshold,
+    lane: shouldRotate ? (rotation.name ?? rotation.id) : (current?.name ?? "Film"),
+    action: shouldRotate
+      ? (rotation.nextAction ?? rotation.action)
+      : (current?.nextAction ?? "Watch Prisoners (2013), then capture a post-watch questionnaire."),
+    reason: shouldRotate
+      ? `Rotation pressure exceeds current next by ${formatPressure(delta)}.`
+      : "Current next action remains inside rotation tolerance."
   };
 }
 
@@ -218,6 +231,10 @@ lines.push("");
 lines.push("## Recommended governed action");
 lines.push("");
 lines.push(`- Mode: **${brief.governedAction.mode}**`);
+lines.push(`- Current next: **${brief.governedAction.currentNext}** (${formatPressure(brief.governedAction.currentNextPressure)})`);
+lines.push(`- Rotation candidate: **${brief.governedAction.recommendedLane ?? "n/a"}** (${formatPressure(brief.governedAction.recommendedPressure)})`);
+lines.push(`- Delta: **${formatPressure(brief.governedAction.delta)}**`);
+lines.push(`- Threshold: **${formatPressure(brief.governedAction.threshold)}**`);
 lines.push(`- Lane: **${brief.governedAction.lane}**`);
 lines.push(`- Action: ${brief.governedAction.action}`);
 lines.push(`- Reason: ${brief.governedAction.reason}`);

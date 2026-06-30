@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T20:57:43.936Z",
+  "generatedAt": "2026-06-30T21:05:23.769Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-06-30T20:57:43.544Z",
+    "generatedAt": "2026-06-30T21:05:23.362Z",
     "counts": {
       "total": 8,
       "active": 8,
@@ -513,7 +513,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-06-30T20:57:43.671Z",
+    "generatedAt": "2026-06-30T21:05:23.499Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -621,7 +621,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-06-30T20:57:43.799Z",
+    "generatedAt": "2026-06-30T21:05:23.637Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -756,10 +756,16 @@
     ]
   },
   "governedAction": {
-    "mode": "rotate",
-    "lane": "Music",
-    "action": "Use the next music recommendation after the film queue is stable.",
-    "reason": "Rotation pressure exceeds current next by 7.07."
+    "mode": "continue",
+    "currentNext": "Film",
+    "currentNextPressure": 6.08,
+    "recommendedLane": "Music",
+    "recommendedPressure": 7.07,
+    "delta": 0.9900000000000002,
+    "threshold": 1,
+    "lane": "Film",
+    "action": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+    "reason": "Current next action remains inside rotation tolerance."
   },
   "nextAction": "Watch Prisoners (2013), then run questionnaire:add to capture contributor-specific signals."
 }
