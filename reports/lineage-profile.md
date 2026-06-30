@@ -1,4 +1,4 @@
-# TasteGraph Profile
+# Creative Lineage Profile
 
 ## Strongest Taste Signals
 
