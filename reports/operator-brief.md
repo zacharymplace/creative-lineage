@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T19:58:37.186Z
+Generated: 2026-06-30T20:01:14.772Z
 
 ## Status
 
@@ -58,7 +58,7 @@ Generated: 2026-06-30T19:58:37.186Z
 ## Interest rotation pressure
 
 - Recommended: **Music**
-- Pressure: **n/a**
+- Pressure: **7.07**
 - Action: Use the next music recommendation after the film queue is stable.
 
 ## Outcome resolution queue

@@ -159,7 +159,8 @@ lines.push("");
 if (rotationPressure?.recommendedRotation) {
   const rotation = rotationPressure.recommendedRotation;
   lines.push(`- Recommended: **${rotation.name ?? rotation}**`);
-  lines.push(`- Pressure: **${rotation.pressure ?? "n/a"}**`);
+  const pressure = rotation.pressure ?? rotation.rotationPressure ?? rotation.score ?? rotation.pressureScore ?? rotation.priority ?? "n/a";
+  lines.push(`- Pressure: **${typeof pressure === "number" ? pressure.toFixed(2) : pressure}**`);
   lines.push(`- Action: ${rotation.nextAction ?? rotation.action ?? "n/a"}`);
 } else {
   lines.push("- No rotation pressure report found.");
