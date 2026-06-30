@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T18:21:22.013Z",
+  "generatedAt": "2026-06-30T18:29:21.177Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-06-30T18:21:21.800Z",
+    "generatedAt": "2026-06-30T18:29:20.946Z",
     "counts": {
       "total": 8,
       "active": 8,
@@ -513,7 +513,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-06-30T18:21:21.907Z",
+    "generatedAt": "2026-06-30T18:29:21.063Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",

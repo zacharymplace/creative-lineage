@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve && npm run test:calibrated-prediction && npm run test:outcome-duplicate-guard && npm run test:outcome-next-candidate && npm run test:adaptive-weighted-predictions && npm run test:outcome-signal-attribution && npm run test:outcome-calibration-ready && npm run test:outcome-confidence-accuracy && npm run test:outcome-dashboard && npm run test:outcome-dashboard-blocker && npm run test:outcome-resolution-queue && npm run test:operator-brief-resolution-queue && npm run test:outcome-resolve-next && npm run test:operator-brief-interest-lanes && npm run games:status && npm run visual-culture:status && npm run physical-builds:status && npm run places:status && npm run test:interest-summary && npm run test:operator-brief-interest-summary && npm run test:interest-next && npm run test:operator-brief-interest-next && npm run test:operator-brief-command-boundary && npm run test:reports-refresh",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve && npm run test:calibrated-prediction && npm run test:outcome-duplicate-guard && npm run test:outcome-next-candidate && npm run test:adaptive-weighted-predictions && npm run test:outcome-signal-attribution && npm run test:outcome-calibration-ready && npm run test:outcome-confidence-accuracy && npm run test:outcome-dashboard && npm run test:outcome-dashboard-blocker && npm run test:outcome-resolution-queue && npm run test:operator-brief-resolution-queue && npm run test:outcome-resolve-next && npm run test:operator-brief-interest-lanes && npm run games:status && npm run visual-culture:status && npm run physical-builds:status && npm run places:status && npm run test:interest-summary && npm run test:operator-brief-interest-summary && npm run test:interest-next && npm run test:operator-brief-interest-next && npm run test:operator-brief-command-boundary && npm run test:reports-refresh && npm run test:reports-refresh-boundary",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -83,7 +83,7 @@
     "outcome:dashboard": "node outcome-ledger/scripts/build-outcome-dashboard.mjs",
     "test:outcome-dashboard": "node tests/outcome-dashboard-smoke.mjs",
     "test:outcome-dashboard-blocker": "node tests/outcome-dashboard-blocker-smoke.mjs",
-    "test:outcome-report-freshness": "node tests/outcome-report-freshness-smoke.mjs",
+    "test:outcome-report-freshness": "npm run reports:refresh && npm run test:outcome-report-freshness:raw",
     "outcome:resolution-queue": "node outcome-ledger/scripts/build-resolution-queue.mjs",
     "test:outcome-resolution-queue": "node tests/outcome-resolution-queue-smoke.mjs",
     "test:operator-brief-resolution-queue": "node tests/operator-brief-resolution-queue-smoke.mjs",
@@ -104,7 +104,9 @@
     "test:operator-brief-interest-next": "node tests/operator-brief-interest-next-smoke.mjs",
     "test:operator-brief-command-boundary": "node tests/operator-brief-command-boundary-smoke.mjs",
     "reports:refresh": "npm run check && npm run operator:brief && npm run outcome:check && npm run identity:build && npm run games:status && npm run visual-culture:status && npm run physical-builds:status && npm run places:status",
-    "test:reports-refresh": "npm run reports:refresh && npm run test:outcome-report-freshness"
+    "test:reports-refresh": "npm run reports:refresh && npm run test:outcome-report-freshness",
+    "test:outcome-report-freshness:raw": "node tests/outcome-report-freshness-smoke.mjs",
+    "test:reports-refresh-boundary": "node tests/reports-refresh-boundary-smoke.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
