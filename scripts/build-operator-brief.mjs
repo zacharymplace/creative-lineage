@@ -49,6 +49,7 @@ const brief = {
   interestStatus,
   interestSummary,
   interestNext,
+  rotationPressure,
   nextAction: nextWatch
     ? `Watch ${nextWatch.title} (${nextWatch.year}), then run questionnaire:add to capture contributor-specific signals.`
     : "Add more candidate films or ratings to restore the recommendation queue."
@@ -148,7 +149,13 @@ if (interestNext?.next) {
   lines.push("- No interest lane action available.");
 }
 
-lines.push("## Outcome resolution queue");
+lines.push("## Interest rotation pressure
+
+${rotationPressure?.recommendedRotation ? `- Recommended: **${rotationPressure.recommendedRotation.name ?? rotationPressure.recommendedRotation}**
+- Pressure: **${rotationPressure.recommendedRotation.pressure ?? "n/a"}**
+- Action: ${rotationPressure.recommendedRotation.nextAction ?? rotationPressure.recommendedRotation.action ?? "n/a"}` : "- No rotation pressure report found."}
+
+## Outcome resolution queue");
 lines.push("");
 
 if (nextResolution) {
