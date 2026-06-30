@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T10:13:36.049Z",
+  "totals": {
+    "predictions": 9,
+    "resolved": 3,
+    "unresolved": 6
+  },
+  "domains": {
+    "book": {
+      "predictions": 5,
+      "resolved": 1,
+      "unresolved": 4,
+      "resolvedShare": 0.333,
+      "calibrationEligible": false
+    },
+    "film": {
+      "predictions": 2,
+      "resolved": 1,
+      "unresolved": 1,
+      "resolvedShare": 0.333,
+      "calibrationEligible": false
+    },
+    "music": {
+      "predictions": 2,
+      "resolved": 1,
+      "unresolved": 1,
+      "resolvedShare": 0.333,
+      "calibrationEligible": false
+    }
+  },
+  "imbalance": 1,
+  "warnings": [
+    "book has 4 unresolved predictions."
+  ],
+  "recommendation": "Resolve outcomes in the weakest domains before trusting broad calibration."
+}
