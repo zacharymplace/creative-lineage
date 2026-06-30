@@ -1,7 +1,7 @@
 {
   "ok": true,
   "predictions": 1,
-  "resolved": [],
+  "resolved": 0,
   "unresolved": 1,
   "meanError": null,
   "latestPrediction": {
@@ -49,5 +49,6 @@
     "predictedAt": "2026-06-30T06:30:46.391Z",
     "actualRating": null,
     "outcomeAt": null
-  }
+  },
+  "resolvedPredictions": []
 }

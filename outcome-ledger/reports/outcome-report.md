@@ -1,7 +1,7 @@
 # Outcome Ledger Report
 
 - Predictions: **1**
-- Resolved: ****
+- Resolved: **0**
 - Unresolved: **1**
 - Mean prediction error: **n/a**
 
