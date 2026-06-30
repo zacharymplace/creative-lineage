@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -65,7 +65,8 @@
     "outcome:resolve": "node outcome-ledger/scripts/resolve-outcome.mjs",
     "outcome:resolve:book": "node outcome-ledger/scripts/resolve-book-outcome.mjs",
     "outcome:resolve:film": "node outcome-ledger/scripts/resolve-film-outcome.mjs",
-    "outcome:resolve:music": "node outcome-ledger/scripts/resolve-music-outcome.mjs"
+    "outcome:resolve:music": "node outcome-ledger/scripts/resolve-music-outcome.mjs",
+    "test:outcome-resolve": "node tests/outcome-resolve-smoke.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
