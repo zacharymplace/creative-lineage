@@ -70,6 +70,15 @@ for (const lane of lanes) {
   lines.push(`- Inputs: ${lane.inputs.join(", ")}`);
   lines.push(`- Outputs: ${lane.outputs.join(", ")}`);
   lines.push(`- Next action: ${lane.nextAction}`);
+  if (lane.reportStatus?.nextCandidate) {
+    lines.push(`- Next candidate: **${lane.reportStatus.nextCandidate.title}**`);
+  }
+  if (lane.reportStatus?.counts) {
+    const countText = Object.entries(lane.reportStatus.counts)
+      .map(([key, value]) => `${key}: ${value}`)
+      .join(", ");
+    lines.push(`- Lane counts: ${countText}`);
+  }
   lines.push("");
 }
 
