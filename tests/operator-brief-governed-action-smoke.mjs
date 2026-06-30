@@ -23,7 +23,7 @@ for (const key of [
   if (!(key in action)) throw new Error(`governedAction missing ${key}.`);
 }
 
-if (!["rotate", "hold"].includes(action.mode)) {
+if (!["rotate", "continue"].includes(action.mode)) {
   throw new Error(`invalid governedAction mode: ${action.mode}`);
 }
 
@@ -46,7 +46,7 @@ if (actualDelta !== expectedDelta) {
   throw new Error(`delta mismatch: expected ${expectedDelta}, got ${actualDelta}`);
 }
 
-const expectedMode = action.delta >= action.threshold ? "rotate" : "continue";
+const expectedMode = action.delta >= action.threshold ? "human-approved-rotation" : "human-approved-action";
 if (action.mode !== expectedMode) {
   throw new Error(`mode mismatch: expected ${expectedMode}, got ${action.mode}`);
 }

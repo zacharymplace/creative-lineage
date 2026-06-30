@@ -57,7 +57,7 @@ function buildGovernedAction({ interestNext, rotationPressure }) {
   const shouldRotate = rotation && Number.isFinite(delta) && delta >= threshold;
 
   return {
-    mode: shouldRotate ? "rotate" : "continue",
+    mode: shouldRotate ? "human-approved-rotation" : "human-approved-action",
     currentNext: current?.name ?? "Film",
     currentNextPressure,
     recommendedLane: rotation?.name ?? rotation?.id ?? null,
