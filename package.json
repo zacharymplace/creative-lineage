@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve && npm run test:calibrated-prediction && npm run test:outcome-duplicate-guard && npm run test:outcome-next-candidate && npm run test:adaptive-weighted-predictions && npm run test:outcome-signal-attribution && npm run test:outcome-calibration-ready && npm run test:outcome-confidence-accuracy && npm run test:outcome-dashboard && npm run test:outcome-dashboard-blocker && npm run test:outcome-resolution-queue",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run outcome:check && npm run test:outcome-ledger && npm run test:outcome-status && npm run test:outcome-resolve && npm run test:calibrated-prediction && npm run test:outcome-duplicate-guard && npm run test:outcome-next-candidate && npm run test:adaptive-weighted-predictions && npm run test:outcome-signal-attribution && npm run test:outcome-calibration-ready && npm run test:outcome-confidence-accuracy && npm run test:outcome-dashboard && npm run test:outcome-dashboard-blocker && npm run test:outcome-resolution-queue && npm run test:operator-brief-resolution-queue",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -85,7 +85,8 @@
     "test:outcome-dashboard-blocker": "node tests/outcome-dashboard-blocker-smoke.mjs",
     "test:outcome-report-freshness": "node tests/outcome-report-freshness-smoke.mjs",
     "outcome:resolution-queue": "node outcome-ledger/scripts/build-resolution-queue.mjs",
-    "test:outcome-resolution-queue": "node tests/outcome-resolution-queue-smoke.mjs"
+    "test:outcome-resolution-queue": "node tests/outcome-resolution-queue-smoke.mjs",
+    "test:operator-brief-resolution-queue": "node tests/operator-brief-resolution-queue-smoke.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
