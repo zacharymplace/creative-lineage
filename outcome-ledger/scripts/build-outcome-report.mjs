@@ -43,10 +43,10 @@ lines.push("");
 lines.push("## Resolved predictions");
 lines.push("");
 
-if (resolved.length === 0) {
+if (report.resolvedPredictions.length === 0) {
   lines.push("No resolved predictions yet.");
 } else {
-  for (const entry of resolved) {
+  for (const entry of report.resolvedPredictions) {
     lines.push(`- **${entry.title}** — predicted ${entry.predictedRating}/5, actual ${entry.actualRating}/5, error ${entry.error}, surprise ${entry.surprise}`);
   }
 }
