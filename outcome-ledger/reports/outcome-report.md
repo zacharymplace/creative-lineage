@@ -1,16 +1,16 @@
 # Outcome Ledger Report
 
-- Predictions: **3**
+- Predictions: **4**
 - Resolved: **1**
-- Unresolved: **2**
+- Unresolved: **3**
 - Mean prediction error: **0.5**
 
 ## Latest prediction
 
-- Domain: **film**
-- Item: **If Beale Street Could Talk (2018)**
+- Domain: **book**
+- Item: **A Visit from the Goon Squad (2010)**
 - Predicted rating: **4/5**
-- Predicted confidence: **0.79**
+- Predicted confidence: **0.76**
 - Actual rating: **unresolved**
 
 ## Resolved predictions

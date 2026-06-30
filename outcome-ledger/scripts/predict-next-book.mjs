@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
+import { applyCalibration } from "./apply-calibration.mjs";
 
 execFileSync("npm", ["run", "book:check"], { stdio: "pipe" });
 
@@ -13,19 +14,31 @@ if (!next) {
 const predictedRating = Math.min(5, Math.max(1, Math.round((next.score / 20) * 10) / 10));
 const predictedConfidence = Math.min(0.95, Math.max(0.1, Math.round((next.score / 100) * 100) / 100));
 
+const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.json")
+  ? JSON.parse(fs.readFileSync("outcome-ledger/reports/calibration-report.json", "utf8"))
+  : null;
+
+const calibrated = applyCalibration({
+  domain: "book",
+  predictedRating,
+  predictedConfidence,
+  calibration
+});
+
 const prediction = {
   id: `book:${next.bookId}:${new Date().toISOString()}`,
   domain: "book",
   itemId: next.bookId,
   title: next.title,
   year: next.year,
-  predictedRating,
-  predictedConfidence,
+  predictedRating: calibrated.predictedRating,
+  predictedConfidence: calibrated.predictedConfidence,
   confidence: next.confidence,
   score: next.score,
   strongestSignal: next.reasons[0] ?? null,
   reasoning: next.reasons.slice(0, 5),
   predictedAt: new Date().toISOString(),
+  calibrationApplied: calibrated.calibrationApplied,
   actualRating: null,
   outcomeAt: null
 };

@@ -121,5 +121,56 @@
     "predictedAt": "2026-06-30T07:05:39.896Z",
     "actualRating": null,
     "outcomeAt": null
+  },
+  {
+    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+    "domain": "book",
+    "itemId": "a-visit-from-the-goon-squad-2010",
+    "title": "A Visit from the Goon Squad",
+    "year": 2010,
+    "predictedRating": 4,
+    "predictedConfidence": 0.76,
+    "confidence": "B",
+    "score": 70.8,
+    "strongestSignal": {
+      "category": "genres",
+      "value": "literary-fiction",
+      "signalScore": 19
+    },
+    "reasoning": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "themes",
+        "value": "memory",
+        "signalScore": 16.8
+      },
+      {
+        "category": "modes",
+        "value": "melancholy",
+        "signalScore": 14
+      },
+      {
+        "category": "themes",
+        "value": "identity",
+        "signalScore": 12
+      },
+      {
+        "category": "publishers",
+        "value": "Knopf",
+        "signalScore": 9
+      }
+    ],
+    "predictedAt": "2026-06-30T07:50:47.129Z",
+    "calibrationApplied": {
+      "domain": "book",
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.05
+    },
+    "actualRating": null,
+    "outcomeAt": null
   }
 ]

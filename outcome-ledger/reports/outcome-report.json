@@ -1,42 +1,57 @@
 {
   "ok": true,
-  "predictions": 3,
+  "predictions": 4,
   "resolved": 1,
-  "unresolved": 2,
+  "unresolved": 3,
   "meanError": 0.5,
   "latestPrediction": {
-    "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
-    "domain": "film",
-    "itemId": "if-beale-street-could-talk-2018",
-    "title": "If Beale Street Could Talk",
-    "year": 2018,
+    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+    "domain": "book",
+    "itemId": "a-visit-from-the-goon-squad-2010",
+    "title": "A Visit from the Goon Squad",
+    "year": 2010,
     "predictedRating": 4,
-    "predictedConfidence": 0.79,
+    "predictedConfidence": 0.76,
     "confidence": "B",
-    "score": 79.4,
+    "score": 70.8,
     "strongestSignal": {
-      "name": "Barry Jenkins",
-      "role": "Director",
-      "score": 9
+      "category": "genres",
+      "value": "literary-fiction",
+      "signalScore": 19
     },
     "reasoning": [
       {
-        "name": "Barry Jenkins",
-        "role": "Director",
-        "score": 9
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
       },
       {
-        "category": "lineageScore",
-        "value": "lineage",
-        "signalScore": 64
+        "category": "themes",
+        "value": "memory",
+        "signalScore": 16.8
       },
       {
-        "category": "tagScore",
-        "value": "tags",
-        "signalScore": 7.2
+        "category": "modes",
+        "value": "melancholy",
+        "signalScore": 14
+      },
+      {
+        "category": "themes",
+        "value": "identity",
+        "signalScore": 12
+      },
+      {
+        "category": "publishers",
+        "value": "Knopf",
+        "signalScore": 9
       }
     ],
-    "predictedAt": "2026-06-30T07:05:39.896Z",
+    "predictedAt": "2026-06-30T07:50:47.129Z",
+    "calibrationApplied": {
+      "domain": "book",
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.05
+    },
     "actualRating": null,
     "outcomeAt": null
   },
