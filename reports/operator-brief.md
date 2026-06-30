@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T12:34:27.799Z
+Generated: 2026-06-30T12:56:04.276Z
 
 ## Status
 
@@ -37,6 +37,15 @@ Generated: 2026-06-30T12:34:27.799Z
 - scoreSound: **3.5**
 - actingCasting: **4**
 - productionDesign: **3**
+
+## Outcome resolution queue
+
+- Next resolution: **Prisoners**
+- Domain: **film**
+- Confidence: **0.75**
+- Age: **0d**
+- Queue score: **75**
+- Source: `outcome-ledger/reports/resolution-queue.json`
 
 ## Recommended next action
 

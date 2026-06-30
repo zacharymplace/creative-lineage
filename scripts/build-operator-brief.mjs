@@ -3,7 +3,6 @@ import fs from "node:fs";
 const resolutionQueuePath = "outcome-ledger/reports/resolution-queue.json";
 
 
-const resolutionQueuePath = "outcome-ledger/reports/resolution-queue.json";
 
 function readJsonIfExists(path) {
   if (!fs.existsSync(path)) return null;

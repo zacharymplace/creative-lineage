@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T12:34:27.799Z",
+  "generatedAt": "2026-06-30T12:56:04.276Z",
   "counts": {
     "films": 15,
     "ratings": 12,
@@ -25,6 +25,15 @@
       "score": 9
     },
     "priorityScore": 79.4
+  },
+  "nextResolution": {
+    "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+    "title": "Prisoners",
+    "domain": "film",
+    "confidence": 0.75,
+    "ageDays": 0,
+    "score": 75,
+    "reason": "age 0d, confidence 0.75"
   },
   "topRecommendations": [
     {
