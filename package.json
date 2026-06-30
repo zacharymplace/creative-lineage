@@ -40,11 +40,13 @@
     "test:lineage-brief": "node tests/lineage-brief-smoke.mjs",
     "music:validate": "node music-lineage/scripts/validate-music-data.mjs",
     "music:status": "node music-lineage/scripts/build-music-status.mjs",
-    "music:check": "npm run music:validate && npm run music:status && npm run music:profile && npm run music:recommend",
+    "music:check": "npm run music:validate && npm run music:status && npm run music:profile && npm run music:recommend && npm run music:questionnaires",
     "music:profile": "node music-lineage/scripts/build-music-profile.mjs",
     "music:recommend": "node music-lineage/scripts/recommend-music.mjs",
     "music:next": "node music-lineage/scripts/show-next-music.mjs",
-    "test:music-next": "node tests/music-next-smoke.mjs"
+    "test:music-next": "node tests/music-next-smoke.mjs",
+    "music:questionnaire:add": "node music-lineage/scripts/add-questionnaire-response.mjs",
+    "music:questionnaires": "node music-lineage/scripts/build-questionnaire-report.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

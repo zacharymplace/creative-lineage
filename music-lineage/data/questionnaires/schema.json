@@ -1,0 +1,20 @@
+{
+  "required": [
+    "releaseId",
+    "listenedAt",
+    "overallRating",
+    "signals",
+    "notes"
+  ],
+  "signalKeys": [
+    "songwriting",
+    "vocalPerformance",
+    "production",
+    "arrangement",
+    "mixing",
+    "mastering",
+    "emotionalImpact",
+    "replayValue",
+    "labelFit"
+  ]
+}
