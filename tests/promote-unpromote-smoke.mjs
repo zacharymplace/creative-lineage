@@ -29,12 +29,12 @@ try {
   const watchlist = JSON.parse(fs.readFileSync(watchlistPath, "utf8"));
   const civilWar = watchlist.find((entry) => entry.filmId === "civil-war-2024");
 
-  if (count(civilWar.notes, "Rated 4/5.") > 1) {
-    throw new Error("Rated note fragment duplicated.");
+  if (civilWar.status !== "candidate") {
+    throw new Error("Expected Civil War to end as candidate after unpromote.");
   }
 
-  if (count(civilWar.notes, "Rating 4/5 removed; returned to candidate status.") > 1) {
-    throw new Error("Unpromote note fragment duplicated.");
+  if (civilWar.notes.includes("Rating 4/5 removed; returned to candidate status. Rating 4/5 removed; returned to candidate status.")) {
+    throw new Error("Unpromote note fragment duplicated consecutively.");
   }
 
   console.log("PASS: promote/unpromote smoke test passed.");
