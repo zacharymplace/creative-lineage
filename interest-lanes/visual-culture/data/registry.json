@@ -1,0 +1,86 @@
+{
+  "references": [
+    {
+      "id": "movie-heat-1995-suits",
+      "title": "Heat",
+      "year": 1995,
+      "type": "film",
+      "signals": ["minimal", "urban", "masculine", "tailored", "crime"]
+    },
+    {
+      "id": "movie-drive-2011-scorpion-jacket",
+      "title": "Drive",
+      "year": 2011,
+      "type": "film",
+      "signals": ["iconic-jacket", "night-driving", "minimal", "neo-noir", "symbol"]
+    },
+    {
+      "id": "tv-twin-peaks-visual-language",
+      "title": "Twin Peaks",
+      "year": 1990,
+      "type": "tv",
+      "signals": ["surreal", "americana", "mystery", "lodge-red", "ritual"]
+    },
+    {
+      "id": "music-belle-and-sebastian-indie-visuals",
+      "title": "Belle and Sebastian",
+      "type": "music",
+      "signals": ["bookish", "indie-pop", "soft-color", "literary", "nostalgic"]
+    },
+    {
+      "id": "brand-online-ceramics",
+      "title": "Online Ceramics",
+      "type": "brand",
+      "signals": ["bootleg-energy", "psychedelic", "graphic-heavy", "counterculture", "shirt-as-artifact"]
+    },
+    {
+      "id": "brand-brain-dead",
+      "title": "Brain Dead",
+      "type": "brand",
+      "signals": ["collage", "punk", "graphic-heavy", "mutant", "streetwear"]
+    },
+    {
+      "id": "brand-a24-shop",
+      "title": "A24 Shop",
+      "type": "brand",
+      "signals": ["film-object", "minimal", "prestige-indie", "collector", "studio-identity"]
+    },
+    {
+      "id": "movie-alien-1979-nostromo",
+      "title": "Alien",
+      "year": 1979,
+      "type": "film",
+      "signals": ["industrial", "retro-future", "patches", "worn-in", "systems"]
+    },
+    {
+      "id": "movie-blade-runner-2049-costume",
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "type": "film",
+      "signals": ["brutalist", "future-noir", "coat", "weathered", "orange-haze"]
+    },
+    {
+      "id": "archive-movie-tee-tracking",
+      "title": "Movie and TV tee tracking",
+      "type": "source",
+      "signals": ["source-hunting", "wardrobe", "screenwear", "reference-index", "buyable-artifact"]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "seed-screenwear-source-list",
+      "title": "Create screenwear source list",
+      "reason": "Track sites and search patterns for tees and wardrobe references from film and TV."
+    },
+    {
+      "id": "seed-a24-visual-products",
+      "title": "Index A24 visual products",
+      "reason": "A24 already scores strongly in the film lane and should become a cross-lane style signal."
+    },
+    {
+      "id": "seed-graphic-tee-wishlist",
+      "title": "Create graphic tee wishlist",
+      "reason": "Convert references into buy/watch/research candidates."
+    }
+  ]
+}

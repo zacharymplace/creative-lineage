@@ -1,13 +1,13 @@
 # Interest Lanes Status
 
 - Total lanes: **8**
-- Active lanes: **4**
-- Seed lanes: **4**
+- Active lanes: **5**
+- Seed lanes: **3**
 - Hold lanes: **0**
 
 ## Next lane action
 
-- **Graphic Tees / Visual Culture** — Seed the lane with 10 references from movies, TV, music, and brands.
+- **Food / Restaurants** — Seed with favorite restaurants, dishes, and repeatable home meals.
 
 ## Lanes
 
@@ -45,11 +45,11 @@
 
 ### Graphic Tees / Visual Culture
 
-- Status: **seed**
+- Status: **active**
 - Purpose: Track visual references, apparel sources, film/TV style cues, and reusable taste signals.
 - Inputs: tees, brands, movies, shows, visual motifs
 - Outputs: source list, style lineage, buy/watch references
-- Next action: Seed the lane with 10 references from movies, TV, music, and brands.
+- Next action: Create the screenwear source list and tee wishlist.
 
 ### Food / Restaurants
 

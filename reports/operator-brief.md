@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T14:31:52.185Z
+Generated: 2026-06-30T14:55:29.199Z
 
 ## Status
 
@@ -41,11 +41,11 @@ Generated: 2026-06-30T14:31:52.185Z
 ## Interest lanes
 
 - Total lanes: **8**
-- Active: **4**
-- Seed: **4**
+- Active: **5**
+- Seed: **3**
 - Hold: **0**
-- Next lane: **Graphic Tees / Visual Culture**
-- Lane action: Seed the lane with 10 references from movies, TV, music, and brands.
+- Next lane: **Food / Restaurants**
+- Lane action: Seed with favorite restaurants, dishes, and repeatable home meals.
 - Source: `interest-lanes/reports/status.json`
 ## Outcome resolution queue
 

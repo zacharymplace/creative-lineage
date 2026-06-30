@@ -73,7 +73,7 @@
   {
     "id": "graphic-tees-visual-culture",
     "name": "Graphic Tees / Visual Culture",
-    "status": "seed",
+    "status": "active",
     "purpose": "Track visual references, apparel sources, film/TV style cues, and reusable taste signals.",
     "inputs": [
       "tees",
@@ -87,7 +87,8 @@
       "style lineage",
       "buy/watch references"
     ],
-    "nextAction": "Seed the lane with 10 references from movies, TV, music, and brands."
+    "nextAction": "Create the screenwear source list and tee wishlist.",
+    "report": "interest-lanes/visual-culture/reports/status.json"
   },
   {
     "id": "food-restaurants",

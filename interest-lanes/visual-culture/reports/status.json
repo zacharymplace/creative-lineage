@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "lane": "visual-culture",
+  "name": "Graphic Tees / Visual Culture",
+  "counts": {
+    "references": 10,
+    "candidates": 3,
+    "signals": 47
+  },
+  "nextCandidate": {
+    "id": "seed-screenwear-source-list",
+    "title": "Create screenwear source list",
+    "reason": "Track sites and search patterns for tees and wardrobe references from film and TV."
+  },
+  "topSignals": [
+    {
+      "signal": "minimal",
+      "score": 3
+    },
+    {
+      "signal": "graphic-heavy",
+      "score": 2
+    },
+    {
+      "signal": "americana",
+      "score": 1
+    },
+    {
+      "signal": "bookish",
+      "score": 1
+    },
+    {
+      "signal": "bootleg-energy",
+      "score": 1
+    },
+    {
+      "signal": "brutalist",
+      "score": 1
+    },
+    {
+      "signal": "buyable-artifact",
+      "score": 1
+    },
+    {
+      "signal": "coat",
+      "score": 1
+    },
+    {
+      "signal": "collage",
+      "score": 1
+    },
+    {
+      "signal": "collector",
+      "score": 1
+    },
+    {
+      "signal": "counterculture",
+      "score": 1
+    },
+    {
+      "signal": "crime",
+      "score": 1
+    }
+  ]
+}
