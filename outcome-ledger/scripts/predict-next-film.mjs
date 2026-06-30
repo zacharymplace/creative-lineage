@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { applyCalibration } from "./apply-calibration.mjs";
+import { applyAdaptiveWeights, loadAdaptiveWeights } from "./apply-adaptive-weights.mjs";
 import { appendPredictionIfNew } from "./prediction-ledger.mjs";
 import { selectNextPredictionCandidate } from "./select-next-prediction-candidate.mjs";
 
@@ -20,9 +21,30 @@ if (!next) {
 const predictedRating = Math.min(5, Math.max(1, Math.round((next.priorityScore / 20) * 10) / 10));
 const predictedConfidence = Math.min(0.95, Math.max(0.1, Math.round((next.priorityScore / 100) * 100) / 100));
 
+const adaptiveWeights = loadAdaptiveWeights();
+
 const calibration = fs.existsSync("outcome-ledger/reports/calibration-report.json")
   ? JSON.parse(fs.readFileSync("outcome-ledger/reports/calibration-report.json", "utf8"))
   : null;
+
+const weighted = applyAdaptiveWeights({
+  predictedRating,
+  predictedConfidence,
+  reasoning: [
+    next.strongestSignal,
+    {
+      category: "lineageScore",
+      value: "lineage",
+      signalScore: next.lineageScore
+    },
+    {
+      category: "tagScore",
+      value: "tags",
+      signalScore: next.tagScore
+    }
+  ].filter(Boolean),
+  adaptiveWeights
+});
 
 const calibrated = applyCalibration({
   domain: "film",
@@ -56,6 +78,7 @@ const prediction = {
     }
   ].filter(Boolean),
   predictedAt: new Date().toISOString(),
+  adaptiveWeightsApplied: weighted.adaptiveWeightsApplied,
   calibrationApplied: calibrated.calibrationApplied,
   selection: {
     skipped: selected.skipped,
