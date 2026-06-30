@@ -19,7 +19,7 @@ if (hasNext && !briefMd.includes(`Next resolution: **${queue.next.title}**`)) {
 if (!hasNext && !briefMd.includes("No unresolved outcome resolution candidate found.")) {
   throw new Error("Operator brief must surface empty resolution queue state.");
 }
-if (!briefMd.includes(`Domain: **${queue.next.domain}**`)) {
+if (hasNext && !briefMd.includes(`Domain: **${queue.next.domain}**`)) {
   throw new Error("Operator brief must surface the next resolution domain.");
 }
 if (!briefMd.includes("outcome-ledger/reports/resolution-queue.json")) {
