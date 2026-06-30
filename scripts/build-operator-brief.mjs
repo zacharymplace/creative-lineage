@@ -27,6 +27,7 @@ const questionnaire = readJson("reports/questionnaires/post-watch-report.json", 
 const nextWatch = priorities[0] ?? null;
 const interestStatus = readJson("interest-lanes/reports/status.json", null);
 const interestSummary = readJson("interest-lanes/reports/summary.json", null);
+const interestNext = readJson("interest-lanes/reports/next.json", null);
 const resolutionQueue = readJsonIfExists(resolutionQueuePath);
 const nextResolution = resolutionQueue?.next ?? null;
 
@@ -125,6 +126,24 @@ if (interestStatus?.counts) {
   }
 } else {
   lines.push("- Interest lane status has not been generated yet.");
+}
+
+
+lines.push("");
+lines.push("## Interest next");
+lines.push("");
+
+if (interestNext?.next) {
+  lines.push(`- Lane: **${interestNext.next.name}**`);
+  lines.push(`- Action: ${interestNext.next.nextAction}`);
+  if (interestNext.next.nextCandidate) {
+    lines.push(`- Candidate: **${interestNext.next.nextCandidate}**`);
+  }
+  if (interestNext.next.report) {
+    lines.push(`- Source: \`${interestNext.next.report}\``);
+  }
+} else {
+  lines.push("- No interest lane action available.");
 }
 
 lines.push("## Outcome resolution queue");

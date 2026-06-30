@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T15:55:39.283Z
+Generated: 2026-06-30T15:57:49.215Z
 
 ## Status
 
@@ -49,6 +49,11 @@ Generated: 2026-06-30T15:55:39.283Z
 - Source: `interest-lanes/reports/status.json`
 - Summary source: `interest-lanes/reports/summary.json`
 - Summary active lanes: **8**
+
+## Interest next
+
+- Lane: **Film**
+- Action: Watch Prisoners (2013), then capture a post-watch questionnaire.
 ## Outcome resolution queue
 
 - No unresolved outcome resolution candidate found.
