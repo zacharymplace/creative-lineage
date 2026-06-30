@@ -2,6 +2,13 @@
 
 ## promote-watchlist-rating
 
+Timestamp: 2026-06-30T14:04:13.066Z
+Film: If Beale Street Could Talk (if-beale-street-could-talk-2018)
+Rating: 4
+Status: candidate → rated
+
+## promote-watchlist-rating
+
 Timestamp: 2026-06-30T04:12:23.001Z
 Film: Under the Skin (under-the-skin-2013)
 Rating: 4

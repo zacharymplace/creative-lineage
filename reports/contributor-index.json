@@ -414,6 +414,246 @@
     ]
   },
   {
+    "id": "producers:Adele Romanski",
+    "name": "Adele Romanski",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "directors:Barry Jenkins",
+    "name": "Barry Jenkins",
+    "category": "directors",
+    "label": "Director",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Barry Jenkins",
+    "name": "Barry Jenkins",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Dede Gardner",
+    "name": "Dede Gardner",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "cinematographers:James Laxton",
+    "name": "James Laxton",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Jeremy Kleiner",
+    "name": "Jeremy Kleiner",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "editors:Joi McMillon",
+    "name": "Joi McMillon",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "editors:Nat Sanders",
+    "name": "Nat Sanders",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "composers:Nicholas Britell",
+    "name": "Nicholas Britell",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:Plan B Entertainment",
+    "name": "Plan B Entertainment",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "moonlight-2016",
+        "title": "Moonlight",
+        "year": 2016,
+        "rating": 5
+      },
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Christine Vachon",
     "name": "Christine Vachon",
     "category": "producers",
@@ -602,246 +842,6 @@
         "title": "The Zone of Interest",
         "year": 2023,
         "rating": 4
-      }
-    ]
-  },
-  {
-    "id": "producers:Adele Romanski",
-    "name": "Adele Romanski",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "directors:Barry Jenkins",
-    "name": "Barry Jenkins",
-    "category": "directors",
-    "label": "Director",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Barry Jenkins",
-    "name": "Barry Jenkins",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Dede Gardner",
-    "name": "Dede Gardner",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "cinematographers:James Laxton",
-    "name": "James Laxton",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Jeremy Kleiner",
-    "name": "Jeremy Kleiner",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Joi McMillon",
-    "name": "Joi McMillon",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "editors:Nat Sanders",
-    "name": "Nat Sanders",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "composers:Nicholas Britell",
-    "name": "Nicholas Britell",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Plan B Entertainment",
-    "name": "Plan B Entertainment",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "moonlight-2016",
-        "title": "Moonlight",
-        "year": 2016,
-        "rating": 5
-      },
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
       }
     ]
   },
@@ -1284,6 +1284,24 @@
     ]
   },
   {
+    "id": "productionCompanies:Annapurna Pictures",
+    "name": "Annapurna Pictures",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "editors:Barney Pilling",
     "name": "Barney Pilling",
     "category": "editors",
@@ -1296,6 +1314,24 @@
       {
         "id": "annihilation-2018",
         "title": "Annihilation",
+        "year": 2018,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Barry Jenkins",
+    "name": "Barry Jenkins",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
         "year": 2018,
         "rating": 4
       }
@@ -1747,6 +1783,24 @@
         "id": "civil-war-2024",
         "title": "Civil War",
         "year": 2024,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:James Baldwin",
+    "name": "James Baldwin",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "if-beale-street-could-talk-2018",
+        "title": "If Beale Street Could Talk",
+        "year": 2018,
         "rating": 4
       }
     ]
@@ -2436,42 +2490,6 @@
     ]
   },
   {
-    "id": "productionCompanies:Annapurna Pictures",
-    "name": "Annapurna Pictures",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Barry Jenkins",
-    "name": "Barry Jenkins",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "producers:Broderick Johnson",
     "name": "Broderick Johnson",
     "category": "producers",
@@ -2539,24 +2557,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:James Baldwin",
-    "name": "James Baldwin",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "if-beale-street-could-talk-2018",
-        "title": "If Beale Street Could Talk",
-        "year": 2018,
         "rating": null
       }
     ]

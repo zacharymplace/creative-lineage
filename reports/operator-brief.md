@@ -1,27 +1,26 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T14:02:09.536Z
+Generated: 2026-06-30T14:04:25.341Z
 
 ## Status
 
 - Films: **15**
-- Ratings: **12**
-- Recommendations: **3**
-- Watchlist candidates: **4**
+- Ratings: **13**
+- Recommendations: **2**
+- Watchlist candidates: **3**
 - Questionnaire responses: **3**
 
 ## Next watch
 
-**If Beale Street Could Talk (2018)**
+**Prisoners (2013)**
 
-- Priority score: **79.5**
-- Confidence: **B**
+- Priority score: **75.5**
+- Confidence: **C**
 
 ## Top recommendations
 
-- **If Beale Street Could Talk (2018)** — confidence B; score 70.5
 - **Prisoners (2013)** — confidence C; score 50.3
-- **Incendies (2010)** — confidence D; score 34.9
+- **Incendies (2010)** — confidence D; score 36.5
 
 ## Import readiness
 
@@ -44,4 +43,4 @@ Generated: 2026-06-30T14:02:09.536Z
 
 ## Recommended next action
 
-Watch If Beale Street Could Talk (2018), then run questionnaire:add to capture contributor-specific signals.
+Watch Prisoners (2013), then run questionnaire:add to capture contributor-specific signals.

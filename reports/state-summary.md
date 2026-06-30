@@ -3,20 +3,20 @@
 ## System Counts
 
 - Films: **15**
-- Ratings: **12**
+- Ratings: **13**
 - Watchlist items: **7**
-- Profile signals: **34**
-- Recommendations: **3**
+- Profile signals: **44**
+- Recommendations: **2**
 - Candidate suggestions: **12**
-- Activity events: **4**
+- Activity events: **5**
 - Contributors indexed: **135**
 - Graph nodes: **150**
 - Graph edges: **184**
 
 ## Watchlist Status
 
-- candidate: **4**
-- rated: **3**
+- candidate: **3**
+- rated: **4**
 
 ## Strongest Signals
 
@@ -26,17 +26,17 @@
 - **Alex Garland** — Writer; score 20.8; 3 appearance(s)
 - **Allon Reich** — Producer; score 18.2; 3 appearance(s)
 - **Andrew Macdonald** — Producer; score 18.2; 3 appearance(s)
+- **Barry Jenkins** — Director; score 16.2; 2 appearance(s)
 - **Rob Hardy** — Cinematographer; score 15.6; 3 appearance(s)
-- **Jonathan Glazer** — Director; score 14.4; 2 appearance(s)
 
 ## Top Recommendations
 
-- **If Beale Street Could Talk (2018)** — confidence B; score 70.5
 - **Prisoners (2013)** — confidence C; score 50.3
-- **Incendies (2010)** — confidence D; score 34.9
+- **Incendies (2010)** — confidence D; score 36.5
 
 ## Recent Activity
 
+- 2026-06-30T14:04:13.066Z: **promote-watchlist-rating** — If Beale Street Could Talk
 - 2026-06-30T04:12:23.001Z: **promote-watchlist-rating** — Under the Skin
 - 2026-06-30T04:12:22.891Z: **promote-watchlist-rating** — First Reformed
 - 2026-06-30T03:24:35.322Z: **promote-watchlist-rating** — Civil War

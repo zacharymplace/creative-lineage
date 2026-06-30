@@ -1,17 +1,5 @@
 [
   {
-    "filmId": "if-beale-street-could-talk-2018",
-    "status": "candidate",
-    "source": "Creative Lineage recommendation",
-    "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match.",
-    "title": "If Beale Street Could Talk",
-    "year": 2018,
-    "confidence": "B",
-    "totalScore": 70.5,
-    "lineageScore": 64,
-    "tagScore": 7.2
-  },
-  {
     "filmId": "prisoners-2013",
     "status": "candidate",
     "source": "Creative Lineage recommendation",
@@ -31,9 +19,9 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 34.9,
+    "totalScore": 36.5,
     "lineageScore": 25.2,
-    "tagScore": 13.6
+    "tagScore": 16.8
   },
   {
     "filmId": "civil-war-2024",
@@ -65,6 +53,18 @@
     "source": "Creative Lineage intake",
     "notes": "Added through candidate intake.",
     "title": "High Life",
+    "year": 2018,
+    "confidence": "unscored",
+    "totalScore": 0,
+    "lineageScore": 0,
+    "tagScore": 0
+  },
+  {
+    "filmId": "if-beale-street-could-talk-2018",
+    "status": "rated",
+    "source": "Creative Lineage recommendation",
+    "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match. Rated 4/5.",
+    "title": "If Beale Street Could Talk",
     "year": 2018,
     "confidence": "unscored",
     "totalScore": 0,

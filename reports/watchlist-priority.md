@@ -2,12 +2,6 @@
 
 ## Next films to watch
 
-### If Beale Street Could Talk
-
-Priority score: **79.5**
-Recommendation confidence: **B**
-Strongest lineage: **Barry Jenkins** (Director)
-
 ### Prisoners
 
 Priority score: **75.5**
@@ -16,7 +10,7 @@ Strongest lineage: **Denis Villeneuve** (Director)
 
 ### Incendies
 
-Priority score: **60.1**
+Priority score: **61.7**
 Recommendation confidence: **D**
 Strongest lineage: **Denis Villeneuve** (Director)
 

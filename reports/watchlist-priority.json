@@ -1,23 +1,5 @@
 [
   {
-    "filmId": "if-beale-street-could-talk-2018",
-    "status": "candidate",
-    "source": "Creative Lineage recommendation",
-    "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match.",
-    "title": "If Beale Street Could Talk",
-    "year": 2018,
-    "confidence": "B",
-    "totalScore": 70.5,
-    "lineageScore": 64,
-    "tagScore": 7.2,
-    "strongestSignal": {
-      "name": "Barry Jenkins",
-      "role": "Director",
-      "score": 9
-    },
-    "priorityScore": 79.5
-  },
-  {
     "filmId": "prisoners-2013",
     "status": "candidate",
     "source": "Creative Lineage recommendation",
@@ -43,15 +25,15 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 34.9,
+    "totalScore": 36.5,
     "lineageScore": 25.2,
-    "tagScore": 13.6,
+    "tagScore": 16.8,
     "strongestSignal": {
       "name": "Denis Villeneuve",
       "role": "Director",
       "score": 25.2
     },
-    "priorityScore": 60.099999999999994
+    "priorityScore": 61.7
   },
   {
     "filmId": "high-life-2018",

@@ -75,6 +75,17 @@
     ]
   },
   {
+    "category": "directors",
+    "label": "Director",
+    "name": "Barry Jenkins",
+    "score": 16.2,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
     "category": "cinematographers",
     "label": "Cinematographer",
     "name": "Rob Hardy",
@@ -84,6 +95,17 @@
       "Annihilation (2018)",
       "Civil War (2024)",
       "Ex Machina (2014)"
+    ]
+  },
+  {
+    "category": "writers",
+    "label": "Writer",
+    "name": "Barry Jenkins",
+    "score": 14.4,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
     ]
   },
   {
@@ -173,6 +195,39 @@
   {
     "category": "producers",
     "label": "Producer",
+    "name": "Adele Romanski",
+    "score": 12.600000000000001,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "producers",
+    "label": "Producer",
+    "name": "Dede Gardner",
+    "score": 12.600000000000001,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "producers",
+    "label": "Producer",
+    "name": "Jeremy Kleiner",
+    "score": 12.600000000000001,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "producers",
+    "label": "Producer",
     "name": "Christine Vachon",
     "score": 11.200000000000001,
     "appearances": 2,
@@ -217,6 +272,17 @@
     ]
   },
   {
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "name": "James Laxton",
+    "score": 10.8,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
     "category": "tags",
     "label": "Taste Tag",
     "name": "identity",
@@ -252,12 +318,46 @@
     ]
   },
   {
-    "category": "directors",
-    "label": "Director",
-    "name": "Barry Jenkins",
+    "category": "editors",
+    "label": "Editor",
+    "name": "Joi McMillon",
     "score": 9,
-    "appearances": 1,
+    "appearances": 2,
     "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "editors",
+    "label": "Editor",
+    "name": "Nat Sanders",
+    "score": 9,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "composers",
+    "label": "Composer",
+    "name": "Nicholas Britell",
+    "score": 9,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
+    ]
+  },
+  {
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "name": "Plan B Entertainment",
+    "score": 9,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
       "Moonlight (2016)"
     ]
   },
@@ -292,16 +392,6 @@
     "films": [
       "The Zone of Interest (2023)",
       "Under the Skin (2013)"
-    ]
-  },
-  {
-    "category": "writers",
-    "label": "Writer",
-    "name": "Barry Jenkins",
-    "score": 8,
-    "appearances": 1,
-    "films": [
-      "Moonlight (2016)"
     ]
   },
   {
@@ -347,6 +437,18 @@
   {
     "category": "tags",
     "label": "Taste Tag",
+    "name": "memory",
+    "score": 7.800000000000001,
+    "appearances": 3,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)",
+      "Past Lives (2023)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
     "name": "horror",
     "score": 7.200000000000001,
     "appearances": 3,
@@ -354,6 +456,17 @@
       "Annihilation (2018)",
       "The Zone of Interest (2023)",
       "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "intimate-drama",
+    "score": 5.4,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Moonlight (2016)"
     ]
   },
   {
@@ -370,23 +483,23 @@
   {
     "category": "tags",
     "label": "Taste Tag",
-    "name": "memory",
-    "score": 5.4,
-    "appearances": 2,
-    "films": [
-      "Moonlight (2016)",
-      "Past Lives (2023)"
-    ]
-  },
-  {
-    "category": "tags",
-    "label": "Taste Tag",
     "name": "formalism",
     "score": 4.800000000000001,
     "appearances": 2,
     "films": [
       "The Zone of Interest (2023)",
       "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "romance",
+    "score": 4.800000000000001,
+    "appearances": 2,
+    "films": [
+      "If Beale Street Could Talk (2018)",
+      "Past Lives (2023)"
     ]
   }
 ]

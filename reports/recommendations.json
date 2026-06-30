@@ -1,83 +1,5 @@
 [
   {
-    "title": "If Beale Street Could Talk",
-    "year": 2018,
-    "lineageScore": 64,
-    "tagScore": 7.2,
-    "questionnaireBoost": 28.8,
-    "totalScore": 70.5,
-    "confidence": "B",
-    "lineageReasons": [
-      {
-        "category": "directors",
-        "value": "Barry Jenkins",
-        "signalScore": 9
-      },
-      {
-        "category": "writers",
-        "value": "Barry Jenkins",
-        "signalScore": 8
-      },
-      {
-        "category": "producers",
-        "value": "Adele Romanski",
-        "signalScore": 7
-      },
-      {
-        "category": "producers",
-        "value": "Dede Gardner",
-        "signalScore": 7
-      },
-      {
-        "category": "producers",
-        "value": "Jeremy Kleiner",
-        "signalScore": 7
-      },
-      {
-        "category": "cinematographers",
-        "value": "James Laxton",
-        "signalScore": 6
-      },
-      {
-        "category": "productionCompanies",
-        "value": "Plan B Entertainment",
-        "signalScore": 5
-      },
-      {
-        "category": "editors",
-        "value": "Joi McMillon",
-        "signalScore": 5
-      },
-      {
-        "category": "editors",
-        "value": "Nat Sanders",
-        "signalScore": 5
-      },
-      {
-        "category": "composers",
-        "value": "Nicholas Britell",
-        "signalScore": 5
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "memory",
-        "signalScore": 3.6
-      },
-      {
-        "category": "tags",
-        "value": "intimate-drama",
-        "signalScore": 2
-      },
-      {
-        "category": "tags",
-        "value": "romance",
-        "signalScore": 1.6
-      }
-    ]
-  },
-  {
     "title": "Prisoners",
     "year": 2013,
     "lineageScore": 41.2,
@@ -124,9 +46,9 @@
     "title": "Incendies",
     "year": 2010,
     "lineageScore": 25.2,
-    "tagScore": 13.6,
+    "tagScore": 16.8,
     "questionnaireBoost": 28.8,
-    "totalScore": 34.9,
+    "totalScore": 36.5,
     "confidence": "D",
     "lineageReasons": [
       {
@@ -144,7 +66,12 @@
       {
         "category": "tags",
         "value": "memory",
-        "signalScore": 3.6
+        "signalScore": 5.2
+      },
+      {
+        "category": "tags",
+        "value": "family",
+        "signalScore": 1.6
       },
       {
         "category": "tags",

@@ -60,6 +60,16 @@ Research next:
 - Adjacent collaborators who repeatedly work with Andrew Macdonald
 - Earlier/later career phases for Andrew Macdonald
 
+## Barry Jenkins
+
+Signal: **Director**
+Score: **16.2**
+
+Research next:
+- More films connected to Barry Jenkins
+- Adjacent collaborators who repeatedly work with Barry Jenkins
+- Earlier/later career phases for Barry Jenkins
+
 ## Rob Hardy
 
 Signal: **Cinematographer**
@@ -69,6 +79,16 @@ Research next:
 - More films connected to Rob Hardy
 - Adjacent collaborators who repeatedly work with Rob Hardy
 - Earlier/later career phases for Rob Hardy
+
+## Barry Jenkins
+
+Signal: **Writer**
+Score: **14.4**
+
+Research next:
+- More films connected to Barry Jenkins
+- Adjacent collaborators who repeatedly work with Barry Jenkins
+- Earlier/later career phases for Barry Jenkins
 
 ## Jonathan Glazer
 
@@ -99,24 +119,4 @@ Research next:
 - More films connected to DNA Films
 - Adjacent collaborators who repeatedly work with DNA Films
 - Earlier/later career phases for DNA Films
-
-## Film4
-
-Signal: **Production Company**
-Score: **13.0**
-
-Research next:
-- More films connected to Film4
-- Adjacent collaborators who repeatedly work with Film4
-- Earlier/later career phases for Film4
-
-## Geoff Barrow
-
-Signal: **Composer**
-Score: **13.0**
-
-Research next:
-- More films connected to Geoff Barrow
-- Adjacent collaborators who repeatedly work with Geoff Barrow
-- Earlier/later career phases for Geoff Barrow
 

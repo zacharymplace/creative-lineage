@@ -1,15 +1,15 @@
 {
   "films": 15,
-  "ratings": 12,
+  "ratings": 13,
   "watchlistItems": 7,
   "watchlistStatusCounts": {
-    "rated": 3,
-    "candidate": 4
+    "rated": 4,
+    "candidate": 3
   },
-  "profileSignals": 34,
-  "recommendations": 3,
+  "profileSignals": 44,
+  "recommendations": 2,
   "candidateSuggestions": 12,
-  "activityEvents": 4,
+  "activityEvents": 5,
   "contributors": 135,
   "graphNodes": 150,
   "graphEdges": 184,
@@ -51,25 +51,19 @@
       "appearances": 3
     },
     {
+      "name": "Barry Jenkins",
+      "label": "Director",
+      "score": 16.2,
+      "appearances": 2
+    },
+    {
       "name": "Rob Hardy",
       "label": "Cinematographer",
       "score": 15.6,
       "appearances": 3
-    },
-    {
-      "name": "Jonathan Glazer",
-      "label": "Director",
-      "score": 14.4,
-      "appearances": 2
     }
   ],
   "topRecommendations": [
-    {
-      "title": "If Beale Street Could Talk",
-      "year": 2018,
-      "confidence": "B",
-      "totalScore": 70.5
-    },
     {
       "title": "Prisoners",
       "year": 2013,
@@ -80,10 +74,19 @@
       "title": "Incendies",
       "year": 2010,
       "confidence": "D",
-      "totalScore": 34.9
+      "totalScore": 36.5
     }
   ],
   "recentActivity": [
+    {
+      "ts": "2026-06-30T14:04:13.066Z",
+      "action": "promote-watchlist-rating",
+      "filmId": "if-beale-street-could-talk-2018",
+      "title": "If Beale Street Could Talk",
+      "rating": 4,
+      "previousStatus": "candidate",
+      "nextStatus": "rated"
+    },
     {
       "ts": "2026-06-30T04:12:23.001Z",
       "action": "promote-watchlist-rating",

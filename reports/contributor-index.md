@@ -160,6 +160,116 @@ Films:
 - Sicario (2015) — 5/5
 - Arrival (2016) — 5/5
 
+## Adele Romanski
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Barry Jenkins
+
+Role: **Director**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Barry Jenkins
+
+Role: **Writer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Dede Gardner
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## James Laxton
+
+Role: **Cinematographer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Jeremy Kleiner
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Joi McMillon
+
+Role: **Editor**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Nat Sanders
+
+Role: **Editor**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Nicholas Britell
+
+Role: **Composer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
+## Plan B Entertainment
+
+Role: **Production Company**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Moonlight (2016) — 5/5
+- If Beale Street Could Talk (2018) — 4/5
+
 ## Christine Vachon
 
 Role: **Producer**
@@ -247,116 +357,6 @@ Average rating: **4**
 Films:
 - Under the Skin (2013) — 4/5
 - The Zone of Interest (2023) — 4/5
-
-## Adele Romanski
-
-Role: **Producer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Barry Jenkins
-
-Role: **Director**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Barry Jenkins
-
-Role: **Writer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Dede Gardner
-
-Role: **Producer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## James Laxton
-
-Role: **Cinematographer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Jeremy Kleiner
-
-Role: **Producer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Joi McMillon
-
-Role: **Editor**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Nat Sanders
-
-Role: **Editor**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Nicholas Britell
-
-Role: **Composer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
-
-## Plan B Entertainment
-
-Role: **Production Company**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Moonlight (2016) — 5/5
-- If Beale Street Could Talk (2018) — unrated
 
 ## Roger Deakins
 
