@@ -4,12 +4,12 @@
 
 Role: **Production Company**
 Films indexed: **6**
-Rated films: **3**
+Rated films: **4**
 Average rating: **4.3**
 
 Films:
 - Moonlight (2016) — 5/5
-- First Reformed (2017) — unrated
+- First Reformed (2017) — 4/5
 - High Life (2018) — unrated
 - Past Lives (2023) — 4/5
 - The Zone of Interest (2023) — unrated
@@ -137,6 +137,18 @@ Films:
 - Sicario (2015) — 5/5
 - Arrival (2016) — 5/5
 
+## Film4
+
+Role: **Production Company**
+Films indexed: **3**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Under the Skin (2013) — 4/5
+- Ex Machina (2014) — 5/5
+- The Zone of Interest (2023) — unrated
+
 ## Joe Walker
 
 Role: **Editor**
@@ -148,17 +160,38 @@ Films:
 - Sicario (2015) — 5/5
 - Arrival (2016) — 5/5
 
-## Film4
+## Christine Vachon
 
-Role: **Production Company**
-Films indexed: **3**
-Rated films: **1**
-Average rating: **5**
+Role: **Producer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
 
 Films:
-- Under the Skin (2013) — unrated
-- Ex Machina (2014) — 5/5
-- The Zone of Interest (2023) — unrated
+- First Reformed (2017) — 4/5
+- Past Lives (2023) — 4/5
+
+## David Hinojosa
+
+Role: **Producer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- First Reformed (2017) — 4/5
+- Past Lives (2023) — 4/5
+
+## Killer Films
+
+Role: **Production Company**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4**
+
+Films:
+- First Reformed (2017) — 4/5
+- Past Lives (2023) — 4/5
 
 ## Adele Romanski
 
@@ -281,7 +314,7 @@ Films:
 - Prisoners (2013) — unrated
 - Sicario (2015) — 5/5
 
-## Christine Vachon
+## James Wilson
 
 Role: **Producer**
 Films indexed: **2**
@@ -289,30 +322,52 @@ Rated films: **1**
 Average rating: **4**
 
 Films:
-- First Reformed (2017) — unrated
-- Past Lives (2023) — 4/5
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — unrated
 
-## David Hinojosa
+## Jonathan Glazer
 
-Role: **Producer**
+Role: **Director**
 Films indexed: **2**
 Rated films: **1**
 Average rating: **4**
 
 Films:
-- First Reformed (2017) — unrated
-- Past Lives (2023) — 4/5
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — unrated
 
-## Killer Films
+## Jonathan Glazer
 
-Role: **Production Company**
+Role: **Writer**
 Films indexed: **2**
 Rated films: **1**
 Average rating: **4**
 
 Films:
-- First Reformed (2017) — unrated
-- Past Lives (2023) — 4/5
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — unrated
+
+## Mica Levi
+
+Role: **Composer**
+Films indexed: **2**
+Rated films: **1**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — unrated
+
+## Paul Watts
+
+Role: **Editor**
+Films indexed: **2**
+Rated films: **1**
+Average rating: **4**
+
+Films:
+- Under the Skin (2013) — 4/5
+- The Zone of Interest (2023) — unrated
 
 ## 21 Laps Entertainment
 
@@ -393,54 +448,4 @@ Average rating: **5**
 
 Films:
 - Sicario (2015) — 5/5
-
-## Eric Heisserer
-
-Role: **Writer**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Arrival (2016) — 5/5
-
-## FilmNation Entertainment
-
-Role: **Production Company**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Arrival (2016) — 5/5
-
-## Mark Day
-
-Role: **Editor**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Ex Machina (2014) — 5/5
-
-## Molly Smith
-
-Role: **Producer**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Sicario (2015) — 5/5
-
-## Shawn Levy
-
-Role: **Producer**
-Films indexed: **1**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Arrival (2016) — 5/5
 

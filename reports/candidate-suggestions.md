@@ -50,6 +50,16 @@ Research next:
 - Adjacent collaborators who repeatedly work with Denis Villeneuve
 - Earlier/later career phases for Denis Villeneuve
 
+## A24
+
+Signal: **Production Company**
+Score: **17.0**
+
+Research next:
+- More films connected to A24
+- Adjacent collaborators who repeatedly work with A24
+- Earlier/later career phases for A24
+
 ## Rob Hardy
 
 Signal: **Cinematographer**
@@ -59,16 +69,6 @@ Research next:
 - More films connected to Rob Hardy
 - Adjacent collaborators who repeatedly work with Rob Hardy
 - Earlier/later career phases for Rob Hardy
-
-## A24
-
-Signal: **Production Company**
-Score: **13.0**
-
-Research next:
-- More films connected to A24
-- Adjacent collaborators who repeatedly work with A24
-- Earlier/later career phases for A24
 
 ## Ben Salisbury
 
@@ -100,23 +100,23 @@ Research next:
 - Adjacent collaborators who repeatedly work with Geoff Barrow
 - Earlier/later career phases for Geoff Barrow
 
-## Joe Walker
+## Christine Vachon
 
-Signal: **Editor**
-Score: **10.0**
-
-Research next:
-- More films connected to Joe Walker
-- Adjacent collaborators who repeatedly work with Joe Walker
-- Earlier/later career phases for Joe Walker
-
-## Jóhann Jóhannsson
-
-Signal: **Composer**
-Score: **10.0**
+Signal: **Producer**
+Score: **11.2**
 
 Research next:
-- More films connected to Jóhann Jóhannsson
-- Adjacent collaborators who repeatedly work with Jóhann Jóhannsson
-- Earlier/later career phases for Jóhann Jóhannsson
+- More films connected to Christine Vachon
+- Adjacent collaborators who repeatedly work with Christine Vachon
+- Earlier/later career phases for Christine Vachon
+
+## David Hinojosa
+
+Signal: **Producer**
+Score: **11.2**
+
+Research next:
+- More films connected to David Hinojosa
+- Adjacent collaborators who repeatedly work with David Hinojosa
+- Earlier/later career phases for David Hinojosa
 

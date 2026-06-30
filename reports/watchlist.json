@@ -19,33 +19,9 @@
     "title": "Prisoners",
     "year": 2013,
     "confidence": "C",
-    "totalScore": 37.8,
+    "totalScore": 38.6,
     "lineageScore": 34,
-    "tagScore": 7.6
-  },
-  {
-    "filmId": "first-reformed-2017",
-    "status": "candidate",
-    "source": "Creative Lineage intake",
-    "notes": "Added through candidate intake.",
-    "title": "First Reformed",
-    "year": 2017,
-    "confidence": "C",
-    "totalScore": 30,
-    "lineageScore": 28.2,
-    "tagScore": 3.6
-  },
-  {
-    "filmId": "incendies-2010",
-    "status": "candidate",
-    "source": "Creative Lineage intake",
-    "notes": "Added through candidate intake.",
-    "title": "Incendies",
-    "year": 2010,
-    "confidence": "D",
-    "totalScore": 22.4,
-    "lineageScore": 18,
-    "tagScore": 8.8
+    "tagScore": 9.2
   },
   {
     "filmId": "high-life-2018",
@@ -55,21 +31,21 @@
     "title": "High Life",
     "year": 2018,
     "confidence": "D",
-    "totalScore": 18.6,
-    "lineageScore": 13,
-    "tagScore": 11.2
+    "totalScore": 23.4,
+    "lineageScore": 17,
+    "tagScore": 12.8
   },
   {
-    "filmId": "under-the-skin-2013",
+    "filmId": "incendies-2010",
     "status": "candidate",
     "source": "Creative Lineage intake",
     "notes": "Added through candidate intake.",
-    "title": "Under the Skin",
-    "year": 2013,
-    "confidence": "Low",
-    "totalScore": 7.6,
-    "lineageScore": 5,
-    "tagScore": 5.2
+    "title": "Incendies",
+    "year": 2010,
+    "confidence": "D",
+    "totalScore": 23.2,
+    "lineageScore": 18,
+    "tagScore": 10.4
   },
   {
     "filmId": "civil-war-2024",
@@ -78,6 +54,30 @@
     "notes": "Strong Alex Garland / DNA Films / A24 lineage match. Rating 4/5 removed; returned to candidate status. Rating 4/5 removed; returned to candidate status. Rated 4/5.",
     "title": "Civil War",
     "year": 2024,
+    "confidence": "unscored",
+    "totalScore": 0,
+    "lineageScore": 0,
+    "tagScore": 0
+  },
+  {
+    "filmId": "first-reformed-2017",
+    "status": "rated",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake. Rated 4/5.",
+    "title": "First Reformed",
+    "year": 2017,
+    "confidence": "unscored",
+    "totalScore": 0,
+    "lineageScore": 0,
+    "tagScore": 0
+  },
+  {
+    "filmId": "under-the-skin-2013",
+    "status": "rated",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake. Rated 4/5.",
+    "title": "Under the Skin",
+    "year": 2013,
     "confidence": "unscored",
     "totalScore": 0,
     "lineageScore": 0,

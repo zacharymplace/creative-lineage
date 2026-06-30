@@ -7,9 +7,9 @@
   },
   {
     "filmId": "first-reformed-2017",
-    "status": "candidate",
+    "status": "rated",
     "source": "Creative Lineage intake",
-    "notes": "Added through candidate intake."
+    "notes": "Added through candidate intake. Rated 4/5."
   },
   {
     "filmId": "high-life-2018",
@@ -37,8 +37,8 @@
   },
   {
     "filmId": "under-the-skin-2013",
-    "status": "candidate",
+    "status": "rated",
     "source": "Creative Lineage intake",
-    "notes": "Added through candidate intake."
+    "notes": "Added through candidate intake. Rated 4/5."
   }
 ]

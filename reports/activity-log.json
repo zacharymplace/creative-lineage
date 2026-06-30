@@ -1,5 +1,23 @@
 [
   {
+    "ts": "2026-06-30T04:12:23.001Z",
+    "action": "promote-watchlist-rating",
+    "filmId": "under-the-skin-2013",
+    "title": "Under the Skin",
+    "rating": 4,
+    "previousStatus": "candidate",
+    "nextStatus": "rated"
+  },
+  {
+    "ts": "2026-06-30T04:12:22.891Z",
+    "action": "promote-watchlist-rating",
+    "filmId": "first-reformed-2017",
+    "title": "First Reformed",
+    "rating": 4,
+    "previousStatus": "candidate",
+    "nextStatus": "rated"
+  },
+  {
     "ts": "2026-06-30T03:24:35.322Z",
     "action": "promote-watchlist-rating",
     "filmId": "civil-war-2024",

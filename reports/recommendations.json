@@ -77,11 +77,73 @@
     ]
   },
   {
+    "title": "The Zone of Interest",
+    "year": 2023,
+    "lineageScore": 53.2,
+    "tagScore": 10,
+    "totalScore": 58.2,
+    "confidence": "B",
+    "lineageReasons": [
+      {
+        "category": "productionCompanies",
+        "value": "A24",
+        "signalScore": 17
+      },
+      {
+        "category": "productionCompanies",
+        "value": "Film4",
+        "signalScore": 9
+      },
+      {
+        "category": "directors",
+        "value": "Jonathan Glazer",
+        "signalScore": 7.2
+      },
+      {
+        "category": "writers",
+        "value": "Jonathan Glazer",
+        "signalScore": 6.4
+      },
+      {
+        "category": "producers",
+        "value": "James Wilson",
+        "signalScore": 5.6
+      },
+      {
+        "category": "editors",
+        "value": "Paul Watts",
+        "signalScore": 4
+      },
+      {
+        "category": "composers",
+        "value": "Mica Levi",
+        "signalScore": 4
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 5.2
+      },
+      {
+        "category": "tags",
+        "value": "horror",
+        "signalScore": 3.2
+      },
+      {
+        "category": "tags",
+        "value": "formalism",
+        "signalScore": 1.6
+      }
+    ]
+  },
+  {
     "title": "Prisoners",
     "year": 2013,
     "lineageScore": 34,
-    "tagScore": 7.6,
-    "totalScore": 37.8,
+    "tagScore": 9.2,
+    "totalScore": 38.6,
     "confidence": "C",
     "lineageReasons": [
       {
@@ -104,7 +166,7 @@
       {
         "category": "tags",
         "value": "moral-ambiguity",
-        "signalScore": 3.6
+        "signalScore": 5.2
       },
       {
         "category": "tags",
@@ -119,140 +181,17 @@
     ]
   },
   {
-    "title": "First Reformed",
-    "year": 2017,
-    "lineageScore": 28.2,
-    "tagScore": 3.6,
-    "totalScore": 30,
-    "confidence": "C",
-    "lineageReasons": [
-      {
-        "category": "productionCompanies",
-        "value": "A24",
-        "signalScore": 13
-      },
-      {
-        "category": "producers",
-        "value": "Christine Vachon",
-        "signalScore": 5.6
-      },
-      {
-        "category": "producers",
-        "value": "David Hinojosa",
-        "signalScore": 5.6
-      },
-      {
-        "category": "productionCompanies",
-        "value": "Killer Films",
-        "signalScore": 4
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "moral-ambiguity",
-        "signalScore": 3.6
-      }
-    ]
-  },
-  {
-    "title": "Incendies",
-    "year": 2010,
-    "lineageScore": 18,
-    "tagScore": 8.8,
-    "totalScore": 22.4,
-    "confidence": "D",
-    "lineageReasons": [
-      {
-        "category": "directors",
-        "value": "Denis Villeneuve",
-        "signalScore": 18
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "memory",
-        "signalScore": 3.6
-      },
-      {
-        "category": "tags",
-        "value": "moral-ambiguity",
-        "signalScore": 3.6
-      },
-      {
-        "category": "tags",
-        "value": "war",
-        "signalScore": 1.6
-      }
-    ]
-  },
-  {
-    "title": "The Zone of Interest",
-    "year": 2023,
-    "lineageScore": 18,
-    "tagScore": 5.2,
-    "totalScore": 20.6,
-    "confidence": "D",
-    "lineageReasons": [
-      {
-        "category": "productionCompanies",
-        "value": "A24",
-        "signalScore": 13
-      },
-      {
-        "category": "productionCompanies",
-        "value": "Film4",
-        "signalScore": 5
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "moral-ambiguity",
-        "signalScore": 3.6
-      },
-      {
-        "category": "tags",
-        "value": "horror",
-        "signalScore": 1.6
-      }
-    ]
-  },
-  {
-    "title": "Enemy",
-    "year": 2013,
-    "lineageScore": 18,
-    "tagScore": 3.6,
-    "totalScore": 19.8,
-    "confidence": "D",
-    "lineageReasons": [
-      {
-        "category": "directors",
-        "value": "Denis Villeneuve",
-        "signalScore": 18
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "identity",
-        "signalScore": 3.6
-      }
-    ]
-  },
-  {
     "title": "High Life",
     "year": 2018,
-    "lineageScore": 13,
-    "tagScore": 11.2,
-    "totalScore": 18.6,
+    "lineageScore": 17,
+    "tagScore": 12.8,
+    "totalScore": 23.4,
     "confidence": "D",
     "lineageReasons": [
       {
         "category": "productionCompanies",
         "value": "A24",
-        "signalScore": 13
+        "signalScore": 17
       }
     ],
     "tagReasons": [
@@ -264,7 +203,7 @@
       {
         "category": "tags",
         "value": "moral-ambiguity",
-        "signalScore": 3.6
+        "signalScore": 5.2
       },
       {
         "category": "tags",
@@ -274,29 +213,56 @@
     ]
   },
   {
-    "title": "Under the Skin",
-    "year": 2013,
-    "lineageScore": 5,
-    "tagScore": 5.2,
-    "totalScore": 7.6,
-    "confidence": "Low",
+    "title": "Incendies",
+    "year": 2010,
+    "lineageScore": 18,
+    "tagScore": 10.4,
+    "totalScore": 23.2,
+    "confidence": "D",
     "lineageReasons": [
       {
-        "category": "productionCompanies",
-        "value": "Film4",
-        "signalScore": 5
+        "category": "directors",
+        "value": "Denis Villeneuve",
+        "signalScore": 18
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 5.2
+      },
+      {
+        "category": "tags",
+        "value": "memory",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "war",
+        "signalScore": 1.6
+      }
+    ]
+  },
+  {
+    "title": "Enemy",
+    "year": 2013,
+    "lineageScore": 18,
+    "tagScore": 5.2,
+    "totalScore": 20.6,
+    "confidence": "D",
+    "lineageReasons": [
+      {
+        "category": "directors",
+        "value": "Denis Villeneuve",
+        "signalScore": 18
       }
     ],
     "tagReasons": [
       {
         "category": "tags",
         "value": "identity",
-        "signalScore": 3.6
-      },
-      {
-        "category": "tags",
-        "value": "horror",
-        "signalScore": 1.6
+        "signalScore": 5.2
       }
     ]
   }
