@@ -82,7 +82,8 @@
     "test:outcome-confidence-accuracy": "node tests/outcome-confidence-accuracy-smoke.mjs",
     "outcome:dashboard": "node outcome-ledger/scripts/build-outcome-dashboard.mjs",
     "test:outcome-dashboard": "node tests/outcome-dashboard-smoke.mjs",
-    "test:outcome-dashboard-blocker": "node tests/outcome-dashboard-blocker-smoke.mjs"
+    "test:outcome-dashboard-blocker": "node tests/outcome-dashboard-blocker-smoke.mjs",
+    "test:outcome-report-freshness": "node tests/outcome-report-freshness-smoke.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
