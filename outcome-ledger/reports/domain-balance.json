@@ -1,31 +1,31 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:10:40.473Z",
+  "generatedAt": "2026-06-30T13:12:02.314Z",
   "totals": {
     "predictions": 9,
-    "resolved": 4,
-    "unresolved": 5
+    "resolved": 5,
+    "unresolved": 4
   },
   "domains": {
     "book": {
       "predictions": 5,
       "resolved": 2,
       "unresolved": 3,
-      "resolvedShare": 0.5,
+      "resolvedShare": 0.4,
       "calibrationEligible": false
     },
     "film": {
       "predictions": 2,
-      "resolved": 1,
-      "unresolved": 1,
-      "resolvedShare": 0.25,
+      "resolved": 2,
+      "unresolved": 0,
+      "resolvedShare": 0.4,
       "calibrationEligible": false
     },
     "music": {
       "predictions": 2,
       "resolved": 1,
       "unresolved": 1,
-      "resolvedShare": 0.25,
+      "resolvedShare": 0.2,
       "calibrationEligible": false
     }
   },

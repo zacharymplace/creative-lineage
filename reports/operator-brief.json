@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:10:44.685Z",
+  "generatedAt": "2026-06-30T13:12:06.529Z",
   "counts": {
     "films": 15,
     "ratings": 12,
@@ -27,13 +27,13 @@
     "priorityScore": 79.4
   },
   "nextResolution": {
-    "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
-    "title": "Prisoners",
-    "domain": "film",
-    "confidence": 0.75,
+    "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
+    "title": "Outline",
+    "domain": "book",
+    "confidence": 0.66,
     "ageDays": 0,
-    "score": 75,
-    "reason": "age 0d, confidence 0.75"
+    "score": 66,
+    "reason": "age 0d, confidence 0.66"
   },
   "topRecommendations": [
     {

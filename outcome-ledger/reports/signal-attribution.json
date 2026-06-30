@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "resolved": 4,
-  "signals": 11,
+  "resolved": 5,
+  "signals": 12,
   "buckets": {
-    "helped": 8,
+    "helped": 9,
     "hurt": 0,
     "neutral": 3
   },
@@ -174,6 +174,72 @@
       ]
     },
     {
+      "key": "lineageScore:lineage",
+      "category": "lineageScore",
+      "value": "lineage",
+      "observations": 2,
+      "domains": {
+        "film": 2
+      },
+      "meanBias": 0.1,
+      "meanError": 0.1,
+      "attribution": "neutral",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "film",
+          "itemId": "if-beale-street-could-talk-2018",
+          "title": "If Beale Street Could Talk",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
+        },
+        {
+          "domain": "film",
+          "itemId": "prisoners-2013",
+          "title": "Prisoners",
+          "predictedRating": 3.8,
+          "actualRating": 4,
+          "bias": 0.20000000000000018,
+          "error": 0.20000000000000018
+        }
+      ]
+    },
+    {
+      "key": "tagScore:tags",
+      "category": "tagScore",
+      "value": "tags",
+      "observations": 2,
+      "domains": {
+        "film": 2
+      },
+      "meanBias": 0.1,
+      "meanError": 0.1,
+      "attribution": "neutral",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "film",
+          "itemId": "if-beale-street-could-talk-2018",
+          "title": "If Beale Street Could Talk",
+          "predictedRating": 4,
+          "actualRating": 4,
+          "bias": 0,
+          "error": 0
+        },
+        {
+          "domain": "film",
+          "itemId": "prisoners-2013",
+          "title": "Prisoners",
+          "predictedRating": 3.8,
+          "actualRating": 4,
+          "bias": 0.20000000000000018,
+          "error": 0.20000000000000018
+        }
+      ]
+    },
+    {
       "key": "genres:indie-folk",
       "category": "genres",
       "value": "indie-folk",
@@ -246,57 +312,33 @@
       ]
     },
     {
+      "key": "Director:Denis Villeneuve",
+      "category": "Director",
+      "value": "Denis Villeneuve",
+      "observations": 1,
+      "domains": {
+        "film": 1
+      },
+      "meanBias": 0.2,
+      "meanError": 0.2,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "film",
+          "itemId": "prisoners-2013",
+          "title": "Prisoners",
+          "predictedRating": 3.8,
+          "actualRating": 4,
+          "bias": 0.20000000000000018,
+          "error": 0.20000000000000018
+        }
+      ]
+    },
+    {
       "key": "Director:Barry Jenkins",
       "category": "Director",
       "value": "Barry Jenkins",
-      "observations": 1,
-      "domains": {
-        "film": 1
-      },
-      "meanBias": 0,
-      "meanError": 0,
-      "attribution": "neutral",
-      "confidence": "low-sample",
-      "examples": [
-        {
-          "domain": "film",
-          "itemId": "if-beale-street-could-talk-2018",
-          "title": "If Beale Street Could Talk",
-          "predictedRating": 4,
-          "actualRating": 4,
-          "bias": 0,
-          "error": 0
-        }
-      ]
-    },
-    {
-      "key": "lineageScore:lineage",
-      "category": "lineageScore",
-      "value": "lineage",
-      "observations": 1,
-      "domains": {
-        "film": 1
-      },
-      "meanBias": 0,
-      "meanError": 0,
-      "attribution": "neutral",
-      "confidence": "low-sample",
-      "examples": [
-        {
-          "domain": "film",
-          "itemId": "if-beale-street-could-talk-2018",
-          "title": "If Beale Street Could Talk",
-          "predictedRating": 4,
-          "actualRating": 4,
-          "bias": 0,
-          "error": 0
-        }
-      ]
-    },
-    {
-      "key": "tagScore:tags",
-      "category": "tagScore",
-      "value": "tags",
       "observations": 1,
       "domains": {
         "film": 1

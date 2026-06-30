@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:10:40.587Z",
-  "resolved": 4,
+  "generatedAt": "2026-06-30T13:12:02.428Z",
+  "resolved": 5,
   "buckets": {
     "high": {
-      "predictions": 2,
-      "meanError": 0,
-      "meanConfidence": 0.775,
+      "predictions": 3,
+      "meanError": 0.067,
+      "meanConfidence": 0.767,
       "overconfident": 0
     },
     "medium": {
@@ -72,6 +72,18 @@
       "predictedConfidence": 0.76,
       "confidenceBucket": "high",
       "error": 0,
+      "overconfident": false
+    },
+    {
+      "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+      "domain": "film",
+      "itemId": "prisoners-2013",
+      "title": "Prisoners",
+      "predictedRating": 3.8,
+      "actualRating": 4,
+      "predictedConfidence": 0.75,
+      "confidenceBucket": "high",
+      "error": 0.2,
       "overconfident": false
     }
   ]

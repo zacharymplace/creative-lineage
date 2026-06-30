@@ -1,6 +1,6 @@
 # Outcome Calibration Report
 
-- Resolved outcomes: **4**
+- Resolved outcomes: **5**
 - Calibration ready: **yes**
 
 ## Overall
@@ -26,9 +26,9 @@
 
 ### film
 
-- Resolved: **1**
-- Mean error: **0**
-- Mean bias: **0**
+- Resolved: **2**
+- Mean error: **0.1**
+- Mean bias: **0.1**
 - Bias direction: **well-calibrated**
 - Rating adjustment: **0**
 - Confidence adjustment: **0.05**

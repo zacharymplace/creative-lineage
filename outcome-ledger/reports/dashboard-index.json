@@ -4,16 +4,16 @@
   "blockers": [],
   "summary": {
     "predictions": 9,
-    "resolved": 4,
-    "unresolved": 5,
+    "resolved": 5,
+    "unresolved": 4,
     "calibrationReady": true,
     "stale": 0,
     "undated": 0,
     "domainWarnings": 0,
     "confidenceWarnings": 0,
     "highConfidenceWrong": 0,
-    "attributedSignals": 11,
-    "adaptiveSignals": 11
+    "attributedSignals": 12,
+    "adaptiveSignals": 12
   },
   "nextActions": [
     "Continue resolving the oldest unresolved outcome and keep calibration fresh."

@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "resolved": 4,
+  "resolved": 5,
   "calibrationReady": true,
   "overall": {
-    "resolved": 4,
+    "resolved": 5,
     "meanError": 0.3,
     "meanBias": 0.3,
     "biasDirection": "underpredicting",
@@ -22,9 +22,9 @@
       "recommendation": "Increase future predicted ratings by 0.3."
     },
     "film": {
-      "resolved": 1,
-      "meanError": 0,
-      "meanBias": 0,
+      "resolved": 2,
+      "meanError": 0.1,
+      "meanBias": 0.1,
       "biasDirection": "well-calibrated",
       "ratingAdjustment": 0,
       "confidenceAdjustment": 0.05,

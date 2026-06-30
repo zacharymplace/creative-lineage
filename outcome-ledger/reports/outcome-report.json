@@ -1,8 +1,8 @@
 {
   "ok": true,
   "predictions": 9,
-  "resolved": 4,
-  "unresolved": 5,
+  "resolved": 5,
+  "unresolved": 4,
   "meanError": 0.3,
   "latestPrediction": {
     "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
@@ -228,6 +228,58 @@
       "actualRating": 4,
       "outcomeAt": "2026-06-30T10:23:28.986Z",
       "error": 0,
+      "surprise": "low"
+    },
+    {
+      "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+      "domain": "film",
+      "itemId": "prisoners-2013",
+      "title": "Prisoners",
+      "year": 2013,
+      "predictedRating": 3.8,
+      "predictedConfidence": 0.75,
+      "confidence": "C",
+      "score": 75.4,
+      "strongestSignal": {
+        "name": "Denis Villeneuve",
+        "role": "Director",
+        "score": 25.2
+      },
+      "reasoning": [
+        {
+          "name": "Denis Villeneuve",
+          "role": "Director",
+          "score": 25.2
+        },
+        {
+          "category": "lineageScore",
+          "value": "lineage",
+          "signalScore": 41.2
+        },
+        {
+          "category": "tagScore",
+          "value": "tags",
+          "signalScore": 12.4
+        }
+      ],
+      "predictedAt": "2026-06-30T08:40:33.006Z",
+      "adaptiveWeightsApplied": {
+        "matchedSignals": 0,
+        "ratingAdjustment": 0,
+        "confidenceAdjustment": 0
+      },
+      "calibrationApplied": {
+        "domain": "film",
+        "ratingAdjustment": 0,
+        "confidenceAdjustment": 0
+      },
+      "selection": {
+        "skipped": 1,
+        "reason": "Skipped 1 candidate(s) with unresolved predictions."
+      },
+      "actualRating": 4,
+      "outcomeAt": "2026-06-30T13:11:54.475Z",
+      "error": 0.2,
       "surprise": "low"
     }
   ]

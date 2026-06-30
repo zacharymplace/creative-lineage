@@ -341,8 +341,10 @@
       "skipped": 1,
       "reason": "Skipped 1 candidate(s) with unresolved predictions."
     },
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T13:11:54.475Z",
+    "error": 0.2,
+    "surprise": "low"
   },
   {
     "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",

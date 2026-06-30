@@ -1,18 +1,13 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:10:40.355Z",
+  "generatedAt": "2026-06-30T13:12:02.199Z",
   "staleDays": 14,
-  "unresolved": 5,
+  "unresolved": 4,
   "stale": 0,
   "undated": 0,
   "byDomain": {
     "book": {
       "unresolved": 3,
-      "stale": 0,
-      "undated": 0
-    },
-    "film": {
-      "unresolved": 1,
       "stale": 0,
       "undated": 0
     },

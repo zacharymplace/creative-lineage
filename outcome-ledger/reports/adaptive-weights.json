@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "resolved": 4,
+  "resolved": 5,
   "signalWeights": [
     {
       "key": "genres:literary-fiction",
@@ -43,6 +43,22 @@
       "confidence": "low-sample"
     },
     {
+      "key": "lineageScore:lineage",
+      "observations": 2,
+      "meanError": 0.1,
+      "meanBias": 0.1,
+      "adjustment": 0.1,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "tagScore:tags",
+      "observations": 2,
+      "meanError": 0.1,
+      "meanBias": 0.1,
+      "adjustment": 0.1,
+      "confidence": "low-sample"
+    },
+    {
       "key": "genres:indie-folk",
       "observations": 1,
       "meanError": 0.6,
@@ -67,23 +83,15 @@
       "confidence": "low-sample"
     },
     {
+      "key": "Director:Denis Villeneuve",
+      "observations": 1,
+      "meanError": 0.2,
+      "meanBias": 0.2,
+      "adjustment": 0.2,
+      "confidence": "low-sample"
+    },
+    {
       "key": "Director:Barry Jenkins",
-      "observations": 1,
-      "meanError": 0,
-      "meanBias": 0,
-      "adjustment": 0,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "lineageScore:lineage",
-      "observations": 1,
-      "meanError": 0,
-      "meanBias": 0,
-      "adjustment": 0,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "tagScore:tags",
       "observations": 1,
       "meanError": 0,
       "meanBias": 0,
