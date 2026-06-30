@@ -1,16 +1,12 @@
 # Outcome Resolution Queue
 
-- Unresolved predictions: **9**
-- Next resolution: **A Visit from the Goon Squad**
+- Unresolved predictions: **5**
+- Next resolution: **Prisoners**
 
 ## Queue
 
-- **A Visit from the Goon Squad** — book, confidence NaN, age 0d, score NaN
-- **Carrie & Lowell** — music, confidence NaN, age 0d, score NaN
-- **If Beale Street Could Talk** — film, confidence NaN, age 0d, score NaN
-- **A Visit from the Goon Squad** — book, confidence NaN, age 0d, score NaN
-- **Outline** — book, confidence NaN, age 0d, score NaN
-- **The Road** — book, confidence NaN, age 0d, score NaN
-- **Prisoners** — film, confidence NaN, age 0d, score NaN
-- **Titanic Rising** — music, confidence NaN, age 0d, score NaN
-- **Cloud Atlas** — book, confidence NaN, age 0d, score NaN
+- **Prisoners** — film, confidence 0.75, age 0d, score 75.00
+- **Outline** — book, confidence 0.66, age 0d, score 66.00
+- **Titanic Rising** — music, confidence 0.5, age 0d, score 50.00
+- **The Road** — book, confidence 0.47, age 0d, score 47.00
+- **Cloud Atlas** — book, confidence 0.29, age 0d, score 29.00

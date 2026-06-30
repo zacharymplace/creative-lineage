@@ -16,12 +16,12 @@ function daysOld(date) {
 }
 
 const predictions = readJson(dataPath);
-const unresolved = predictions.filter((p) => !p.resolvedAt && p.status !== "resolved");
+const unresolved = predictions.filter((p) => !p.resolvedAt && !p.outcomeAt && p.status !== "resolved");
 
 const queue = unresolved
   .map((p) => {
     const ageDays = daysOld(p.createdAt || p.date || p.predictedAt);
-    const confidence = Number(p.confidence ?? 0);
+    const confidence = Number(p.predictedConfidence ?? p.calibratedConfidence ?? p.probability ?? 0);
     const score = ageDays * 2 + confidence * 100;
 
     return {

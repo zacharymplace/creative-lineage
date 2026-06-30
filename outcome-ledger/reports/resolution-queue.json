@@ -1,96 +1,60 @@
 {
   "ok": true,
-  "unresolved": 9,
+  "unresolved": 5,
   "candidates": [
     {
-      "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
-      "title": "A Visit from the Goon Squad",
-      "domain": "book",
-      "confidence": null,
-      "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
-    },
-    {
-      "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
-      "title": "Carrie & Lowell",
-      "domain": "music",
-      "confidence": null,
-      "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
-    },
-    {
-      "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
-      "title": "If Beale Street Could Talk",
+      "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+      "title": "Prisoners",
       "domain": "film",
-      "confidence": null,
+      "confidence": 0.75,
       "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
-    },
-    {
-      "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
-      "title": "A Visit from the Goon Squad",
-      "domain": "book",
-      "confidence": null,
-      "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
+      "score": 75,
+      "reason": "age 0d, confidence 0.75"
     },
     {
       "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
       "title": "Outline",
       "domain": "book",
-      "confidence": null,
+      "confidence": 0.66,
       "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
-    },
-    {
-      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
-      "title": "The Road",
-      "domain": "book",
-      "confidence": null,
-      "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
-    },
-    {
-      "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
-      "title": "Prisoners",
-      "domain": "film",
-      "confidence": null,
-      "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
+      "score": 66,
+      "reason": "age 0d, confidence 0.66"
     },
     {
       "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
       "title": "Titanic Rising",
       "domain": "music",
-      "confidence": null,
+      "confidence": 0.5,
       "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
+      "score": 50,
+      "reason": "age 0d, confidence 0.5"
+    },
+    {
+      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+      "title": "The Road",
+      "domain": "book",
+      "confidence": 0.47,
+      "ageDays": 0,
+      "score": 47,
+      "reason": "age 0d, confidence 0.47"
     },
     {
       "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
       "title": "Cloud Atlas",
       "domain": "book",
-      "confidence": null,
+      "confidence": 0.29,
       "ageDays": 0,
-      "score": null,
-      "reason": "age 0d, confidence NaN"
+      "score": 28.999999999999996,
+      "reason": "age 0d, confidence 0.29"
     }
   ],
   "next": {
-    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
-    "title": "A Visit from the Goon Squad",
-    "domain": "book",
-    "confidence": null,
+    "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+    "title": "Prisoners",
+    "domain": "film",
+    "confidence": 0.75,
     "ageDays": 0,
-    "score": null,
-    "reason": "age 0d, confidence NaN"
+    "score": 75,
+    "reason": "age 0d, confidence 0.75"
   }
 }
