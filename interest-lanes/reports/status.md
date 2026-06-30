@@ -1,13 +1,13 @@
 # Interest Lanes Status
 
 - Total lanes: **8**
-- Active lanes: **3**
-- Seed lanes: **5**
+- Active lanes: **4**
+- Seed lanes: **4**
 - Hold lanes: **0**
 
 ## Next lane action
 
-- **Games** — Create the first game registry with 5 played games and 5 candidates.
+- **Graphic Tees / Visual Culture** — Seed the lane with 10 references from movies, TV, music, and brands.
 
 ## Lanes
 
@@ -37,11 +37,11 @@
 
 ### Games
 
-- Status: **seed**
+- Status: **active**
 - Purpose: Track games worth playing, design signals, mechanics, studios, and completion notes.
 - Inputs: played games, wishlist, mechanic tags, studio signals
 - Outputs: game recommendations, design lineage, play queue
-- Next action: Create the first game registry with 5 played games and 5 candidates.
+- Next action: Play Outer Wilds, then capture completion/design signals.
 
 ### Graphic Tees / Visual Culture
 

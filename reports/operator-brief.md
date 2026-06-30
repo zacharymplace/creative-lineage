@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T14:29:39.120Z
+Generated: 2026-06-30T14:31:52.185Z
 
 ## Status
 
@@ -41,11 +41,11 @@ Generated: 2026-06-30T14:29:39.120Z
 ## Interest lanes
 
 - Total lanes: **8**
-- Active: **3**
-- Seed: **5**
+- Active: **4**
+- Seed: **4**
 - Hold: **0**
-- Next lane: **Games**
-- Lane action: Create the first game registry with 5 played games and 5 candidates.
+- Next lane: **Graphic Tees / Visual Culture**
+- Lane action: Seed the lane with 10 references from movies, TV, music, and brands.
 - Source: `interest-lanes/reports/status.json`
 ## Outcome resolution queue
 

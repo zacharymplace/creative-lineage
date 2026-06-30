@@ -4,8 +4,17 @@
     "name": "Film",
     "status": "active",
     "purpose": "Track films, contributors, ratings, questionnaires, recommendations, and outcome calibration.",
-    "inputs": ["ratings", "watchlist", "questionnaires", "contributors"],
-    "outputs": ["recommendations", "watch priority", "operator brief"],
+    "inputs": [
+      "ratings",
+      "watchlist",
+      "questionnaires",
+      "contributors"
+    ],
+    "outputs": [
+      "recommendations",
+      "watch priority",
+      "operator brief"
+    ],
     "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire."
   },
   {
@@ -13,8 +22,16 @@
     "name": "Music",
     "status": "active",
     "purpose": "Track releases, ratings, listening signals, recommendations, and post-listen questionnaires.",
-    "inputs": ["release ratings", "post-listen questionnaires", "artist signals"],
-    "outputs": ["music profile", "music recommendations", "music status"],
+    "inputs": [
+      "release ratings",
+      "post-listen questionnaires",
+      "artist signals"
+    ],
+    "outputs": [
+      "music profile",
+      "music recommendations",
+      "music status"
+    ],
     "nextAction": "Use the next music recommendation after the film queue is stable."
   },
   {
@@ -22,26 +39,54 @@
     "name": "Books",
     "status": "active",
     "purpose": "Track books, ratings, reader signals, recommendations, and outcome calibration.",
-    "inputs": ["book ratings", "book metadata", "prediction outcomes"],
-    "outputs": ["book profile", "book recommendations", "calibration data"],
+    "inputs": [
+      "book ratings",
+      "book metadata",
+      "prediction outcomes"
+    ],
+    "outputs": [
+      "book profile",
+      "book recommendations",
+      "calibration data"
+    ],
     "nextAction": "Use the next book recommendation when the film lane needs rest."
   },
   {
     "id": "games",
     "name": "Games",
-    "status": "seed",
+    "status": "active",
     "purpose": "Track games worth playing, design signals, mechanics, studios, and completion notes.",
-    "inputs": ["played games", "wishlist", "mechanic tags", "studio signals"],
-    "outputs": ["game recommendations", "design lineage", "play queue"],
-    "nextAction": "Create the first game registry with 5 played games and 5 candidates."
+    "inputs": [
+      "played games",
+      "wishlist",
+      "mechanic tags",
+      "studio signals"
+    ],
+    "outputs": [
+      "game recommendations",
+      "design lineage",
+      "play queue"
+    ],
+    "nextAction": "Play Outer Wilds, then capture completion/design signals.",
+    "report": "interest-lanes/games/reports/status.json"
   },
   {
     "id": "graphic-tees-visual-culture",
     "name": "Graphic Tees / Visual Culture",
     "status": "seed",
     "purpose": "Track visual references, apparel sources, film/TV style cues, and reusable taste signals.",
-    "inputs": ["tees", "brands", "movies", "shows", "visual motifs"],
-    "outputs": ["source list", "style lineage", "buy/watch references"],
+    "inputs": [
+      "tees",
+      "brands",
+      "movies",
+      "shows",
+      "visual motifs"
+    ],
+    "outputs": [
+      "source list",
+      "style lineage",
+      "buy/watch references"
+    ],
     "nextAction": "Seed the lane with 10 references from movies, TV, music, and brands."
   },
   {
@@ -49,8 +94,17 @@
     "name": "Food / Restaurants",
     "status": "seed",
     "purpose": "Track restaurants, meals, cuisines, cooking ideas, and taste patterns.",
-    "inputs": ["restaurants", "dishes", "locations", "cuisine tags"],
-    "outputs": ["food recommendations", "home cooking ideas", "local shortlist"],
+    "inputs": [
+      "restaurants",
+      "dishes",
+      "locations",
+      "cuisine tags"
+    ],
+    "outputs": [
+      "food recommendations",
+      "home cooking ideas",
+      "local shortlist"
+    ],
     "nextAction": "Seed with favorite restaurants, dishes, and repeatable home meals."
   },
   {
@@ -58,8 +112,18 @@
     "name": "Physical Builds / Robots",
     "status": "seed",
     "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
-    "inputs": ["devices", "parts", "missions", "constraints", "budgets"],
-    "outputs": ["build queue", "robot roadmap", "purchase candidates"],
+    "inputs": [
+      "devices",
+      "parts",
+      "missions",
+      "constraints",
+      "budgets"
+    ],
+    "outputs": [
+      "build queue",
+      "robot roadmap",
+      "purchase candidates"
+    ],
     "nextAction": "Seed with DJI Neo, home cameras, landing pad, and first utility robot candidates."
   },
   {
@@ -67,8 +131,18 @@
     "name": "Places / Weekend Trips",
     "status": "seed",
     "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
-    "inputs": ["locations", "distance", "dog-friendly notes", "food stops", "trip type"],
-    "outputs": ["weekend shortlist", "trip templates", "local exploration queue"],
+    "inputs": [
+      "locations",
+      "distance",
+      "dog-friendly notes",
+      "food stops",
+      "trip type"
+    ],
+    "outputs": [
+      "weekend shortlist",
+      "trip templates",
+      "local exploration queue"
+    ],
     "nextAction": "Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references."
   }
 ]
