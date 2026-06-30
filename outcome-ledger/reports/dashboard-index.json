@@ -1,6 +1,4 @@
 {
-  "ok": true,
-  "generatedAt": "2026-06-30T10:57:27.153Z",
   "status": "ready",
   "blockers": [],
   "summary": {
@@ -10,43 +8,972 @@
     "calibrationReady": true,
     "stale": 0,
     "undated": 0,
-    "domainWarnings": 0,
-    "confidenceWarnings": 0,
-    "highConfidenceWrong": 0,
+    "domainWarnings": [],
+    "confidenceWarnings": [],
+    "highConfidenceWrong": [],
     "attributedSignals": 11,
-    "adaptiveSignals": 11
+    "adaptiveWeightedSignals": [
+      {
+        "key": "genres:literary-fiction",
+        "observations": 2,
+        "meanError": 0.25,
+        "meanBias": 0.25,
+        "adjustment": 0.25,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "themes:memory",
+        "observations": 2,
+        "meanError": 0.25,
+        "meanBias": 0.25,
+        "adjustment": 0.25,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "modes:melancholy",
+        "observations": 2,
+        "meanError": 0.25,
+        "meanBias": 0.25,
+        "adjustment": 0.25,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "themes:identity",
+        "observations": 2,
+        "meanError": 0.25,
+        "meanBias": 0.25,
+        "adjustment": 0.25,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "publishers:Knopf",
+        "observations": 2,
+        "meanError": 0.25,
+        "meanBias": 0.25,
+        "adjustment": 0.25,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "genres:indie-folk",
+        "observations": 1,
+        "meanError": 0.6,
+        "meanBias": 0.6,
+        "adjustment": 0.6,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "moods:intimate",
+        "observations": 1,
+        "meanError": 0.6,
+        "meanBias": 0.6,
+        "adjustment": 0.6,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "genres:singer-songwriter",
+        "observations": 1,
+        "meanError": 0.6,
+        "meanBias": 0.6,
+        "adjustment": 0.6,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "Director:Barry Jenkins",
+        "observations": 1,
+        "meanError": 0,
+        "meanBias": 0,
+        "adjustment": 0,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "lineageScore:lineage",
+        "observations": 1,
+        "meanError": 0,
+        "meanBias": 0,
+        "adjustment": 0,
+        "confidence": "low-sample"
+      },
+      {
+        "key": "tagScore:tags",
+        "observations": 1,
+        "meanError": 0,
+        "meanBias": 0,
+        "adjustment": 0,
+        "confidence": "low-sample"
+      }
+    ]
   },
-  "nextActions": [
-    "Continue resolving the oldest unresolved outcome and keep calibration fresh."
-  ],
   "sources": {
     "outcome": {
       "path": "outcome-ledger/reports/outcome-report.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "predictions": 9,
+        "resolved": 4,
+        "unresolved": 5,
+        "meanError": 0.3,
+        "latestPrediction": {
+          "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+          "domain": "book",
+          "itemId": "cloud-atlas-2004",
+          "title": "Cloud Atlas",
+          "year": 2004,
+          "predictedRating": 1.7,
+          "predictedConfidence": 0.29,
+          "confidence": "C",
+          "score": 24,
+          "strongestSignal": {
+            "category": "genres",
+            "value": "literary-fiction",
+            "signalScore": 19
+          },
+          "reasoning": [
+            {
+              "category": "genres",
+              "value": "literary-fiction",
+              "signalScore": 19
+            },
+            {
+              "category": "genres",
+              "value": "speculative-fiction",
+              "signalScore": 5
+            }
+          ],
+          "predictedAt": "2026-06-30T09:50:35.166Z",
+          "adaptiveWeightsApplied": {
+            "matchedSignals": 1,
+            "ratingAdjustment": 0.5,
+            "confidenceAdjustment": 0.01
+          },
+          "calibrationApplied": {
+            "domain": "book",
+            "ratingAdjustment": 0.5,
+            "confidenceAdjustment": 0.05
+          },
+          "selection": {
+            "skipped": 3,
+            "reason": "Skipped 3 candidate(s) with unresolved predictions."
+          },
+          "actualRating": null,
+          "outcomeAt": null
+        },
+        "resolvedPredictions": [
+          {
+            "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
+            "domain": "book",
+            "itemId": "a-visit-from-the-goon-squad-2010",
+            "title": "A Visit from the Goon Squad",
+            "year": 2010,
+            "predictedRating": 3.5,
+            "predictedConfidence": 0.71,
+            "confidence": "B",
+            "score": 70.8,
+            "strongestSignal": {
+              "category": "genres",
+              "value": "literary-fiction",
+              "signalScore": 19
+            },
+            "reasoning": [
+              {
+                "category": "genres",
+                "value": "literary-fiction",
+                "signalScore": 19
+              },
+              {
+                "category": "themes",
+                "value": "memory",
+                "signalScore": 16.8
+              },
+              {
+                "category": "modes",
+                "value": "melancholy",
+                "signalScore": 14
+              },
+              {
+                "category": "themes",
+                "value": "identity",
+                "signalScore": 12
+              },
+              {
+                "category": "publishers",
+                "value": "Knopf",
+                "signalScore": 9
+              }
+            ],
+            "predictedAt": "2026-06-30T06:30:46.391Z",
+            "actualRating": 4,
+            "outcomeAt": "2026-06-30T07:38:50.842Z",
+            "error": 0.5,
+            "surprise": "low"
+          },
+          {
+            "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
+            "domain": "music",
+            "itemId": "carrie-and-lowell-2015",
+            "title": "Carrie & Lowell",
+            "year": 2015,
+            "artists": [
+              "Sufjan Stevens"
+            ],
+            "predictedRating": 3.4,
+            "predictedConfidence": 0.54,
+            "confidence": "C",
+            "score": 27,
+            "strongestSignal": {
+              "category": "genres",
+              "value": "indie-folk",
+              "signalScore": 14
+            },
+            "reasoning": [
+              {
+                "category": "genres",
+                "value": "indie-folk",
+                "signalScore": 14
+              },
+              {
+                "category": "moods",
+                "value": "intimate",
+                "signalScore": 8
+              },
+              {
+                "category": "genres",
+                "value": "singer-songwriter",
+                "signalScore": 5
+              }
+            ],
+            "predictedAt": "2026-06-30T06:56:36.587Z",
+            "actualRating": 4,
+            "outcomeAt": "2026-06-30T09:40:27.420Z",
+            "error": 0.6,
+            "surprise": "low"
+          },
+          {
+            "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
+            "domain": "film",
+            "itemId": "if-beale-street-could-talk-2018",
+            "title": "If Beale Street Could Talk",
+            "year": 2018,
+            "predictedRating": 4,
+            "predictedConfidence": 0.79,
+            "confidence": "B",
+            "score": 79.4,
+            "strongestSignal": {
+              "name": "Barry Jenkins",
+              "role": "Director",
+              "score": 9
+            },
+            "reasoning": [
+              {
+                "name": "Barry Jenkins",
+                "role": "Director",
+                "score": 9
+              },
+              {
+                "category": "lineageScore",
+                "value": "lineage",
+                "signalScore": 64
+              },
+              {
+                "category": "tagScore",
+                "value": "tags",
+                "signalScore": 7.2
+              }
+            ],
+            "predictedAt": "2026-06-30T07:05:39.896Z",
+            "actualRating": 4,
+            "outcomeAt": "2026-06-30T09:46:51.876Z",
+            "error": 0,
+            "surprise": "low"
+          },
+          {
+            "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+            "domain": "book",
+            "itemId": "a-visit-from-the-goon-squad-2010",
+            "title": "A Visit from the Goon Squad",
+            "year": 2010,
+            "predictedRating": 4,
+            "predictedConfidence": 0.76,
+            "confidence": "B",
+            "score": 70.8,
+            "strongestSignal": {
+              "category": "genres",
+              "value": "literary-fiction",
+              "signalScore": 19
+            },
+            "reasoning": [
+              {
+                "category": "genres",
+                "value": "literary-fiction",
+                "signalScore": 19
+              },
+              {
+                "category": "themes",
+                "value": "memory",
+                "signalScore": 16.8
+              },
+              {
+                "category": "modes",
+                "value": "melancholy",
+                "signalScore": 14
+              },
+              {
+                "category": "themes",
+                "value": "identity",
+                "signalScore": 12
+              },
+              {
+                "category": "publishers",
+                "value": "Knopf",
+                "signalScore": 9
+              }
+            ],
+            "predictedAt": "2026-06-30T07:50:47.129Z",
+            "calibrationApplied": {
+              "domain": "book",
+              "ratingAdjustment": 0.5,
+              "confidenceAdjustment": 0.05
+            },
+            "actualRating": 4,
+            "outcomeAt": "2026-06-30T10:23:28.986Z",
+            "error": 0,
+            "surprise": "low"
+          }
+        ]
+      }
     },
     "calibration": {
       "path": "outcome-ledger/reports/calibration-report.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "resolved": 4,
+        "calibrationReady": true,
+        "overall": {
+          "resolved": 4,
+          "meanError": 0.3,
+          "meanBias": 0.3,
+          "biasDirection": "underpredicting",
+          "ratingAdjustment": 0.3,
+          "confidenceAdjustment": 0.05,
+          "recommendation": "Increase future predicted ratings by 0.3."
+        },
+        "domains": {
+          "book": {
+            "resolved": 2,
+            "meanError": 0.3,
+            "meanBias": 0.3,
+            "biasDirection": "underpredicting",
+            "ratingAdjustment": 0.3,
+            "confidenceAdjustment": 0.05,
+            "recommendation": "Increase future predicted ratings by 0.3."
+          },
+          "film": {
+            "resolved": 1,
+            "meanError": 0,
+            "meanBias": 0,
+            "biasDirection": "well-calibrated",
+            "ratingAdjustment": 0,
+            "confidenceAdjustment": 0.05,
+            "recommendation": "Keep future predicted ratings unchanged."
+          },
+          "music": {
+            "resolved": 1,
+            "meanError": 0.6,
+            "meanBias": 0.6,
+            "biasDirection": "underpredicting",
+            "ratingAdjustment": 0.5,
+            "confidenceAdjustment": 0,
+            "recommendation": "Increase future predicted ratings by 0.5."
+          }
+        }
+      }
     },
     "adaptiveWeights": {
       "path": "outcome-ledger/reports/adaptive-weights.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "resolved": 4,
+        "signalWeights": [
+          {
+            "key": "genres:literary-fiction",
+            "observations": 2,
+            "meanError": 0.25,
+            "meanBias": 0.25,
+            "adjustment": 0.25,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "themes:memory",
+            "observations": 2,
+            "meanError": 0.25,
+            "meanBias": 0.25,
+            "adjustment": 0.25,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "modes:melancholy",
+            "observations": 2,
+            "meanError": 0.25,
+            "meanBias": 0.25,
+            "adjustment": 0.25,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "themes:identity",
+            "observations": 2,
+            "meanError": 0.25,
+            "meanBias": 0.25,
+            "adjustment": 0.25,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "publishers:Knopf",
+            "observations": 2,
+            "meanError": 0.25,
+            "meanBias": 0.25,
+            "adjustment": 0.25,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "genres:indie-folk",
+            "observations": 1,
+            "meanError": 0.6,
+            "meanBias": 0.6,
+            "adjustment": 0.6,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "moods:intimate",
+            "observations": 1,
+            "meanError": 0.6,
+            "meanBias": 0.6,
+            "adjustment": 0.6,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "genres:singer-songwriter",
+            "observations": 1,
+            "meanError": 0.6,
+            "meanBias": 0.6,
+            "adjustment": 0.6,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "Director:Barry Jenkins",
+            "observations": 1,
+            "meanError": 0,
+            "meanBias": 0,
+            "adjustment": 0,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "lineageScore:lineage",
+            "observations": 1,
+            "meanError": 0,
+            "meanBias": 0,
+            "adjustment": 0,
+            "confidence": "low-sample"
+          },
+          {
+            "key": "tagScore:tags",
+            "observations": 1,
+            "meanError": 0,
+            "meanBias": 0,
+            "adjustment": 0,
+            "confidence": "low-sample"
+          }
+        ]
+      }
     },
     "signalAttribution": {
       "path": "outcome-ledger/reports/signal-attribution.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "resolved": 4,
+        "signals": 11,
+        "buckets": {
+          "helped": 8,
+          "hurt": 0,
+          "neutral": 3
+        },
+        "signalAttributions": [
+          {
+            "key": "genres:literary-fiction",
+            "category": "genres",
+            "value": "literary-fiction",
+            "observations": 2,
+            "domains": {
+              "book": 2
+            },
+            "meanBias": 0.25,
+            "meanError": 0.25,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 3.5,
+                "actualRating": 4,
+                "bias": 0.5,
+                "error": 0.5
+              },
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "themes:memory",
+            "category": "themes",
+            "value": "memory",
+            "observations": 2,
+            "domains": {
+              "book": 2
+            },
+            "meanBias": 0.25,
+            "meanError": 0.25,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 3.5,
+                "actualRating": 4,
+                "bias": 0.5,
+                "error": 0.5
+              },
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "modes:melancholy",
+            "category": "modes",
+            "value": "melancholy",
+            "observations": 2,
+            "domains": {
+              "book": 2
+            },
+            "meanBias": 0.25,
+            "meanError": 0.25,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 3.5,
+                "actualRating": 4,
+                "bias": 0.5,
+                "error": 0.5
+              },
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "themes:identity",
+            "category": "themes",
+            "value": "identity",
+            "observations": 2,
+            "domains": {
+              "book": 2
+            },
+            "meanBias": 0.25,
+            "meanError": 0.25,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 3.5,
+                "actualRating": 4,
+                "bias": 0.5,
+                "error": 0.5
+              },
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "publishers:Knopf",
+            "category": "publishers",
+            "value": "Knopf",
+            "observations": 2,
+            "domains": {
+              "book": 2
+            },
+            "meanBias": 0.25,
+            "meanError": 0.25,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 3.5,
+                "actualRating": 4,
+                "bias": 0.5,
+                "error": 0.5
+              },
+              {
+                "domain": "book",
+                "itemId": "a-visit-from-the-goon-squad-2010",
+                "title": "A Visit from the Goon Squad",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "genres:indie-folk",
+            "category": "genres",
+            "value": "indie-folk",
+            "observations": 1,
+            "domains": {
+              "music": 1
+            },
+            "meanBias": 0.6,
+            "meanError": 0.6,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "music",
+                "itemId": "carrie-and-lowell-2015",
+                "title": "Carrie & Lowell",
+                "predictedRating": 3.4,
+                "actualRating": 4,
+                "bias": 0.6000000000000001,
+                "error": 0.6000000000000001
+              }
+            ]
+          },
+          {
+            "key": "moods:intimate",
+            "category": "moods",
+            "value": "intimate",
+            "observations": 1,
+            "domains": {
+              "music": 1
+            },
+            "meanBias": 0.6,
+            "meanError": 0.6,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "music",
+                "itemId": "carrie-and-lowell-2015",
+                "title": "Carrie & Lowell",
+                "predictedRating": 3.4,
+                "actualRating": 4,
+                "bias": 0.6000000000000001,
+                "error": 0.6000000000000001
+              }
+            ]
+          },
+          {
+            "key": "genres:singer-songwriter",
+            "category": "genres",
+            "value": "singer-songwriter",
+            "observations": 1,
+            "domains": {
+              "music": 1
+            },
+            "meanBias": 0.6,
+            "meanError": 0.6,
+            "attribution": "helped",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "music",
+                "itemId": "carrie-and-lowell-2015",
+                "title": "Carrie & Lowell",
+                "predictedRating": 3.4,
+                "actualRating": 4,
+                "bias": 0.6000000000000001,
+                "error": 0.6000000000000001
+              }
+            ]
+          },
+          {
+            "key": "Director:Barry Jenkins",
+            "category": "Director",
+            "value": "Barry Jenkins",
+            "observations": 1,
+            "domains": {
+              "film": 1
+            },
+            "meanBias": 0,
+            "meanError": 0,
+            "attribution": "neutral",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "film",
+                "itemId": "if-beale-street-could-talk-2018",
+                "title": "If Beale Street Could Talk",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "lineageScore:lineage",
+            "category": "lineageScore",
+            "value": "lineage",
+            "observations": 1,
+            "domains": {
+              "film": 1
+            },
+            "meanBias": 0,
+            "meanError": 0,
+            "attribution": "neutral",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "film",
+                "itemId": "if-beale-street-could-talk-2018",
+                "title": "If Beale Street Could Talk",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          },
+          {
+            "key": "tagScore:tags",
+            "category": "tagScore",
+            "value": "tags",
+            "observations": 1,
+            "domains": {
+              "film": 1
+            },
+            "meanBias": 0,
+            "meanError": 0,
+            "attribution": "neutral",
+            "confidence": "low-sample",
+            "examples": [
+              {
+                "domain": "film",
+                "itemId": "if-beale-street-could-talk-2018",
+                "title": "If Beale Street Could Talk",
+                "predictedRating": 4,
+                "actualRating": 4,
+                "bias": 0,
+                "error": 0
+              }
+            ]
+          }
+        ]
+      }
     },
     "stalePredictions": {
       "path": "outcome-ledger/reports/stale-predictions.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "generatedAt": "2026-06-30T11:00:01.297Z",
+        "staleDays": 14,
+        "unresolved": 5,
+        "stale": 0,
+        "undated": 0,
+        "byDomain": {
+          "book": {
+            "unresolved": 3,
+            "stale": 0,
+            "undated": 0
+          },
+          "film": {
+            "unresolved": 1,
+            "stale": 0,
+            "undated": 0
+          },
+          "music": {
+            "unresolved": 1,
+            "stale": 0,
+            "undated": 0
+          }
+        },
+        "nextToResolve": {
+          "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+          "domain": "book",
+          "itemId": "cloud-atlas-2004",
+          "title": "Cloud Atlas",
+          "year": 2004,
+          "predictedRating": 1.7,
+          "predictedConfidence": 0.29,
+          "predictedAt": "2026-06-30T09:50:35.166Z",
+          "ageDays": 0
+        },
+        "stalePredictions": [],
+        "undatedPredictions": []
+      }
     },
     "domainBalance": {
       "path": "outcome-ledger/reports/domain-balance.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "generatedAt": "2026-06-30T11:00:01.413Z",
+        "totals": {
+          "predictions": 9,
+          "resolved": 4,
+          "unresolved": 5
+        },
+        "domains": {
+          "book": {
+            "predictions": 5,
+            "resolved": 2,
+            "unresolved": 3,
+            "resolvedShare": 0.5,
+            "calibrationEligible": false
+          },
+          "film": {
+            "predictions": 2,
+            "resolved": 1,
+            "unresolved": 1,
+            "resolvedShare": 0.25,
+            "calibrationEligible": false
+          },
+          "music": {
+            "predictions": 2,
+            "resolved": 1,
+            "unresolved": 1,
+            "resolvedShare": 0.25,
+            "calibrationEligible": false
+          }
+        },
+        "imbalance": 2,
+        "warnings": [],
+        "recommendation": "Domain balance is acceptable for the current sample."
+      }
     },
     "confidenceAccuracy": {
       "path": "outcome-ledger/reports/confidence-accuracy.json",
-      "present": true
+      "present": true,
+      "data": {
+        "ok": true,
+        "generatedAt": "2026-06-30T11:00:01.525Z",
+        "resolved": 4,
+        "buckets": {
+          "high": {
+            "predictions": 2,
+            "meanError": 0,
+            "meanConfidence": 0.775,
+            "overconfident": 0
+          },
+          "medium": {
+            "predictions": 2,
+            "meanError": 0.55,
+            "meanConfidence": 0.625,
+            "overconfident": 0
+          },
+          "low": {
+            "predictions": 0,
+            "meanError": 0,
+            "meanConfidence": 0,
+            "overconfident": 0
+          }
+        },
+        "highConfidenceWrong": [],
+        "warnings": [],
+        "recommendation": "Confidence accuracy is acceptable for the current sample.",
+        "rows": [
+          {
+            "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
+            "domain": "book",
+            "itemId": "a-visit-from-the-goon-squad-2010",
+            "title": "A Visit from the Goon Squad",
+            "predictedRating": 3.5,
+            "actualRating": 4,
+            "predictedConfidence": 0.71,
+            "confidenceBucket": "medium",
+            "error": 0.5,
+            "overconfident": false
+          },
+          {
+            "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
+            "domain": "music",
+            "itemId": "carrie-and-lowell-2015",
+            "title": "Carrie & Lowell",
+            "predictedRating": 3.4,
+            "actualRating": 4,
+            "predictedConfidence": 0.54,
+            "confidenceBucket": "medium",
+            "error": 0.6,
+            "overconfident": false
+          },
+          {
+            "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
+            "domain": "film",
+            "itemId": "if-beale-street-could-talk-2018",
+            "title": "If Beale Street Could Talk",
+            "predictedRating": 4,
+            "actualRating": 4,
+            "predictedConfidence": 0.79,
+            "confidenceBucket": "high",
+            "error": 0,
+            "overconfident": false
+          },
+          {
+            "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+            "domain": "book",
+            "itemId": "a-visit-from-the-goon-squad-2010",
+            "title": "A Visit from the Goon Squad",
+            "predictedRating": 4,
+            "actualRating": 4,
+            "predictedConfidence": 0.76,
+            "confidenceBucket": "high",
+            "error": 0,
+            "overconfident": false
+          }
+        ]
+      }
     }
   }
 }
