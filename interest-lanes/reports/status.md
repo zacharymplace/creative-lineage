@@ -1,13 +1,13 @@
 # Interest Lanes Status
 
 - Total lanes: **8**
-- Active lanes: **6**
-- Seed lanes: **1**
+- Active lanes: **7**
+- Seed lanes: **0**
 - Hold lanes: **0**
 
 ## Next lane action
 
-- **Places / Weekend Trips** — Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references.
+- **Film** — Watch Prisoners (2013), then capture a post-watch questionnaire.
 
 ## Lanes
 
@@ -71,8 +71,8 @@
 
 ### Places / Weekend Trips
 
-- Status: **seed**
+- Status: **active**
 - Purpose: Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.
 - Inputs: locations, distance, dog-friendly notes, food stops, trip type
 - Outputs: weekend shortlist, trip templates, local exploration queue
-- Next action: Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references.
+- Next action: Plan the next Galena or Starved Rock weekend using the trip system.

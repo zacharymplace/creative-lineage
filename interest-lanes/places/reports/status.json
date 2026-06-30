@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T15:15:57.171Z",
+  "counts": {
+    "visited": 5,
+    "candidates": 3,
+    "signals": 14
+  },
+  "nextCandidate": {
+    "title": "Galena",
+    "reason": "Historic walkable weekend destination."
+  },
+  "topSignals": [
+    {
+      "signal": "food",
+      "score": 2
+    },
+    {
+      "signal": "lake",
+      "score": 1
+    },
+    {
+      "signal": "small-town",
+      "score": 1
+    },
+    {
+      "signal": "scenic",
+      "score": 1
+    },
+    {
+      "signal": "lakefront",
+      "score": 1
+    },
+    {
+      "signal": "bakery",
+      "score": 1
+    },
+    {
+      "signal": "architecture",
+      "score": 1
+    },
+    {
+      "signal": "trail",
+      "score": 1
+    },
+    {
+      "signal": "nature",
+      "score": 1
+    },
+    {
+      "signal": "dog-friendly",
+      "score": 1
+    },
+    {
+      "signal": "local",
+      "score": 1
+    },
+    {
+      "signal": "repeatable",
+      "score": 1
+    },
+    {
+      "signal": "riverwalk",
+      "score": 1
+    },
+    {
+      "signal": "walkable",
+      "score": 1
+    }
+  ]
+}

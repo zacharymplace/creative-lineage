@@ -2,29 +2,28 @@
   "ok": true,
   "counts": {
     "total": 8,
-    "active": 6,
-    "seed": 1,
+    "active": 7,
+    "seed": 0,
     "hold": 0,
     "external-active": 1
   },
   "nextLane": {
-    "id": "places-trips",
-    "name": "Places / Weekend Trips",
-    "status": "seed",
-    "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
+    "id": "film",
+    "name": "Film",
+    "status": "active",
+    "purpose": "Track films, contributors, ratings, questionnaires, recommendations, and outcome calibration.",
     "inputs": [
-      "locations",
-      "distance",
-      "dog-friendly notes",
-      "food stops",
-      "trip type"
+      "ratings",
+      "watchlist",
+      "questionnaires",
+      "contributors"
     ],
     "outputs": [
-      "weekend shortlist",
-      "trip templates",
-      "local exploration queue"
+      "recommendations",
+      "watch priority",
+      "operator brief"
     ],
-    "nextAction": "Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references."
+    "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire."
   },
   "lanes": [
     {
@@ -165,7 +164,7 @@
     {
       "id": "places-trips",
       "name": "Places / Weekend Trips",
-      "status": "seed",
+      "status": "active",
       "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
       "inputs": [
         "locations",
@@ -179,7 +178,8 @@
         "trip templates",
         "local exploration queue"
       ],
-      "nextAction": "Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references."
+      "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
+      "report": "interest-lanes/places/reports/status.json"
     }
   ]
 }

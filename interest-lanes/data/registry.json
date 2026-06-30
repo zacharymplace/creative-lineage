@@ -137,7 +137,7 @@
   {
     "id": "places-trips",
     "name": "Places / Weekend Trips",
-    "status": "seed",
+    "status": "active",
     "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
     "inputs": [
       "locations",
@@ -151,6 +151,7 @@
       "trip templates",
       "local exploration queue"
     ],
-    "nextAction": "Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references."
+    "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
+    "report": "interest-lanes/places/reports/status.json"
   }
 ]

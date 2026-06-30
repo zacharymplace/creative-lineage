@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T15:14:26.344Z
+Generated: 2026-06-30T15:15:56.716Z
 
 ## Status
 
@@ -41,11 +41,11 @@ Generated: 2026-06-30T15:14:26.344Z
 ## Interest lanes
 
 - Total lanes: **8**
-- Active: **6**
-- Seed: **1**
+- Active: **7**
+- Seed: **0**
 - Hold: **0**
-- Next lane: **Places / Weekend Trips**
-- Lane action: Seed with Door County, Racine, Blackwell, Palatine, and St. Charles references.
+- Next lane: **Film**
+- Lane action: Watch Prisoners (2013), then capture a post-watch questionnaire.
 - Source: `interest-lanes/reports/status.json`
 ## Outcome resolution queue
 

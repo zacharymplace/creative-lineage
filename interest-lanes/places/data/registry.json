@@ -1,0 +1,48 @@
+{
+  "played": [
+    {
+      "id": "door-county",
+      "name": "Door County",
+      "type": "weekend",
+      "signals": ["lake", "small-town", "food", "scenic"]
+    },
+    {
+      "id": "racine",
+      "name": "Racine",
+      "type": "day-trip",
+      "signals": ["lakefront", "bakery", "architecture"]
+    },
+    {
+      "id": "blackwell",
+      "name": "Blackwell Forest Preserve",
+      "type": "hike",
+      "signals": ["trail", "nature", "dog-friendly"]
+    },
+    {
+      "id": "palatine",
+      "name": "Palatine",
+      "type": "home-base",
+      "signals": ["local", "repeatable"]
+    },
+    {
+      "id": "st-charles",
+      "name": "St. Charles",
+      "type": "town",
+      "signals": ["riverwalk", "food", "walkable"]
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Galena",
+      "reason": "Historic walkable weekend destination."
+    },
+    {
+      "title": "Starved Rock",
+      "reason": "High-value hiking and nature."
+    },
+    {
+      "title": "Milwaukee",
+      "reason": "Food, architecture, lakefront."
+    }
+  ]
+}
