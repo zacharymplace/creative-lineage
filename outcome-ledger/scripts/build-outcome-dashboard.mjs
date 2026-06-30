@@ -51,7 +51,11 @@ const summary = {
 
 const status = blockers.length > 0 ? "attention" : "ready";
 
-const report = { ok: true, status, blockers, summary, sources };
+const nextActions = blockers.length
+  ? ["Restore missing source reports before trusting the dashboard."]
+  : ["Continue resolving the oldest unresolved outcome and keep calibration fresh."];
+
+const report = { ok: true, status, blockers, summary, sources, nextActions };
 
 const lines = [
   "# Outcome Dashboard Index",
@@ -81,9 +85,7 @@ const lines = [
   "",
   "## Next actions",
   "",
-  blockers.length
-    ? "- Restore missing source reports before trusting the dashboard."
-    : "- Continue resolving the oldest unresolved outcome and keep calibration fresh.",
+  ...nextActions.map((action) => `- ${action}`),
   "",
   "## Source reports",
   ""
