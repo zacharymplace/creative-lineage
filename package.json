@@ -97,7 +97,8 @@
     "places:status": "node interest-lanes/places/scripts/build-places-status.mjs",
     "interest:summary": "node interest-lanes/scripts/build-interest-summary.mjs",
     "test:interest-summary": "node tests/interest-summary-smoke.mjs",
-    "test:operator-brief-interest-summary": "node tests/operator-brief-interest-summary-smoke.mjs"
+    "test:operator-brief-interest-summary": "node tests/operator-brief-interest-summary-smoke.mjs",
+    "operator:brief": "npm run lineage:priority && npm run import:status && npm run lineage:questionnaires && npm run interest:status && npm run interest:summary && npm run lineage:brief"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

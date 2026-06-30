@@ -2,7 +2,7 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 
 execFileSync("npm", ["run", "interest:status"], { stdio: "inherit" });
-execFileSync("npm", ["run", "lineage:brief"], { stdio: "inherit" });
+execFileSync("npm", ["run", "operator:brief"], { stdio: "inherit" });
 
 const briefMd = fs.readFileSync("reports/operator-brief.md", "utf8");
 
