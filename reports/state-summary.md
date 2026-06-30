@@ -9,6 +9,7 @@
 - Recommendations: **4**
 - Candidate suggestions: **12**
 - Activity events: **2**
+- Contributors indexed: **92**
 
 ## Watchlist Status
 
