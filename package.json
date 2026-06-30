@@ -1,5 +1,5 @@
 {
-  "name": "tastegraph",
+  "name": "creative-lineage",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -14,5 +14,6 @@
     "taste:unpromote": "node scripts/unpromote-watchlist-rating.mjs",
     "taste:activity": "node scripts/build-activity-log.mjs",
     "taste:summary": "node scripts/build-state-summary.mjs"
-  }
+  },
+  "description": "A local-first creative lineage recommendation prototype."
 }
