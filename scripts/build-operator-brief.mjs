@@ -33,6 +33,7 @@ const questionnaire = readJson("reports/questionnaires/post-watch-report.json", 
 
 const nextWatch = priorities[0] ?? null;
 const interestStatus = readJson("interest-lanes/reports/status.json", null);
+const interestSummary = readJson("interest-lanes/reports/summary.json", null);
 const resolutionQueue = readJsonIfExists(resolutionQueuePath);
 const nextResolution = resolutionQueue?.next ?? null;
 
@@ -125,6 +126,10 @@ if (interestStatus?.counts) {
     lines.push(`- Lane action: ${interestStatus.nextLane.nextAction}`);
   }
   lines.push("- Source: `interest-lanes/reports/status.json`");
+  if (interestSummary?.activeLanes) {
+    lines.push(`- Summary source: \`interest-lanes/reports/summary.json\``);
+    lines.push(`- Summary active lanes: **${interestSummary.activeLanes.length}**`);
+  }
 } else {
   lines.push("- Interest lane status has not been generated yet.");
 }
