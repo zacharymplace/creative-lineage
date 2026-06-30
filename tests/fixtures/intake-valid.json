@@ -1,0 +1,13 @@
+{
+  "id": "test-film-intake-smoke",
+  "title": "Test Film Intake Smoke",
+  "year": 2099,
+  "productionCompanies": ["Test Studio"],
+  "producers": ["Test Producer"],
+  "directors": ["Test Director"],
+  "writers": ["Test Writer"],
+  "cinematographers": ["Test Cinematographer"],
+  "editors": ["Test Editor"],
+  "composers": ["Test Composer"],
+  "tags": ["test"]
+}
