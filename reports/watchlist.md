@@ -53,7 +53,7 @@ Lineage score: **0**
 Tag score: **0**
 Source: Creative Lineage recommendation
 
-Notes: Strong Alex Garland / DNA Films / A24 lineage match. Rating 4/5 removed; returned to candidate status. Rating 4/5 removed; returned to candidate status. Rated 4/5.
+Notes: Strong Alex Garland / DNA Films / A24 lineage match. Rated 4/5.
 
 ## First Reformed (2017)
 
