@@ -1,13 +1,85 @@
 {
   "ok": true,
-  "resolved": 1,
-  "signals": 5,
+  "resolved": 2,
+  "signals": 8,
   "buckets": {
-    "helped": 5,
+    "helped": 8,
     "hurt": 0,
     "neutral": 0
   },
   "signalAttributions": [
+    {
+      "key": "genres:indie-folk",
+      "category": "genres",
+      "value": "indie-folk",
+      "observations": 1,
+      "domains": {
+        "music": 1
+      },
+      "meanBias": 0.6,
+      "meanError": 0.6,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "music",
+          "itemId": "carrie-and-lowell-2015",
+          "title": "Carrie & Lowell",
+          "predictedRating": 3.4,
+          "actualRating": 4,
+          "bias": 0.6000000000000001,
+          "error": 0.6000000000000001
+        }
+      ]
+    },
+    {
+      "key": "moods:intimate",
+      "category": "moods",
+      "value": "intimate",
+      "observations": 1,
+      "domains": {
+        "music": 1
+      },
+      "meanBias": 0.6,
+      "meanError": 0.6,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "music",
+          "itemId": "carrie-and-lowell-2015",
+          "title": "Carrie & Lowell",
+          "predictedRating": 3.4,
+          "actualRating": 4,
+          "bias": 0.6000000000000001,
+          "error": 0.6000000000000001
+        }
+      ]
+    },
+    {
+      "key": "genres:singer-songwriter",
+      "category": "genres",
+      "value": "singer-songwriter",
+      "observations": 1,
+      "domains": {
+        "music": 1
+      },
+      "meanBias": 0.6,
+      "meanError": 0.6,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "music",
+          "itemId": "carrie-and-lowell-2015",
+          "title": "Carrie & Lowell",
+          "predictedRating": 3.4,
+          "actualRating": 4,
+          "bias": 0.6000000000000001,
+          "error": 0.6000000000000001
+        }
+      ]
+    },
     {
       "key": "genres:literary-fiction",
       "category": "genres",

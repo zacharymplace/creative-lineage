@@ -83,8 +83,10 @@
       }
     ],
     "predictedAt": "2026-06-30T06:56:36.587Z",
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T09:40:27.420Z",
+    "error": 0.6,
+    "surprise": "low"
   },
   {
     "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",

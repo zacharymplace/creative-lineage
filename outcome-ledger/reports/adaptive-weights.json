@@ -1,7 +1,31 @@
 {
   "ok": true,
-  "resolved": 1,
+  "resolved": 2,
   "signalWeights": [
+    {
+      "key": "genres:indie-folk",
+      "observations": 1,
+      "meanError": 0.6,
+      "meanBias": 0.6,
+      "adjustment": 0.6,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "moods:intimate",
+      "observations": 1,
+      "meanError": 0.6,
+      "meanBias": 0.6,
+      "adjustment": 0.6,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "genres:singer-songwriter",
+      "observations": 1,
+      "meanError": 0.6,
+      "meanBias": 0.6,
+      "adjustment": 0.6,
+      "confidence": "low-sample"
+    },
     {
       "key": "genres:literary-fiction",
       "observations": 1,

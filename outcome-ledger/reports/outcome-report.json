@@ -1,9 +1,9 @@
 {
   "ok": true,
   "predictions": 8,
-  "resolved": 1,
-  "unresolved": 7,
-  "meanError": 0.5,
+  "resolved": 2,
+  "unresolved": 6,
+  "meanError": 0.6,
   "latestPrediction": {
     "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
     "domain": "music",
@@ -104,6 +104,47 @@
       "actualRating": 4,
       "outcomeAt": "2026-06-30T07:38:50.842Z",
       "error": 0.5,
+      "surprise": "low"
+    },
+    {
+      "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
+      "domain": "music",
+      "itemId": "carrie-and-lowell-2015",
+      "title": "Carrie & Lowell",
+      "year": 2015,
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "predictedRating": 3.4,
+      "predictedConfidence": 0.54,
+      "confidence": "C",
+      "score": 27,
+      "strongestSignal": {
+        "category": "genres",
+        "value": "indie-folk",
+        "signalScore": 14
+      },
+      "reasoning": [
+        {
+          "category": "genres",
+          "value": "indie-folk",
+          "signalScore": 14
+        },
+        {
+          "category": "moods",
+          "value": "intimate",
+          "signalScore": 8
+        },
+        {
+          "category": "genres",
+          "value": "singer-songwriter",
+          "signalScore": 5
+        }
+      ],
+      "predictedAt": "2026-06-30T06:56:36.587Z",
+      "actualRating": 4,
+      "outcomeAt": "2026-06-30T09:40:27.420Z",
+      "error": 0.6,
       "surprise": "low"
     }
   ]

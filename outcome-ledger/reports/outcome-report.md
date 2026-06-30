@@ -1,9 +1,9 @@
 # Outcome Ledger Report
 
 - Predictions: **8**
-- Resolved: **1**
-- Unresolved: **7**
-- Mean prediction error: **0.5**
+- Resolved: **2**
+- Unresolved: **6**
+- Mean prediction error: **0.6**
 
 ## Latest prediction
 
@@ -16,3 +16,4 @@
 ## Resolved predictions
 
 - **A Visit from the Goon Squad** — predicted 3.5/5, actual 4/5, error 0.5, surprise low
+- **Carrie & Lowell** — predicted 3.4/5, actual 4/5, error 0.6, surprise low

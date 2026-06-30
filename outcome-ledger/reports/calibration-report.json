@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "resolved": 1,
+  "resolved": 2,
   "calibrationReady": false,
   "overall": {
-    "resolved": 1,
-    "meanError": 0.5,
-    "meanBias": 0.5,
+    "resolved": 2,
+    "meanError": 0.6,
+    "meanBias": 0.6,
     "biasDirection": "underpredicting",
     "ratingAdjustment": 0.5,
-    "confidenceAdjustment": 0.05,
+    "confidenceAdjustment": 0,
     "recommendation": "Increase future predicted ratings by 0.5."
   },
   "domains": {
@@ -31,13 +31,13 @@
       "recommendation": "Insufficient resolved outcomes."
     },
     "music": {
-      "resolved": 0,
-      "meanError": null,
-      "meanBias": null,
-      "biasDirection": "insufficient-data",
-      "ratingAdjustment": 0,
+      "resolved": 1,
+      "meanError": 0.6,
+      "meanBias": 0.6,
+      "biasDirection": "underpredicting",
+      "ratingAdjustment": 0.5,
       "confidenceAdjustment": 0,
-      "recommendation": "Insufficient resolved outcomes."
+      "recommendation": "Increase future predicted ratings by 0.5."
     }
   }
 }
