@@ -1,9 +1,9 @@
 # Outcome Ledger Report
 
 - Predictions: **9**
-- Resolved: **3**
-- Unresolved: **6**
-- Mean prediction error: **0.4**
+- Resolved: **4**
+- Unresolved: **5**
+- Mean prediction error: **0.3**
 
 ## Latest prediction
 
@@ -18,3 +18,4 @@
 - **A Visit from the Goon Squad** — predicted 3.5/5, actual 4/5, error 0.5, surprise low
 - **Carrie & Lowell** — predicted 3.4/5, actual 4/5, error 0.6, surprise low
 - **If Beale Street Could Talk** — predicted 4/5, actual 4/5, error 0, surprise low
+- **A Visit from the Goon Squad** — predicted 4/5, actual 4/5, error 0, surprise low

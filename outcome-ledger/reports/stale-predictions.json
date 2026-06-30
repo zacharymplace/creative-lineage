@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T10:20:12.049Z",
+  "generatedAt": "2026-06-30T10:23:37.456Z",
   "staleDays": 14,
-  "unresolved": 6,
+  "unresolved": 5,
   "stale": 0,
   "undated": 0,
   "byDomain": {
     "book": {
-      "unresolved": 4,
+      "unresolved": 3,
       "stale": 0,
       "undated": 0
     },
@@ -23,14 +23,14 @@
     }
   },
   "nextToResolve": {
-    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
     "domain": "book",
-    "itemId": "a-visit-from-the-goon-squad-2010",
-    "title": "A Visit from the Goon Squad",
-    "year": 2010,
-    "predictedRating": 4,
-    "predictedConfidence": 0.76,
-    "predictedAt": "2026-06-30T07:50:47.129Z",
+    "itemId": "cloud-atlas-2004",
+    "title": "Cloud Atlas",
+    "year": 2004,
+    "predictedRating": 1.7,
+    "predictedConfidence": 0.29,
+    "predictedAt": "2026-06-30T09:50:35.166Z",
     "ageDays": 0
   },
   "stalePredictions": [],

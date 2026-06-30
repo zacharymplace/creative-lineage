@@ -1,28 +1,28 @@
 # Outcome Calibration Report
 
-- Resolved outcomes: **3**
+- Resolved outcomes: **4**
 - Calibration ready: **yes**
 
 ## Overall
 
-- Mean error: **0.4**
-- Mean bias: **0.4**
+- Mean error: **0.3**
+- Mean bias: **0.3**
 - Bias direction: **underpredicting**
-- Rating adjustment: **0.4**
+- Rating adjustment: **0.3**
 - Confidence adjustment: **0.05**
-- Recommendation: Increase future predicted ratings by 0.4.
+- Recommendation: Increase future predicted ratings by 0.3.
 
 ## Domains
 
 ### book
 
-- Resolved: **1**
-- Mean error: **0.5**
-- Mean bias: **0.5**
+- Resolved: **2**
+- Mean error: **0.3**
+- Mean bias: **0.3**
 - Bias direction: **underpredicting**
-- Rating adjustment: **0.5**
+- Rating adjustment: **0.3**
 - Confidence adjustment: **0.05**
-- Recommendation: Increase future predicted ratings by 0.5.
+- Recommendation: Increase future predicted ratings by 0.3.
 
 ### film
 

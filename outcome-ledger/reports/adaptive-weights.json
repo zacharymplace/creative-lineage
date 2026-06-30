@@ -1,7 +1,47 @@
 {
   "ok": true,
-  "resolved": 3,
+  "resolved": 4,
   "signalWeights": [
+    {
+      "key": "genres:literary-fiction",
+      "observations": 2,
+      "meanError": 0.25,
+      "meanBias": 0.25,
+      "adjustment": 0.25,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "themes:memory",
+      "observations": 2,
+      "meanError": 0.25,
+      "meanBias": 0.25,
+      "adjustment": 0.25,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "modes:melancholy",
+      "observations": 2,
+      "meanError": 0.25,
+      "meanBias": 0.25,
+      "adjustment": 0.25,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "themes:identity",
+      "observations": 2,
+      "meanError": 0.25,
+      "meanBias": 0.25,
+      "adjustment": 0.25,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "publishers:Knopf",
+      "observations": 2,
+      "meanError": 0.25,
+      "meanBias": 0.25,
+      "adjustment": 0.25,
+      "confidence": "low-sample"
+    },
     {
       "key": "genres:indie-folk",
       "observations": 1,
@@ -24,46 +64,6 @@
       "meanError": 0.6,
       "meanBias": 0.6,
       "adjustment": 0.6,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "genres:literary-fiction",
-      "observations": 1,
-      "meanError": 0.5,
-      "meanBias": 0.5,
-      "adjustment": 0.5,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "themes:memory",
-      "observations": 1,
-      "meanError": 0.5,
-      "meanBias": 0.5,
-      "adjustment": 0.5,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "modes:melancholy",
-      "observations": 1,
-      "meanError": 0.5,
-      "meanBias": 0.5,
-      "adjustment": 0.5,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "themes:identity",
-      "observations": 1,
-      "meanError": 0.5,
-      "meanBias": 0.5,
-      "adjustment": 0.5,
-      "confidence": "low-sample"
-    },
-    {
-      "key": "publishers:Knopf",
-      "observations": 1,
-      "meanError": 0.5,
-      "meanBias": 0.5,
-      "adjustment": 0.5,
       "confidence": "low-sample"
     },
     {

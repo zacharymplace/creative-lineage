@@ -1,25 +1,25 @@
 {
   "ok": true,
-  "resolved": 3,
+  "resolved": 4,
   "calibrationReady": true,
   "overall": {
-    "resolved": 3,
-    "meanError": 0.4,
-    "meanBias": 0.4,
+    "resolved": 4,
+    "meanError": 0.3,
+    "meanBias": 0.3,
     "biasDirection": "underpredicting",
-    "ratingAdjustment": 0.4,
+    "ratingAdjustment": 0.3,
     "confidenceAdjustment": 0.05,
-    "recommendation": "Increase future predicted ratings by 0.4."
+    "recommendation": "Increase future predicted ratings by 0.3."
   },
   "domains": {
     "book": {
-      "resolved": 1,
-      "meanError": 0.5,
-      "meanBias": 0.5,
+      "resolved": 2,
+      "meanError": 0.3,
+      "meanBias": 0.3,
       "biasDirection": "underpredicting",
-      "ratingAdjustment": 0.5,
+      "ratingAdjustment": 0.3,
       "confidenceAdjustment": 0.05,
-      "recommendation": "Increase future predicted ratings by 0.5."
+      "recommendation": "Increase future predicted ratings by 0.3."
     },
     "film": {
       "resolved": 1,

@@ -174,8 +174,10 @@
       "ratingAdjustment": 0.5,
       "confidenceAdjustment": 0.05
     },
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T10:23:28.986Z",
+    "error": 0,
+    "surprise": "low"
   },
   {
     "id": "book:outline-2014:2026-06-30T08:20:48.202Z",

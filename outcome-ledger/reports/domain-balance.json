@@ -1,37 +1,35 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T10:20:14.866Z",
+  "generatedAt": "2026-06-30T10:23:37.576Z",
   "totals": {
     "predictions": 9,
-    "resolved": 3,
-    "unresolved": 6
+    "resolved": 4,
+    "unresolved": 5
   },
   "domains": {
     "book": {
       "predictions": 5,
-      "resolved": 1,
-      "unresolved": 4,
-      "resolvedShare": 0.333,
+      "resolved": 2,
+      "unresolved": 3,
+      "resolvedShare": 0.5,
       "calibrationEligible": false
     },
     "film": {
       "predictions": 2,
       "resolved": 1,
       "unresolved": 1,
-      "resolvedShare": 0.333,
+      "resolvedShare": 0.25,
       "calibrationEligible": false
     },
     "music": {
       "predictions": 2,
       "resolved": 1,
       "unresolved": 1,
-      "resolvedShare": 0.333,
+      "resolvedShare": 0.25,
       "calibrationEligible": false
     }
   },
-  "imbalance": 1,
-  "warnings": [
-    "book has 4 unresolved predictions."
-  ],
-  "recommendation": "Resolve outcomes in the weakest domains before trusting broad calibration."
+  "imbalance": 2,
+  "warnings": [],
+  "recommendation": "Domain balance is acceptable for the current sample."
 }
