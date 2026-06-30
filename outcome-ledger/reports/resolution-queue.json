@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "unresolved": 9,
+  "candidates": [
+    {
+      "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
+      "title": "A Visit from the Goon Squad",
+      "domain": "book",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
+      "title": "Carrie & Lowell",
+      "domain": "music",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
+      "title": "If Beale Street Could Talk",
+      "domain": "film",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+      "title": "A Visit from the Goon Squad",
+      "domain": "book",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
+      "title": "Outline",
+      "domain": "book",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+      "title": "The Road",
+      "domain": "book",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "film:prisoners-2013:2026-06-30T08:40:33.006Z",
+      "title": "Prisoners",
+      "domain": "film",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
+      "title": "Titanic Rising",
+      "domain": "music",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    },
+    {
+      "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+      "title": "Cloud Atlas",
+      "domain": "book",
+      "confidence": null,
+      "ageDays": 0,
+      "score": null,
+      "reason": "age 0d, confidence NaN"
+    }
+  ],
+  "next": {
+    "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
+    "title": "A Visit from the Goon Squad",
+    "domain": "book",
+    "confidence": null,
+    "ageDays": 0,
+    "score": null,
+    "reason": "age 0d, confidence NaN"
+  }
+}
