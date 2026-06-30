@@ -1,28 +1,12 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:38:29.049Z",
+  "generatedAt": "2026-06-30T13:41:39.798Z",
   "staleDays": 14,
-  "unresolved": 1,
+  "unresolved": 0,
   "stale": 0,
   "undated": 0,
-  "byDomain": {
-    "book": {
-      "unresolved": 1,
-      "stale": 0,
-      "undated": 0
-    }
-  },
-  "nextToResolve": {
-    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
-    "domain": "book",
-    "itemId": "cloud-atlas-2004",
-    "title": "Cloud Atlas",
-    "year": 2004,
-    "predictedRating": 1.7,
-    "predictedConfidence": 0.29,
-    "predictedAt": "2026-06-30T09:50:35.166Z",
-    "ageDays": 0
-  },
+  "byDomain": {},
+  "nextToResolve": null,
   "stalePredictions": [],
   "undatedPredictions": []
 }

@@ -1,8 +1,8 @@
 # Outcome Resolution Queue
 
-- Unresolved predictions: **1**
-- Next resolution: **Cloud Atlas**
+- Unresolved predictions: **0**
+- Next resolution: **None**
 
 ## Queue
 
-- **Cloud Atlas** — book, confidence 0.29, age 0d, score 29.00
+- None.

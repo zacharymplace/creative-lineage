@@ -1,24 +1,24 @@
 # Outcome Calibration Report
 
-- Resolved outcomes: **8**
+- Resolved outcomes: **9**
 - Calibration ready: **yes**
 
 ## Overall
 
-- Mean error: **0.5**
-- Mean bias: **0.5**
+- Mean error: **0.7**
+- Mean bias: **0.7**
 - Bias direction: **underpredicting**
 - Rating adjustment: **0.5**
-- Confidence adjustment: **0.05**
+- Confidence adjustment: **0**
 - Recommendation: Increase future predicted ratings by 0.5.
 
 ## Domains
 
 ### book
 
-- Resolved: **4**
-- Mean error: **0.6**
-- Mean bias: **0.6**
+- Resolved: **5**
+- Mean error: **0.9**
+- Mean bias: **0.9**
 - Bias direction: **underpredicting**
 - Rating adjustment: **0.5**
 - Confidence adjustment: **0**

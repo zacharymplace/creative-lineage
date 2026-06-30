@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:38:29.637Z",
+  "generatedAt": "2026-06-30T13:41:44.184Z",
   "counts": {
     "films": 15,
     "ratings": 12,
@@ -26,15 +26,7 @@
     },
     "priorityScore": 79.4
   },
-  "nextResolution": {
-    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
-    "title": "Cloud Atlas",
-    "domain": "book",
-    "confidence": 0.29,
-    "ageDays": 0,
-    "score": 28.999999999999996,
-    "reason": "age 0d, confidence 0.29"
-  },
+  "nextResolution": null,
   "topRecommendations": [
     {
       "title": "If Beale Street Could Talk",

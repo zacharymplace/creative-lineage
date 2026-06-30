@@ -2,20 +2,21 @@
   "ok": true,
   "status": "attention",
   "blockers": [
-    "domain imbalance"
+    "domain imbalance",
+    "confidence warnings"
   ],
   "summary": {
     "predictions": 9,
-    "resolved": 8,
-    "unresolved": 1,
+    "resolved": 9,
+    "unresolved": 0,
     "calibrationReady": true,
     "stale": 0,
     "undated": 0,
     "domainWarnings": 1,
-    "confidenceWarnings": 0,
+    "confidenceWarnings": 1,
     "highConfidenceWrong": 0,
-    "attributedSignals": 21,
-    "adaptiveSignals": 21
+    "attributedSignals": 22,
+    "adaptiveSignals": 22
   },
   "nextActions": [
     "Restore missing source reports before trusting the dashboard."

@@ -1,24 +1,6 @@
 {
   "ok": true,
-  "unresolved": 1,
-  "candidates": [
-    {
-      "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
-      "title": "Cloud Atlas",
-      "domain": "book",
-      "confidence": 0.29,
-      "ageDays": 0,
-      "score": 28.999999999999996,
-      "reason": "age 0d, confidence 0.29"
-    }
-  ],
-  "next": {
-    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
-    "title": "Cloud Atlas",
-    "domain": "book",
-    "confidence": 0.29,
-    "ageDays": 0,
-    "score": 28.999999999999996,
-    "reason": "age 0d, confidence 0.29"
-  }
+  "unresolved": 0,
+  "candidates": [],
+  "next": null
 }

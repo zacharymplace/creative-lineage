@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:38:29.255Z",
-  "resolved": 8,
+  "generatedAt": "2026-06-30T13:41:40.031Z",
+  "resolved": 9,
   "buckets": {
     "high": {
       "predictions": 3,
@@ -16,15 +16,17 @@
       "overconfident": 0
     },
     "low": {
-      "predictions": 1,
-      "meanError": 1.4,
-      "meanConfidence": 0.47,
+      "predictions": 2,
+      "meanError": 1.85,
+      "meanConfidence": 0.38,
       "overconfident": 0
     }
   },
   "highConfidenceWrong": [],
-  "warnings": [],
-  "recommendation": "Confidence accuracy is acceptable for the current sample.",
+  "warnings": [
+    "low confidence bucket has high mean error (1.85)."
+  ],
+  "recommendation": "Lower confidence or improve signal weighting before trusting high-confidence predictions.",
   "rows": [
     {
       "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
@@ -120,6 +122,18 @@
       "predictedConfidence": 0.5,
       "confidenceBucket": "medium",
       "error": 0.9,
+      "overconfident": false
+    },
+    {
+      "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+      "domain": "book",
+      "itemId": "cloud-atlas-2004",
+      "title": "Cloud Atlas",
+      "predictedRating": 1.7,
+      "actualRating": 4,
+      "predictedConfidence": 0.29,
+      "confidenceBucket": "low",
+      "error": 2.3,
       "overconfident": false
     }
   ]

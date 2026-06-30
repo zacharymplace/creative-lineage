@@ -1,21 +1,21 @@
 {
   "ok": true,
-  "resolved": 8,
+  "resolved": 9,
   "calibrationReady": true,
   "overall": {
-    "resolved": 8,
-    "meanError": 0.5,
-    "meanBias": 0.5,
+    "resolved": 9,
+    "meanError": 0.7,
+    "meanBias": 0.7,
     "biasDirection": "underpredicting",
     "ratingAdjustment": 0.5,
-    "confidenceAdjustment": 0.05,
+    "confidenceAdjustment": 0,
     "recommendation": "Increase future predicted ratings by 0.5."
   },
   "domains": {
     "book": {
-      "resolved": 4,
-      "meanError": 0.6,
-      "meanBias": 0.6,
+      "resolved": 5,
+      "meanError": 0.9,
+      "meanBias": 0.9,
       "biasDirection": "underpredicting",
       "ratingAdjustment": 0.5,
       "confidenceAdjustment": 0,

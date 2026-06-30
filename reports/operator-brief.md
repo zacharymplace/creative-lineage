@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T13:38:29.637Z
+Generated: 2026-06-30T13:41:44.184Z
 
 ## Status
 
@@ -40,12 +40,7 @@ Generated: 2026-06-30T13:38:29.637Z
 
 ## Outcome resolution queue
 
-- Next resolution: **Cloud Atlas**
-- Domain: **book**
-- Confidence: **0.29**
-- Age: **0d**
-- Queue score: **29.00**
-- Source: `outcome-ledger/reports/resolution-queue.json`
+- No unresolved outcome resolution candidate found.
 
 ## Recommended next action
 

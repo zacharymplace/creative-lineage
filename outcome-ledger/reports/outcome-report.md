@@ -1,9 +1,9 @@
 # Outcome Ledger Report
 
 - Predictions: **9**
-- Resolved: **8**
-- Unresolved: **1**
-- Mean prediction error: **0.5**
+- Resolved: **9**
+- Unresolved: **0**
+- Mean prediction error: **0.7**
 
 ## Latest prediction
 
@@ -11,7 +11,7 @@
 - Item: **Cloud Atlas (2004)**
 - Predicted rating: **1.7/5**
 - Predicted confidence: **0.29**
-- Actual rating: **unresolved**
+- Actual rating: **4**
 
 ## Resolved predictions
 
@@ -23,3 +23,4 @@
 - **The Road** — predicted 2.6/5, actual 4/5, error 1.4, surprise medium
 - **Prisoners** — predicted 3.8/5, actual 4/5, error 0.2, surprise low
 - **Titanic Rising** — predicted 3.1/5, actual 4/5, error 0.9, surprise medium
+- **Cloud Atlas** — predicted 1.7/5, actual 4/5, error 2.3, surprise high

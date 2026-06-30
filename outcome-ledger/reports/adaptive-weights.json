@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "resolved": 8,
+  "resolved": 9,
   "signalWeights": [
     {
       "key": "genres:literary-fiction",
-      "observations": 4,
-      "meanError": 0.57,
-      "meanBias": 0.57,
-      "adjustment": 0.57,
+      "observations": 5,
+      "meanError": 0.92,
+      "meanBias": 0.92,
+      "adjustment": 0.92,
       "confidence": "ready"
     },
     {
@@ -56,6 +56,14 @@
       "meanError": 0.1,
       "meanBias": 0.1,
       "adjustment": 0.1,
+      "confidence": "low-sample"
+    },
+    {
+      "key": "genres:speculative-fiction",
+      "observations": 1,
+      "meanError": 2.3,
+      "meanBias": 2.3,
+      "adjustment": 2.3,
       "confidence": "low-sample"
     },
     {

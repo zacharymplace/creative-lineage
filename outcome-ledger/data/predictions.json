@@ -447,7 +447,9 @@
       "skipped": 3,
       "reason": "Skipped 3 candidate(s) with unresolved predictions."
     },
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T13:41:32.085Z",
+    "error": 2.3,
+    "surprise": "high"
   }
 ]

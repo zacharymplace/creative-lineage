@@ -2,8 +2,8 @@
 
 - Status: **attention**
 - Predictions: **9**
-- Resolved: **8**
-- Unresolved: **1**
+- Resolved: **9**
+- Unresolved: **0**
 - Calibration ready: **yes**
 
 ## Health
@@ -11,17 +11,18 @@
 - Stale predictions: **0**
 - Undated predictions: **0**
 - Domain warnings: **1**
-- Confidence warnings: **0**
+- Confidence warnings: **1**
 - High-confidence misses: **0**
 
 ## Signal system
 
-- Attributed signals: **21**
-- Adaptive weighted signals: **21**
+- Attributed signals: **22**
+- Adaptive weighted signals: **22**
 
 ## Blockers
 
 - domain imbalance
+- confidence warnings
 
 ## Next actions
 
