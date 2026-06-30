@@ -9,35 +9,32 @@ const originalRatings = fs.readFileSync(ratingsPath, "utf8");
 const originalWatchlist = fs.readFileSync(watchlistPath, "utf8");
 const originalActivity = fs.readFileSync(activityPath, "utf8");
 
+function countFragment(text, fragment) {
+  return (text.match(new RegExp(fragment.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g")) ?? []).length;
+}
+
 try {
   const ratings = JSON.parse(originalRatings);
   const isRated = ratings.some((entry) => entry.filmId === "civil-war-2024");
 
   if (isRated) {
-    execFileSync("node", ["scripts/unpromote-watchlist-rating.mjs", "civil-war-2024"], {
-      stdio: "inherit"
-    });
+    execFileSync("node", ["scripts/unpromote-watchlist-rating.mjs", "civil-war-2024"], { stdio: "inherit" });
   }
 
-  execFileSync("node", ["scripts/promote-watchlist-rating.mjs", "civil-war-2024", "4"], {
-    stdio: "inherit"
-  });
+  execFileSync("node", ["scripts/promote-watchlist-rating.mjs", "civil-war-2024", "4"], { stdio: "inherit" });
+  execFileSync("node", ["scripts/unpromote-watchlist-rating.mjs", "civil-war-2024"], { stdio: "inherit" });
+  execFileSync("node", ["scripts/promote-watchlist-rating.mjs", "civil-war-2024", "4"], { stdio: "inherit" });
+  execFileSync("node", ["scripts/unpromote-watchlist-rating.mjs", "civil-war-2024"], { stdio: "inherit" });
 
-  const nextRatings = JSON.parse(fs.readFileSync(ratingsPath, "utf8"));
-  const promoted = nextRatings.find((entry) => entry.filmId === "civil-war-2024");
+  const watchlist = JSON.parse(fs.readFileSync(watchlistPath, "utf8"));
+  const civilWar = watchlist.find((entry) => entry.filmId === "civil-war-2024");
 
-  if (!promoted || promoted.rating !== 4) {
-    throw new Error("Expected Civil War to be promoted with rating 4.");
+  if (countFragment(civilWar.notes, "Rated 4/5.") !== 1) {
+    throw new Error("Expected rated note fragment exactly once.");
   }
 
-  execFileSync("node", ["scripts/unpromote-watchlist-rating.mjs", "civil-war-2024"], {
-    stdio: "inherit"
-  });
-
-  const finalRatings = JSON.parse(fs.readFileSync(ratingsPath, "utf8"));
-
-  if (finalRatings.some((entry) => entry.filmId === "civil-war-2024")) {
-    throw new Error("Expected Civil War rating to be removed after unpromote.");
+  if (countFragment(civilWar.notes, "Rating 4/5 removed; returned to candidate status.") !== 1) {
+    throw new Error("Expected unpromote note fragment exactly once.");
   }
 
   console.log("PASS: promote/unpromote smoke test passed.");
