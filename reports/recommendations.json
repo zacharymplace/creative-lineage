@@ -4,8 +4,8 @@
     "year": 2018,
     "lineageScore": 64,
     "tagScore": 7.2,
-    "questionnaireBoost": 28,
-    "totalScore": 70.4,
+    "questionnaireBoost": 28.8,
+    "totalScore": 70.5,
     "confidence": "B",
     "lineageReasons": [
       {
@@ -82,8 +82,8 @@
     "year": 2013,
     "lineageScore": 41.2,
     "tagScore": 12.4,
-    "questionnaireBoost": 28,
-    "totalScore": 50.2,
+    "questionnaireBoost": 28.8,
+    "totalScore": 50.3,
     "confidence": "C",
     "lineageReasons": [
       {
@@ -125,8 +125,8 @@
     "year": 2010,
     "lineageScore": 25.2,
     "tagScore": 13.6,
-    "questionnaireBoost": 28,
-    "totalScore": 34.8,
+    "questionnaireBoost": 28.8,
+    "totalScore": 34.9,
     "confidence": "D",
     "lineageReasons": [
       {

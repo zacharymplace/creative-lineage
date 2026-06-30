@@ -31,9 +31,9 @@
 
 ## Top Recommendations
 
-- **If Beale Street Could Talk (2018)** — confidence B; score 70.4
-- **Prisoners (2013)** — confidence C; score 50.2
-- **Incendies (2010)** — confidence D; score 34.8
+- **If Beale Street Could Talk (2018)** — confidence B; score 70.5
+- **Prisoners (2013)** — confidence C; score 50.3
+- **Incendies (2010)** — confidence D; score 34.9
 
 ## Recent Activity
 

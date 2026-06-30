@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:58:54.282Z",
+  "generatedAt": "2026-06-30T14:00:13.803Z",
   "counts": {
     "films": 15,
     "ratings": 12,
     "recommendations": 3,
     "watchlistCandidates": 4,
-    "questionnaireResponses": 2
+    "questionnaireResponses": 3
   },
   "nextWatch": {
     "filmId": "if-beale-street-could-talk-2018",
@@ -16,7 +16,7 @@
     "title": "If Beale Street Could Talk",
     "year": 2018,
     "confidence": "B",
-    "totalScore": 70.4,
+    "totalScore": 70.5,
     "lineageScore": 64,
     "tagScore": 7.2,
     "strongestSignal": {
@@ -24,7 +24,7 @@
       "role": "Director",
       "score": 9
     },
-    "priorityScore": 79.4
+    "priorityScore": 79.5
   },
   "nextResolution": null,
   "topRecommendations": [
@@ -33,8 +33,8 @@
       "year": 2018,
       "lineageScore": 64,
       "tagScore": 7.2,
-      "questionnaireBoost": 28,
-      "totalScore": 70.4,
+      "questionnaireBoost": 28.8,
+      "totalScore": 70.5,
       "confidence": "B",
       "lineageReasons": [
         {
@@ -111,8 +111,8 @@
       "year": 2013,
       "lineageScore": 41.2,
       "tagScore": 12.4,
-      "questionnaireBoost": 28,
-      "totalScore": 50.2,
+      "questionnaireBoost": 28.8,
+      "totalScore": 50.3,
       "confidence": "C",
       "lineageReasons": [
         {
@@ -154,8 +154,8 @@
       "year": 2010,
       "lineageScore": 25.2,
       "tagScore": 13.6,
-      "questionnaireBoost": 28,
-      "totalScore": 34.8,
+      "questionnaireBoost": 28.8,
+      "totalScore": 34.9,
       "confidence": "D",
       "lineageReasons": [
         {
@@ -203,10 +203,10 @@
     "direction": 5,
     "writing": 4.5,
     "cinematography": 4.5,
-    "editing": 3.5,
-    "scoreSound": 3.5,
-    "actingCasting": 4,
-    "productionDesign": 3
+    "editing": 3.67,
+    "scoreSound": 3.67,
+    "actingCasting": 4.17,
+    "productionDesign": 3.33
   },
   "nextAction": "Watch If Beale Street Could Talk (2018), then run questionnaire:add to capture contributor-specific signals."
 }

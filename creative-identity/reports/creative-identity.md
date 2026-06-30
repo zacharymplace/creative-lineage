@@ -1,13 +1,13 @@
 # Creative Identity
 
-Generated: 2026-06-30T13:58:48.822Z
+Generated: 2026-06-30T14:00:08.542Z
 
 ## Core creative traits
 
 - **auteur-led craft** — score 19.5
-- **emotional intimacy** — score 18.5
-- **replayable emotional worlds** — score 17.5
-- **atmosphere and texture** — score 17.0
+- **emotional intimacy** — score 18.7
+- **replayable emotional worlds** — score 17.8
+- **atmosphere and texture** — score 17.2
 
 ## High-affinity contributors
 

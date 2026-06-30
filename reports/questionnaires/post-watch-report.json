@@ -18,6 +18,23 @@
       "year": 2017
     },
     {
+      "filmId": "if-beale-street-could-talk-2018",
+      "watchedAt": "2026-06-30",
+      "overallRating": 4,
+      "contributorSignals": {
+        "direction": 5,
+        "writing": 4.5,
+        "cinematography": 4.5,
+        "editing": 4,
+        "scoreSound": 4,
+        "actingCasting": 4.5,
+        "productionDesign": 4
+      },
+      "notes": "Post-watch response captured from recommended watch queue.",
+      "title": "If Beale Street Could Talk",
+      "year": 2018
+    },
+    {
       "filmId": "prisoners-2013",
       "watchedAt": "2026-06-30",
       "overallRating": 4,
@@ -39,9 +56,9 @@
     "direction": 5,
     "writing": 4.5,
     "cinematography": 4.5,
-    "editing": 3.5,
-    "scoreSound": 3.5,
-    "actingCasting": 4,
-    "productionDesign": 3
+    "editing": 3.67,
+    "scoreSound": 3.67,
+    "actingCasting": 4.17,
+    "productionDesign": 3.33
   }
 }

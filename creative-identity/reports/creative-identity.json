@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:58:48.822Z",
+  "generatedAt": "2026-06-30T14:00:08.542Z",
   "inputs": {
     "filmSignals": 0,
-    "filmQuestionnaireResponses": 2,
+    "filmQuestionnaireResponses": 3,
     "musicSignals": 12,
     "musicQuestionnaireResponses": 1
   },
@@ -14,15 +14,15 @@
     },
     {
       "trait": "emotional intimacy",
-      "score": 18.5
+      "score": 18.7
     },
     {
       "trait": "replayable emotional worlds",
-      "score": 17.5
+      "score": 17.8
     },
     {
       "trait": "atmosphere and texture",
-      "score": 17
+      "score": 17.2
     }
   ],
   "highAffinityContributors": [
