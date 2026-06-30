@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run book:check && npm run outcome:check",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check && npm run test:music-next && npm run identity:build && npm run book:check && npm run book:check && npm run outcome:check && npm run test:outcome-ledger",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -56,7 +56,8 @@
     "outcome:predict:book": "node outcome-ledger/scripts/predict-next-book.mjs",
     "outcome:record": "node outcome-ledger/scripts/record-outcome.mjs",
     "outcome:report": "node outcome-ledger/scripts/build-outcome-report.mjs",
-    "outcome:check": "npm run outcome:report"
+    "outcome:check": "npm run outcome:report",
+    "test:outcome-ledger": "node tests/outcome-ledger-smoke.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
