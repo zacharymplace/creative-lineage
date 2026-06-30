@@ -1,0 +1,109 @@
+import fs from "node:fs";
+import { execFileSync } from "node:child_process";
+
+function readJson(path, fallback) {
+  return fs.existsSync(path)
+    ? JSON.parse(fs.readFileSync(path, "utf8"))
+    : fallback;
+}
+
+execFileSync("node", ["scripts/build-watchlist-priority.mjs"], { stdio: "pipe" });
+execFileSync("node", ["scripts/build-import-status.mjs"], { stdio: "pipe" });
+execFileSync("node", ["scripts/build-questionnaire-report.mjs"], { stdio: "pipe" });
+execFileSync("node", ["scripts/recommend-films.mjs"], { stdio: "pipe" });
+
+const films = readJson("data/films.json", []);
+const ratings = readJson("data/ratings.json", []);
+const recommendations = readJson("reports/recommendations.json", []);
+const priorities = readJson("reports/watchlist-priority.json", []);
+const imports = readJson("reports/import-status.json", []);
+const questionnaire = readJson("reports/questionnaires/post-watch-report.json", {
+  responses: [],
+  aggregate: {}
+});
+
+const nextWatch = priorities[0] ?? null;
+
+const brief = {
+  ok: true,
+  generatedAt: new Date().toISOString(),
+  counts: {
+    films: films.length,
+    ratings: ratings.length,
+    recommendations: recommendations.length,
+    watchlistCandidates: priorities.length,
+    questionnaireResponses: questionnaire.responses.length
+  },
+  nextWatch,
+  topRecommendations: recommendations.slice(0, 3),
+  imports,
+  questionnaireAggregate: questionnaire.aggregate,
+  nextAction: nextWatch
+    ? `Watch ${nextWatch.title} (${nextWatch.year}), then run questionnaire:add to capture contributor-specific signals.`
+    : "Add more candidate films or ratings to restore the recommendation queue."
+};
+
+const lines = [
+  "# Creative Lineage Operator Brief",
+  "",
+  `Generated: ${brief.generatedAt}`,
+  "",
+  "## Status",
+  "",
+  `- Films: **${brief.counts.films}**`,
+  `- Ratings: **${brief.counts.ratings}**`,
+  `- Recommendations: **${brief.counts.recommendations}**`,
+  `- Watchlist candidates: **${brief.counts.watchlistCandidates}**`,
+  `- Questionnaire responses: **${brief.counts.questionnaireResponses}**`,
+  "",
+  "## Next watch",
+  ""
+];
+
+if (nextWatch) {
+  lines.push(`**${nextWatch.title} (${nextWatch.year})**`);
+  lines.push("");
+  lines.push(`- Priority score: **${nextWatch.priorityScore}**`);
+  lines.push(`- Confidence: **${nextWatch.confidence}**`);
+} else {
+  lines.push("No next watch available.");
+}
+
+lines.push("");
+lines.push("## Top recommendations");
+lines.push("");
+
+for (const item of brief.topRecommendations) {
+  lines.push(`- **${item.title} (${item.year})** — confidence ${item.confidence}; score ${item.totalScore}`);
+}
+
+lines.push("");
+lines.push("## Import readiness");
+lines.push("");
+
+for (const adapter of imports) {
+  lines.push(`- **${adapter.adapter}** — preview: ${adapter.preview ? "yes" : "no"}, apply: ${adapter.apply ? "yes" : "no"}, guarded: ${adapter.guarded ? "yes" : "no"}`);
+}
+
+lines.push("");
+lines.push("## Questionnaire signal summary");
+lines.push("");
+
+for (const [key, value] of Object.entries(brief.questionnaireAggregate)) {
+  lines.push(`- ${key}: **${value}**`);
+}
+
+lines.push("");
+lines.push("## Recommended next action");
+lines.push("");
+lines.push(brief.nextAction);
+
+fs.writeFileSync("reports/operator-brief.json", JSON.stringify(brief, null, 2) + "\n");
+fs.writeFileSync("reports/operator-brief.md", lines.join("\n") + "\n");
+
+console.log(JSON.stringify({
+  ok: true,
+  report: "reports/operator-brief.md",
+  json: "reports/operator-brief.json",
+  nextAction: brief.nextAction
+}, null, 2));
