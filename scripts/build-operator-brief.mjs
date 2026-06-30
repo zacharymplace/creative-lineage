@@ -47,6 +47,8 @@ const brief = {
   imports,
   questionnaireAggregate: questionnaire.aggregate,
   interestStatus,
+  interestSummary,
+  interestNext,
   nextAction: nextWatch
     ? `Watch ${nextWatch.title} (${nextWatch.year}), then run questionnaire:add to capture contributor-specific signals.`
     : "Add more candidate films or ratings to restore the recommendation queue."
