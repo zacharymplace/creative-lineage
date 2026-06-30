@@ -16,7 +16,11 @@
     "lineage:watchlist": "node scripts/build-watchlist.mjs",
     "lineage:contributors": "node scripts/build-contributor-index.mjs",
     "lineage:contributor": "node scripts/show-contributor.mjs",
-    "lineage:graph": "node scripts/build-lineage-graph.mjs"
+    "lineage:graph": "node scripts/build-lineage-graph.mjs",
+    "test:graph-shape": "node tests/graph-shape-smoke.mjs",
+    "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
+    "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
