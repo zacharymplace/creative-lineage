@@ -1,0 +1,32 @@
+[
+  {
+    "source": "letterboxd",
+    "title": "The Zone of Interest",
+    "year": 2023,
+    "rating": 4,
+    "uri": "https://boxd.it/example-zone",
+    "matched": true,
+    "filmId": "the-zone-of-interest-2023",
+    "normalizedRating": 4
+  },
+  {
+    "source": "letterboxd",
+    "title": "High Life",
+    "year": 2018,
+    "rating": 3.5,
+    "uri": "https://boxd.it/example-high-life",
+    "matched": true,
+    "filmId": "high-life-2018",
+    "normalizedRating": 3.5
+  },
+  {
+    "source": "letterboxd",
+    "title": "Enemy",
+    "year": 2013,
+    "rating": 4,
+    "uri": "https://boxd.it/example-enemy",
+    "matched": true,
+    "filmId": "enemy-2013",
+    "normalizedRating": 4
+  }
+]
