@@ -394,5 +394,50 @@
     },
     "actualRating": null,
     "outcomeAt": null
+  },
+  {
+    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+    "domain": "book",
+    "itemId": "cloud-atlas-2004",
+    "title": "Cloud Atlas",
+    "year": 2004,
+    "predictedRating": 1.7,
+    "predictedConfidence": 0.29,
+    "confidence": "C",
+    "score": 24,
+    "strongestSignal": {
+      "category": "genres",
+      "value": "literary-fiction",
+      "signalScore": 19
+    },
+    "reasoning": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "genres",
+        "value": "speculative-fiction",
+        "signalScore": 5
+      }
+    ],
+    "predictedAt": "2026-06-30T09:50:35.166Z",
+    "adaptiveWeightsApplied": {
+      "matchedSignals": 1,
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.01
+    },
+    "calibrationApplied": {
+      "domain": "book",
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.05
+    },
+    "selection": {
+      "skipped": 3,
+      "reason": "Skipped 3 candidate(s) with unresolved predictions."
+    },
+    "actualRating": null,
+    "outcomeAt": null
   }
 ]

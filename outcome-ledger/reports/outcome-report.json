@@ -1,58 +1,50 @@
 {
   "ok": true,
-  "predictions": 8,
+  "predictions": 9,
   "resolved": 3,
-  "unresolved": 5,
+  "unresolved": 6,
   "meanError": 0.4,
   "latestPrediction": {
-    "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
-    "domain": "music",
-    "itemId": "titanic-rising-2019",
-    "title": "Titanic Rising",
-    "year": 2019,
-    "artists": [
-      "Weyes Blood"
-    ],
-    "predictedRating": 3.1,
-    "predictedConfidence": 0.5,
+    "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",
+    "domain": "book",
+    "itemId": "cloud-atlas-2004",
+    "title": "Cloud Atlas",
+    "year": 2004,
+    "predictedRating": 1.7,
+    "predictedConfidence": 0.29,
     "confidence": "C",
-    "score": 25,
+    "score": 24,
     "strongestSignal": {
-      "category": "moods",
-      "value": "melancholy",
-      "signalScore": 12
+      "category": "genres",
+      "value": "literary-fiction",
+      "signalScore": 19
     },
     "reasoning": [
       {
-        "category": "moods",
-        "value": "melancholy",
-        "signalScore": 12
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
       },
       {
         "category": "genres",
-        "value": "baroque-pop",
-        "signalScore": 9
-      },
-      {
-        "category": "labels",
-        "value": "Sub Pop",
-        "signalScore": 4
+        "value": "speculative-fiction",
+        "signalScore": 5
       }
     ],
-    "predictedAt": "2026-06-30T08:40:33.724Z",
+    "predictedAt": "2026-06-30T09:50:35.166Z",
     "adaptiveWeightsApplied": {
-      "matchedSignals": 0,
-      "ratingAdjustment": 0,
-      "confidenceAdjustment": 0
+      "matchedSignals": 1,
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.01
     },
     "calibrationApplied": {
-      "domain": "music",
-      "ratingAdjustment": 0,
-      "confidenceAdjustment": 0
+      "domain": "book",
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.05
     },
     "selection": {
-      "skipped": 1,
-      "reason": "Skipped 1 candidate(s) with unresolved predictions."
+      "skipped": 3,
+      "reason": "Skipped 3 candidate(s) with unresolved predictions."
     },
     "actualRating": null,
     "outcomeAt": null

@@ -1,16 +1,16 @@
 # Outcome Ledger Report
 
-- Predictions: **8**
+- Predictions: **9**
 - Resolved: **3**
-- Unresolved: **5**
+- Unresolved: **6**
 - Mean prediction error: **0.4**
 
 ## Latest prediction
 
-- Domain: **music**
-- Item: **Titanic Rising (2019)**
-- Predicted rating: **3.1/5**
-- Predicted confidence: **0.5**
+- Domain: **book**
+- Item: **Cloud Atlas (2004)**
+- Predicted rating: **1.7/5**
+- Predicted confidence: **0.29**
 - Actual rating: **unresolved**
 
 ## Resolved predictions
