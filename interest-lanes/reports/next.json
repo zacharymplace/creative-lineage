@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T15:47:42.942Z",
+  "source": "interest-lanes/reports/summary.json",
+  "next": {
+    "id": "film",
+    "name": "Film",
+    "status": "active",
+    "priority": 0,
+    "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+    "nextCandidate": null,
+    "source": null
+  },
+  "candidates": [
+    {
+      "id": "film",
+      "name": "Film",
+      "status": "active",
+      "priority": 0,
+      "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "nextCandidate": null,
+      "source": null
+    },
+    {
+      "id": "physical-builds-robots",
+      "name": "Physical Builds / Robots",
+      "status": "active",
+      "priority": 1,
+      "nextAction": "Install home cameras, then run the first property inspection mission.",
+      "nextCandidate": {
+        "title": "Inspect property",
+        "id": "inspect-property",
+        "priority": 5,
+        "devices": [
+          "dji-neo",
+          "home-cameras"
+        ]
+      },
+      "source": "interest-lanes/physical-builds/reports/status.json"
+    },
+    {
+      "id": "food-restaurants",
+      "name": "Food / Restaurants",
+      "status": "external-active",
+      "priority": 2,
+      "nextAction": "Connect TasteGraph status output into the interest lane registry.",
+      "nextCandidate": null,
+      "source": null
+    },
+    {
+      "id": "places-trips",
+      "name": "Places / Weekend Trips",
+      "status": "active",
+      "priority": 3,
+      "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
+      "nextCandidate": {
+        "title": "Galena",
+        "reason": "Historic walkable weekend destination."
+      },
+      "source": "interest-lanes/places/reports/status.json"
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "status": "active",
+      "priority": 4,
+      "nextAction": "Play Outer Wilds, then capture completion/design signals.",
+      "nextCandidate": {
+        "id": "outer-wilds-2019",
+        "title": "Outer Wilds",
+        "year": 2019,
+        "reason": "High-signal exploration and knowledge-loop design."
+      },
+      "source": "interest-lanes/games/reports/status.json"
+    },
+    {
+      "id": "graphic-tees-visual-culture",
+      "name": "Graphic Tees / Visual Culture",
+      "status": "active",
+      "priority": 5,
+      "nextAction": "Create the screenwear source list and tee wishlist.",
+      "nextCandidate": {
+        "id": "seed-screenwear-source-list",
+        "title": "Create screenwear source list",
+        "reason": "Track sites and search patterns for tees and wardrobe references from film and TV."
+      },
+      "source": "interest-lanes/visual-culture/reports/status.json"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "status": "active",
+      "priority": 6,
+      "nextAction": "Use the next music recommendation after the film queue is stable.",
+      "nextCandidate": null,
+      "source": null
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "status": "active",
+      "priority": 7,
+      "nextAction": "Use the next book recommendation when the film lane needs rest.",
+      "nextCandidate": null,
+      "source": null
+    }
+  ]
+}
