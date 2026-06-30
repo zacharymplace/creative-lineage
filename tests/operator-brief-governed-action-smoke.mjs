@@ -23,7 +23,7 @@ for (const key of [
   if (!(key in action)) throw new Error(`governedAction missing ${key}.`);
 }
 
-if (!["rotate", "continue"].includes(action.mode)) {
+if (!["human-approved-rotation", "human-approved-action"].includes(action.mode)) {
   throw new Error(`invalid governedAction mode: ${action.mode}`);
 }
 
