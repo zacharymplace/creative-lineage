@@ -4,7 +4,7 @@
 
 Status: **candidate**
 Confidence: **B**
-Total score: **67.6**
+Total score: **70.2**
 Lineage score: **64**
 Tag score: **7.2**
 Source: Creative Lineage recommendation
@@ -15,7 +15,7 @@ Notes: Strong Barry Jenkins / Plan B / Moonlight lineage match.
 
 Status: **candidate**
 Confidence: **C**
-Total score: **47.4**
+Total score: **50**
 Lineage score: **41.2**
 Tag score: **12.4**
 Source: Creative Lineage recommendation
@@ -26,7 +26,7 @@ Notes: Strong Denis Villeneuve / Jóhann Jóhannsson signal.
 
 Status: **candidate**
 Confidence: **D**
-Total score: **32**
+Total score: **34.6**
 Lineage score: **25.2**
 Tag score: **13.6**
 Source: Creative Lineage intake

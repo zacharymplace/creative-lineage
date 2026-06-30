@@ -2,6 +2,14 @@ import fs from "node:fs";
 
 const films = JSON.parse(fs.readFileSync("data/films.json", "utf8"));
 const ratings = JSON.parse(fs.readFileSync("data/ratings.json", "utf8"));
+const questionnaireReport = fs.existsSync("reports/questionnaires/post-watch-report.json")
+  ? JSON.parse(fs.readFileSync("reports/questionnaires/post-watch-report.json", "utf8"))
+  : { aggregate: {} };
+
+const questionnaireBoost = Math.round(
+  Object.values(questionnaireReport.aggregate ?? {})
+    .reduce((sum, value) => sum + Number(value || 0), 0) * 10
+) / 10;
 
 const filmById = new Map(films.map((film) => [film.id, film]));
 const ratedIds = new Set(ratings.map((rating) => rating.filmId));
@@ -79,13 +87,14 @@ const recommendations = films
       }
     }
 
-    const totalScore = lineageScore + tagScore * 0.5;
+    const totalScore = lineageScore + tagScore * 0.5 + questionnaireBoost * 0.1;
 
     return {
       title: film.title,
       year: film.year,
       lineageScore: round1(lineageScore),
       tagScore: round1(tagScore),
+      questionnaireBoost: round1(questionnaireBoost),
       totalScore: round1(totalScore),
       confidence: confidenceGrade(totalScore, lineageReasons.length),
       lineageReasons: lineageReasons.sort((a, b) => b.signalScore - a.signalScore),
@@ -107,6 +116,7 @@ if (recommendations.length === 0) {
     lines.push(`Total score: **${film.totalScore.toFixed(1)}**`);
     lines.push(`Lineage score: **${film.lineageScore.toFixed(1)}**`);
     lines.push(`Tag score: **${film.tagScore.toFixed(1)}**`);
+    lines.push(`Questionnaire boost: **${film.questionnaireBoost.toFixed(1)}**`);
     lines.push("");
     lines.push("Lineage reasons:");
     for (const reason of film.lineageReasons.slice(0, 8)) {
