@@ -1,4 +1,11 @@
 import fs from "node:fs";
+
+const resolutionQueuePath = "outcome-ledger/reports/resolution-queue.json";
+
+function readJsonIfExists(path) {
+  if (!fs.existsSync(path)) return null;
+  return JSON.parse(fs.readFileSync(path, "utf8"));
+}
 import { execFileSync } from "node:child_process";
 
 function readJson(path, fallback) {
@@ -97,6 +104,20 @@ lines.push("");
 lines.push("## Recommended next action");
 lines.push("");
 lines.push(brief.nextAction);
+
+lines.push("");
+lines.push("## Outcome resolution queue");
+lines.push("");
+if (nextResolution) {
+  lines.push(`- Next resolution: **${nextResolution.title}**`);
+  lines.push(`- Domain: **${nextResolution.domain}**`);
+  lines.push(`- Confidence: **${nextResolution.confidence}**`);
+  lines.push(`- Age: **${nextResolution.ageDays}d**`);
+  lines.push(`- Queue score: **${nextResolution.score}**`);
+  lines.push(`- Source: \`${resolutionQueuePath}\``);
+} else {
+  lines.push("- No unresolved outcome resolution candidate found.");
+}
 
 fs.writeFileSync("reports/operator-brief.json", JSON.stringify(brief, null, 2) + "\n");
 fs.writeFileSync("reports/operator-brief.md", lines.join("\n") + "\n");
