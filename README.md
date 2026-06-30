@@ -19,3 +19,7 @@ npm run check
 npm run lineage:profile
 npm run lineage:recommend
 ```
+
+## Operating loop
+
+See [`docs/operating-loop.md`](docs/operating-loop.md) for the end-to-end workflow, commands, reports, and guardrails.
