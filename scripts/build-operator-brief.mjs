@@ -114,7 +114,7 @@ if (nextResolution) {
   lines.push(`- Domain: **${nextResolution.domain}**`);
   lines.push(`- Confidence: **${nextResolution.confidence}**`);
   lines.push(`- Age: **${nextResolution.ageDays}d**`);
-  lines.push(`- Queue score: **${nextResolution.score}**`);
+  lines.push(`- Queue score: **${Number(nextResolution.score).toFixed(2)}**`);
   lines.push(`- Source: \`${resolutionQueuePath}\``);
 } else {
   lines.push("- No unresolved outcome resolution candidate found.");

@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-06-30T13:32:21.467Z
+Generated: 2026-06-30T13:33:57.766Z
 
 ## Status
 
@@ -44,7 +44,7 @@ Generated: 2026-06-30T13:32:21.467Z
 - Domain: **book**
 - Confidence: **0.29**
 - Age: **0d**
-- Queue score: **28.999999999999996**
+- Queue score: **29.00**
 - Source: `outcome-ledger/reports/resolution-queue.json`
 
 ## Recommended next action
