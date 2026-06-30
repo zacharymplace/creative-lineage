@@ -1,5 +1,16 @@
 import fs from "node:fs";
 
+
+function appendUniqueNote(notes, fragment) {
+  const current = notes ?? "";
+
+  if (current.includes(fragment)) {
+    return current;
+  }
+
+  return `${current} ${fragment}`.trim();
+}
+
 const filmId = process.argv[2];
 const ratingValue = Number(process.argv[3]);
 
