@@ -1,0 +1,32 @@
+{
+  "responses": [
+    {
+      "releaseId": "carrie-and-lowell-2015",
+      "listenedAt": "2026-06-30",
+      "overallRating": 5,
+      "signals": {
+        "songwriting": 5,
+        "vocalPerformance": 4,
+        "production": 5,
+        "arrangement": 4,
+        "mixing": 4,
+        "mastering": 4,
+        "emotionalImpact": 5,
+        "replayValue": 5,
+        "labelFit": 4
+      },
+      "notes": "Sparse, intimate, emotionally direct songwriting with strong replay value."
+    }
+  ],
+  "aggregate": {
+    "songwriting": 5,
+    "vocalPerformance": 4,
+    "production": 5,
+    "arrangement": 4,
+    "mixing": 4,
+    "mastering": 4,
+    "emotionalImpact": 5,
+    "replayValue": 5,
+    "labelFit": 4
+  }
+}
