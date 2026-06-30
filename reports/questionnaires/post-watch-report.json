@@ -16,14 +16,31 @@
       "notes": "Driven mostly by direction and writing, with austere visual control supporting the experience.",
       "title": "First Reformed",
       "year": 2017
+    },
+    {
+      "filmId": "prisoners-2013",
+      "watchedAt": "2026-06-30",
+      "overallRating": 4,
+      "contributorSignals": {
+        "direction": 5,
+        "writing": 4,
+        "cinematography": 5,
+        "editing": 4,
+        "scoreSound": 5,
+        "actingCasting": 4,
+        "productionDesign": 3
+      },
+      "notes": "Strong tension, direction, cinematography, and score drove the experience.",
+      "title": "Prisoners",
+      "year": 2013
     }
   ],
   "aggregate": {
     "direction": 5,
-    "writing": 5,
-    "cinematography": 4,
-    "editing": 3,
-    "scoreSound": 2,
+    "writing": 4.5,
+    "cinematography": 4.5,
+    "editing": 3.5,
+    "scoreSound": 3.5,
     "actingCasting": 4,
     "productionDesign": 3
   }

@@ -32,7 +32,8 @@
     "lineage:questionnaires": "node scripts/build-questionnaire-report.mjs",
     "test:questionnaire-boost": "node tests/questionnaire-boost-smoke.mjs",
     "lineage:next": "node scripts/show-next-watch.mjs",
-    "test:lineage-next": "node tests/lineage-next-smoke.mjs"
+    "test:lineage-next": "node tests/lineage-next-smoke.mjs",
+    "questionnaire:add": "node scripts/add-questionnaire-response.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
