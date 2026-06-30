@@ -2,6 +2,9 @@ import fs from "node:fs";
 
 const resolutionQueuePath = "outcome-ledger/reports/resolution-queue.json";
 
+
+const resolutionQueuePath = "outcome-ledger/reports/resolution-queue.json";
+
 function readJsonIfExists(path) {
   if (!fs.existsSync(path)) return null;
   return JSON.parse(fs.readFileSync(path, "utf8"));
@@ -30,6 +33,8 @@ const questionnaire = readJson("reports/questionnaires/post-watch-report.json", 
 });
 
 const nextWatch = priorities[0] ?? null;
+const resolutionQueue = readJsonIfExists(resolutionQueuePath);
+const nextResolution = resolutionQueue?.next ?? null;
 
 const brief = {
   ok: true,
@@ -42,6 +47,7 @@ const brief = {
     questionnaireResponses: questionnaire.responses.length
   },
   nextWatch,
+  nextResolution,
   topRecommendations: recommendations.slice(0, 3),
   imports,
   questionnaireAggregate: questionnaire.aggregate,
@@ -101,13 +107,9 @@ for (const [key, value] of Object.entries(brief.questionnaireAggregate)) {
 }
 
 lines.push("");
-lines.push("## Recommended next action");
-lines.push("");
-lines.push(brief.nextAction);
-
-lines.push("");
 lines.push("## Outcome resolution queue");
 lines.push("");
+
 if (nextResolution) {
   lines.push(`- Next resolution: **${nextResolution.title}**`);
   lines.push(`- Domain: **${nextResolution.domain}**`);
@@ -118,6 +120,12 @@ if (nextResolution) {
 } else {
   lines.push("- No unresolved outcome resolution candidate found.");
 }
+
+lines.push("");
+lines.push("## Recommended next action");
+lines.push("");
+lines.push(brief.nextAction);
+
 
 fs.writeFileSync("reports/operator-brief.json", JSON.stringify(brief, null, 2) + "\n");
 fs.writeFileSync("reports/operator-brief.md", lines.join("\n") + "\n");
