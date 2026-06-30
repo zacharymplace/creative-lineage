@@ -7,7 +7,7 @@ Confidence: **B**
 Total score: **67.6**
 Lineage score: **64**
 Tag score: **7.2**
-Source: TasteGraph recommendation
+Source: Creative Lineage recommendation
 
 Notes: Strong Barry Jenkins / Plan B / Moonlight lineage match.
 
@@ -18,7 +18,7 @@ Confidence: **C**
 Total score: **37.8**
 Lineage score: **34**
 Tag score: **7.6**
-Source: TasteGraph recommendation
+Source: Creative Lineage recommendation
 
 Notes: Strong Denis Villeneuve / Jóhann Jóhannsson signal.
 
@@ -29,7 +29,7 @@ Confidence: **unscored**
 Total score: **0**
 Lineage score: **0**
 Tag score: **0**
-Source: TasteGraph recommendation
+Source: Creative Lineage recommendation
 
 Notes: Strong Alex Garland / DNA Films / A24 lineage match. Rating 4/5 removed; returned to candidate status. Rating 4/5 removed; returned to candidate status. Rated 4/5.
 

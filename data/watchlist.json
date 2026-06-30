@@ -2,19 +2,19 @@
   {
     "filmId": "civil-war-2024",
     "status": "rated",
-    "source": "TasteGraph recommendation",
+    "source": "Creative Lineage recommendation",
     "notes": "Strong Alex Garland / DNA Films / A24 lineage match. Rating 4/5 removed; returned to candidate status. Rating 4/5 removed; returned to candidate status. Rated 4/5."
   },
   {
     "filmId": "if-beale-street-could-talk-2018",
     "status": "candidate",
-    "source": "TasteGraph recommendation",
+    "source": "Creative Lineage recommendation",
     "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match."
   },
   {
     "filmId": "prisoners-2013",
     "status": "candidate",
-    "source": "TasteGraph recommendation",
+    "source": "Creative Lineage recommendation",
     "notes": "Strong Denis Villeneuve / Jóhann Jóhannsson signal."
   }
 ]
