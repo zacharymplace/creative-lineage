@@ -13,6 +13,7 @@ const activityLog = readJson("data/activity-log.json", []);
 const profile = readJson("reports/lineage-profile.json", []);
 const recommendations = readJson("reports/recommendations.json", []);
 const contributors = readJson("reports/contributor-index.json", []);
+const lineageGraph = readJson("reports/lineage-graph.json", { meta: { nodeCount: 0, edgeCount: 0 } });
 const candidateSuggestions = fs.existsSync("reports/candidate-suggestions.md")
   ? fs.readFileSync("reports/candidate-suggestions.md", "utf8")
   : "";
@@ -40,6 +41,8 @@ const summary = {
   candidateSuggestions: candidateSuggestionCount,
   activityEvents: activityLog.length,
   contributors: contributors.length,
+  graphNodes: lineageGraph.meta.nodeCount,
+  graphEdges: lineageGraph.meta.edgeCount,
   topSignals: topSignals.map((signal) => ({
     name: signal.name,
     label: signal.label,
@@ -67,6 +70,8 @@ lines.push(`- Recommendations: **${summary.recommendations}**`);
 lines.push(`- Candidate suggestions: **${summary.candidateSuggestions}**`);
 lines.push(`- Activity events: **${summary.activityEvents}**`);
 lines.push(`- Contributors indexed: **${summary.contributors}**`);
+lines.push(`- Graph nodes: **${summary.graphNodes}**`);
+lines.push(`- Graph edges: **${summary.graphEdges}**`);
 lines.push("");
 
 lines.push("## Watchlist Status");
