@@ -10,6 +10,8 @@
 - Candidate suggestions: **12**
 - Activity events: **2**
 - Contributors indexed: **92**
+- Graph nodes: **103**
+- Graph edges: **129**
 
 ## Watchlist Status
 

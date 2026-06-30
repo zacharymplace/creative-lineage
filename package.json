@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors",
+    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph",
     "lineage:activity": "node scripts/build-activity-log.mjs",
     "lineage:profile": "node scripts/build-lineage-profile.mjs",
     "lineage:promote": "node scripts/promote-watchlist-rating.mjs",
@@ -15,7 +15,8 @@
     "lineage:validate": "node scripts/validate-data.mjs",
     "lineage:watchlist": "node scripts/build-watchlist.mjs",
     "lineage:contributors": "node scripts/build-contributor-index.mjs",
-    "lineage:contributor": "node scripts/show-contributor.mjs"
+    "lineage:contributor": "node scripts/show-contributor.mjs",
+    "lineage:graph": "node scripts/build-lineage-graph.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
