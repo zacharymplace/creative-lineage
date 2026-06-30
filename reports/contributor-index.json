@@ -280,11 +280,17 @@
     "name": "Denis Villeneuve",
     "category": "directors",
     "label": "Director",
-    "filmCount": 4,
+    "filmCount": 5,
     "ratedFilmCount": 2,
     "averageRating": 5,
     "ratedScoreTotal": 10,
     "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      },
       {
         "id": "enemy-2013",
         "title": "Enemy",
@@ -1410,6 +1416,24 @@
     ]
   },
   {
+    "id": "cinematographers:André Turpin",
+    "name": "André Turpin",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      }
+    ]
+  },
+  {
     "id": "producers:Andrew A. Kosove",
     "name": "Andrew A. Kosove",
     "category": "producers",
@@ -1500,6 +1524,24 @@
     ]
   },
   {
+    "id": "writers:Denis Villeneuve",
+    "name": "Denis Villeneuve",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      }
+    ]
+  },
+  {
     "id": "producers:Ewa Puszczyńska",
     "name": "Ewa Puszczyńska",
     "category": "producers",
@@ -1531,6 +1573,24 @@
         "id": "prisoners-2013",
         "title": "Prisoners",
         "year": 2013,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "composers:Grégoire Hetzel",
+    "name": "Grégoire Hetzel",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
         "rating": null
       }
     ]
@@ -1662,6 +1722,24 @@
     ]
   },
   {
+    "id": "producers:Kim McCraw",
+    "name": "Kim McCraw",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      }
+    ]
+  },
+  {
     "id": "producers:Kira Davis",
     "name": "Kira Davis",
     "category": "producers",
@@ -1675,6 +1753,24 @@
         "id": "prisoners-2013",
         "title": "Prisoners",
         "year": 2013,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "producers:Luc Déry",
+    "name": "Luc Déry",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
         "rating": null
       }
     ]
@@ -1752,6 +1848,24 @@
     ]
   },
   {
+    "id": "productionCompanies:micro_scope",
+    "name": "micro_scope",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      }
+    ]
+  },
+  {
     "id": "producers:Miguel A. Faura",
     "name": "Miguel A. Faura",
     "category": "producers",
@@ -1765,6 +1879,24 @@
         "id": "enemy-2013",
         "title": "Enemy",
         "year": 2013,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "editors:Monique Dartonne",
+    "name": "Monique Dartonne",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
         "rating": null
       }
     ]
@@ -1873,6 +2005,60 @@
         "id": "enemy-2013",
         "title": "Enemy",
         "year": 2013,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "productionCompanies:TS Productions",
+    "name": "TS Productions",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "writers:Valérie Beaugrand-Champagne",
+    "name": "Valérie Beaugrand-Champagne",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
+        "rating": null
+      }
+    ]
+  },
+  {
+    "id": "writers:Wajdi Mouawad",
+    "name": "Wajdi Mouawad",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 0,
+    "averageRating": null,
+    "ratedScoreTotal": 0,
+    "films": [
+      {
+        "id": "incendies-2010",
+        "title": "Incendies",
+        "year": 2010,
         "rating": null
       }
     ]

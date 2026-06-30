@@ -22,6 +22,17 @@ Source: Creative Lineage recommendation
 
 Notes: Strong Denis Villeneuve / Jóhann Jóhannsson signal.
 
+## Incendies (2010)
+
+Status: **candidate**
+Confidence: **D**
+Total score: **22.4**
+Lineage score: **18**
+Tag score: **8.8**
+Source: Creative Lineage intake
+
+Notes: Added through candidate intake.
+
 ## Civil War (2024)
 
 Status: **rated**

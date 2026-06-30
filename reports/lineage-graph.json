@@ -1,11 +1,19 @@
 {
   "meta": {
-    "filmCount": 11,
-    "contributorCount": 92,
-    "nodeCount": 103,
-    "edgeCount": 129
+    "filmCount": 12,
+    "contributorCount": 102,
+    "nodeCount": 114,
+    "edgeCount": 140
   },
   "nodes": [
+    {
+      "id": "cinematographers:andr-turpin",
+      "type": "contributor",
+      "label": "André Turpin",
+      "name": "André Turpin",
+      "category": "cinematographers",
+      "roleLabel": "Cinematographer"
+    },
     {
       "id": "cinematographers:bradford-young",
       "type": "contributor",
@@ -99,6 +107,14 @@
       "type": "contributor",
       "label": "Geoff Barrow",
       "name": "Geoff Barrow",
+      "category": "composers",
+      "roleLabel": "Composer"
+    },
+    {
+      "id": "composers:gr-goire-hetzel",
+      "type": "contributor",
+      "label": "Grégoire Hetzel",
+      "name": "Grégoire Hetzel",
       "category": "composers",
       "roleLabel": "Composer"
     },
@@ -247,6 +263,14 @@
       "roleLabel": "Editor"
     },
     {
+      "id": "editors:monique-dartonne",
+      "type": "contributor",
+      "label": "Monique Dartonne",
+      "name": "Monique Dartonne",
+      "category": "editors",
+      "roleLabel": "Editor"
+    },
+    {
       "id": "editors:nat-sanders",
       "type": "contributor",
       "label": "Nat Sanders",
@@ -308,6 +332,14 @@
       "label": "If Beale Street Could Talk",
       "title": "If Beale Street Could Talk",
       "year": 2018,
+      "rating": null
+    },
+    {
+      "id": "film:incendies-2010",
+      "type": "film",
+      "label": "Incendies",
+      "title": "Incendies",
+      "year": 2010,
       "rating": null
     },
     {
@@ -511,10 +543,26 @@
       "roleLabel": "Producer"
     },
     {
+      "id": "producers:kim-mccraw",
+      "type": "contributor",
+      "label": "Kim McCraw",
+      "name": "Kim McCraw",
+      "category": "producers",
+      "roleLabel": "Producer"
+    },
+    {
       "id": "producers:kira-davis",
       "type": "contributor",
       "label": "Kira Davis",
       "name": "Kira Davis",
+      "category": "producers",
+      "roleLabel": "Producer"
+    },
+    {
+      "id": "producers:luc-d-ry",
+      "type": "contributor",
+      "label": "Luc Déry",
+      "name": "Luc Déry",
       "category": "producers",
       "roleLabel": "Producer"
     },
@@ -679,6 +727,14 @@
       "roleLabel": "Production Company"
     },
     {
+      "id": "productionCompanies:micro-scope",
+      "type": "contributor",
+      "label": "micro_scope",
+      "name": "micro_scope",
+      "category": "productionCompanies",
+      "roleLabel": "Production Company"
+    },
+    {
       "id": "productionCompanies:plan-b-entertainment",
       "type": "contributor",
       "label": "Plan B Entertainment",
@@ -719,6 +775,14 @@
       "roleLabel": "Production Company"
     },
     {
+      "id": "productionCompanies:ts-productions",
+      "type": "contributor",
+      "label": "TS Productions",
+      "name": "TS Productions",
+      "category": "productionCompanies",
+      "roleLabel": "Production Company"
+    },
+    {
       "id": "writers:aaron-guzikowski",
       "type": "contributor",
       "label": "Aaron Guzikowski",
@@ -747,6 +811,14 @@
       "type": "contributor",
       "label": "Celine Song",
       "name": "Celine Song",
+      "category": "writers",
+      "roleLabel": "Writer"
+    },
+    {
+      "id": "writers:denis-villeneuve",
+      "type": "contributor",
+      "label": "Denis Villeneuve",
+      "name": "Denis Villeneuve",
       "category": "writers",
       "roleLabel": "Writer"
     },
@@ -829,9 +901,38 @@
       "name": "Ted Chiang",
       "category": "writers",
       "roleLabel": "Writer"
+    },
+    {
+      "id": "writers:val-rie-beaugrand-champagne",
+      "type": "contributor",
+      "label": "Valérie Beaugrand-Champagne",
+      "name": "Valérie Beaugrand-Champagne",
+      "category": "writers",
+      "roleLabel": "Writer"
+    },
+    {
+      "id": "writers:wajdi-mouawad",
+      "type": "contributor",
+      "label": "Wajdi Mouawad",
+      "name": "Wajdi Mouawad",
+      "category": "writers",
+      "roleLabel": "Writer"
     }
   ],
   "edges": [
+    {
+      "id": "cinematographers:andr-turpin->film:incendies-2010",
+      "source": "cinematographers:andr-turpin",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "cinematographers",
+      "roleLabel": "Cinematographer",
+      "contributor": "André Turpin",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
+    },
     {
       "id": "cinematographers:bradford-young->film:arrival-2016",
       "source": "cinematographers:bradford-young",
@@ -1093,6 +1194,19 @@
       "rating": 5
     },
     {
+      "id": "composers:gr-goire-hetzel->film:incendies-2010",
+      "source": "composers:gr-goire-hetzel",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "composers",
+      "roleLabel": "Composer",
+      "contributor": "Grégoire Hetzel",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
+    },
+    {
       "id": "composers:j-hann-j-hannsson->film:arrival-2016",
       "source": "composers:j-hann-j-hannsson",
       "target": "film:arrival-2016",
@@ -1288,6 +1402,19 @@
       "rating": null
     },
     {
+      "id": "directors:denis-villeneuve->film:incendies-2010",
+      "source": "directors:denis-villeneuve",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "directors",
+      "roleLabel": "Director",
+      "contributor": "Denis Villeneuve",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
+    },
+    {
       "id": "directors:denis-villeneuve->film:prisoners-2013",
       "source": "directors:denis-villeneuve",
       "target": "film:prisoners-2013",
@@ -1467,6 +1594,19 @@
       "filmId": "enemy-2013",
       "filmTitle": "Enemy",
       "filmYear": 2013,
+      "rating": null
+    },
+    {
+      "id": "editors:monique-dartonne->film:incendies-2010",
+      "source": "editors:monique-dartonne",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "editors",
+      "roleLabel": "Editor",
+      "contributor": "Monique Dartonne",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
       "rating": null
     },
     {
@@ -1860,6 +2000,19 @@
       "rating": 5
     },
     {
+      "id": "producers:kim-mccraw->film:incendies-2010",
+      "source": "producers:kim-mccraw",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "producers",
+      "roleLabel": "Producer",
+      "contributor": "Kim McCraw",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
+    },
+    {
       "id": "producers:kira-davis->film:prisoners-2013",
       "source": "producers:kira-davis",
       "target": "film:prisoners-2013",
@@ -1870,6 +2023,19 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
+      "rating": null
+    },
+    {
+      "id": "producers:luc-d-ry->film:incendies-2010",
+      "source": "producers:luc-d-ry",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "producers",
+      "roleLabel": "Producer",
+      "contributor": "Luc Déry",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
       "rating": null
     },
     {
@@ -2211,6 +2377,19 @@
       "rating": 4
     },
     {
+      "id": "productionCompanies:micro-scope->film:incendies-2010",
+      "source": "productionCompanies:micro-scope",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "productionCompanies",
+      "roleLabel": "Production Company",
+      "contributor": "micro_scope",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
+    },
+    {
       "id": "productionCompanies:plan-b-entertainment->film:if-beale-street-could-talk-2018",
       "source": "productionCompanies:plan-b-entertainment",
       "target": "film:if-beale-street-could-talk-2018",
@@ -2287,6 +2466,19 @@
       "filmTitle": "Sicario",
       "filmYear": 2015,
       "rating": 5
+    },
+    {
+      "id": "productionCompanies:ts-productions->film:incendies-2010",
+      "source": "productionCompanies:ts-productions",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "productionCompanies",
+      "roleLabel": "Production Company",
+      "contributor": "TS Productions",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
     },
     {
       "id": "writers:aaron-guzikowski->film:prisoners-2013",
@@ -2378,6 +2570,19 @@
       "filmTitle": "Past Lives",
       "filmYear": 2023,
       "rating": 4
+    },
+    {
+      "id": "writers:denis-villeneuve->film:incendies-2010",
+      "source": "writers:denis-villeneuve",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "writers",
+      "roleLabel": "Writer",
+      "contributor": "Denis Villeneuve",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
     },
     {
       "id": "writers:eric-heisserer->film:arrival-2016",
@@ -2508,6 +2713,32 @@
       "filmTitle": "Arrival",
       "filmYear": 2016,
       "rating": 5
+    },
+    {
+      "id": "writers:val-rie-beaugrand-champagne->film:incendies-2010",
+      "source": "writers:val-rie-beaugrand-champagne",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "writers",
+      "roleLabel": "Writer",
+      "contributor": "Valérie Beaugrand-Champagne",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
+    },
+    {
+      "id": "writers:wajdi-mouawad->film:incendies-2010",
+      "source": "writers:wajdi-mouawad",
+      "target": "film:incendies-2010",
+      "relation": "contributed_to",
+      "category": "writers",
+      "roleLabel": "Writer",
+      "contributor": "Wajdi Mouawad",
+      "filmId": "incendies-2010",
+      "filmTitle": "Incendies",
+      "filmYear": 2010,
+      "rating": null
     }
   ]
 }

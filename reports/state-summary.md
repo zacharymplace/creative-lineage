@@ -2,11 +2,11 @@
 
 ## System Counts
 
-- Films: **11**
+- Films: **12**
 - Ratings: **7**
-- Watchlist items: **3**
+- Watchlist items: **4**
 - Profile signals: **22**
-- Recommendations: **4**
+- Recommendations: **5**
 - Candidate suggestions: **12**
 - Activity events: **2**
 - Contributors indexed: **92**
@@ -15,7 +15,7 @@
 
 ## Watchlist Status
 
-- candidate: **2**
+- candidate: **3**
 - rated: **1**
 
 ## Strongest Signals
@@ -33,6 +33,7 @@
 
 - **If Beale Street Could Talk (2018)** — confidence B; score 67.6
 - **Prisoners (2013)** — confidence C; score 37.8
+- **Incendies (2010)** — confidence D; score 22.4
 - **The Zone of Interest (2023)** — confidence D; score 20.6
 - **Enemy (2013)** — confidence D; score 19.8
 

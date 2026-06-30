@@ -12,6 +12,12 @@
     "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match."
   },
   {
+    "filmId": "incendies-2010",
+    "status": "candidate",
+    "source": "Creative Lineage intake",
+    "notes": "Added through candidate intake."
+  },
+  {
     "filmId": "prisoners-2013",
     "status": "candidate",
     "source": "Creative Lineage recommendation",

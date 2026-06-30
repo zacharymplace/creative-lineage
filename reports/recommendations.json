@@ -119,6 +119,38 @@
     ]
   },
   {
+    "title": "Incendies",
+    "year": 2010,
+    "lineageScore": 18,
+    "tagScore": 8.8,
+    "totalScore": 22.4,
+    "confidence": "D",
+    "lineageReasons": [
+      {
+        "category": "directors",
+        "value": "Denis Villeneuve",
+        "signalScore": 18
+      }
+    ],
+    "tagReasons": [
+      {
+        "category": "tags",
+        "value": "memory",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "moral-ambiguity",
+        "signalScore": 3.6
+      },
+      {
+        "category": "tags",
+        "value": "war",
+        "signalScore": 1.6
+      }
+    ]
+  },
+  {
     "title": "The Zone of Interest",
     "year": 2023,
     "lineageScore": 18,

@@ -112,11 +112,12 @@ Films:
 ## Denis Villeneuve
 
 Role: **Director**
-Films indexed: **4**
+Films indexed: **5**
 Rated films: **2**
 Average rating: **5**
 
 Films:
+- Incendies (2010) — unrated
 - Enemy (2013) — unrated
 - Prisoners (2013) — unrated
 - Sicario (2015) — 5/5
