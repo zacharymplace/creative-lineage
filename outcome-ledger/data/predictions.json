@@ -83,5 +83,41 @@
     "predictedAt": "2026-06-30T06:56:36.587Z",
     "actualRating": null,
     "outcomeAt": null
+  },
+  {
+    "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
+    "domain": "film",
+    "itemId": "if-beale-street-could-talk-2018",
+    "title": "If Beale Street Could Talk",
+    "year": 2018,
+    "predictedRating": 4,
+    "predictedConfidence": 0.79,
+    "confidence": "B",
+    "score": 79.4,
+    "strongestSignal": {
+      "name": "Barry Jenkins",
+      "role": "Director",
+      "score": 9
+    },
+    "reasoning": [
+      {
+        "name": "Barry Jenkins",
+        "role": "Director",
+        "score": 9
+      },
+      {
+        "category": "lineageScore",
+        "value": "lineage",
+        "signalScore": 64
+      },
+      {
+        "category": "tagScore",
+        "value": "tags",
+        "signalScore": 7.2
+      }
+    ],
+    "predictedAt": "2026-06-30T07:05:39.896Z",
+    "actualRating": null,
+    "outcomeAt": null
   }
 ]

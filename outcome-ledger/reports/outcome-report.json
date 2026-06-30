@@ -1,45 +1,42 @@
 {
   "ok": true,
-  "predictions": 2,
+  "predictions": 3,
   "resolved": 0,
-  "unresolved": 2,
+  "unresolved": 3,
   "meanError": null,
   "latestPrediction": {
-    "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
-    "domain": "music",
-    "itemId": "carrie-and-lowell-2015",
-    "title": "Carrie & Lowell",
-    "year": 2015,
-    "artists": [
-      "Sufjan Stevens"
-    ],
-    "predictedRating": 3.4,
-    "predictedConfidence": 0.54,
-    "confidence": "C",
-    "score": 27,
+    "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
+    "domain": "film",
+    "itemId": "if-beale-street-could-talk-2018",
+    "title": "If Beale Street Could Talk",
+    "year": 2018,
+    "predictedRating": 4,
+    "predictedConfidence": 0.79,
+    "confidence": "B",
+    "score": 79.4,
     "strongestSignal": {
-      "category": "genres",
-      "value": "indie-folk",
-      "signalScore": 14
+      "name": "Barry Jenkins",
+      "role": "Director",
+      "score": 9
     },
     "reasoning": [
       {
-        "category": "genres",
-        "value": "indie-folk",
-        "signalScore": 14
+        "name": "Barry Jenkins",
+        "role": "Director",
+        "score": 9
       },
       {
-        "category": "moods",
-        "value": "intimate",
-        "signalScore": 8
+        "category": "lineageScore",
+        "value": "lineage",
+        "signalScore": 64
       },
       {
-        "category": "genres",
-        "value": "singer-songwriter",
-        "signalScore": 5
+        "category": "tagScore",
+        "value": "tags",
+        "signalScore": 7.2
       }
     ],
-    "predictedAt": "2026-06-30T06:56:36.587Z",
+    "predictedAt": "2026-06-30T07:05:39.896Z",
     "actualRating": null,
     "outcomeAt": null
   },

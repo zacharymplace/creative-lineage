@@ -1,16 +1,16 @@
 # Outcome Ledger Report
 
-- Predictions: **2**
+- Predictions: **3**
 - Resolved: **0**
-- Unresolved: **2**
+- Unresolved: **3**
 - Mean prediction error: **n/a**
 
 ## Latest prediction
 
-- Domain: **music**
-- Item: **Carrie & Lowell (2015)**
-- Predicted rating: **3.4/5**
-- Predicted confidence: **0.54**
+- Domain: **film**
+- Item: **If Beale Street Could Talk (2018)**
+- Predicted rating: **4/5**
+- Predicted confidence: **0.79**
 - Actual rating: **unresolved**
 
 ## Resolved predictions
