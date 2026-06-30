@@ -6,15 +6,61 @@ execFileSync("npm", ["run", "operator:brief"], { stdio: "inherit" });
 const brief = JSON.parse(fs.readFileSync("reports/operator-brief.json", "utf8"));
 const report = fs.readFileSync("reports/operator-brief.md", "utf8");
 
-if (!brief.governedAction) throw new Error("operator brief missing governedAction.");
-if (!["rotate", "continue"].includes(brief.governedAction.mode)) {
-  throw new Error(`invalid governed action mode: ${brief.governedAction.mode}`);
+const action = brief.governedAction;
+if (!action) throw new Error("operator brief missing governedAction.");
+
+for (const key of [
+  "mode",
+  "lane",
+  "action",
+  "recommendedLane",
+  "recommendedPressure",
+  "currentNext",
+  "currentNextPressure",
+  "delta",
+  "threshold"
+]) {
+  if (!(key in action)) throw new Error(`governedAction missing ${key}.`);
 }
-if (!brief.governedAction.lane) throw new Error("governed action missing lane.");
-if (!brief.governedAction.action) throw new Error("governed action missing action.");
-if (!brief.governedAction.reason) throw new Error("governed action missing reason.");
-if (!report.includes("## Recommended governed action")) {
-  throw new Error("operator brief missing governed action section.");
+
+if (!["rotate", "hold"].includes(action.mode)) {
+  throw new Error(`invalid governedAction mode: ${action.mode}`);
+}
+
+if (typeof action.recommendedPressure !== "number") {
+  throw new Error("recommendedPressure must be numeric.");
+}
+if (typeof action.currentNextPressure !== "number") {
+  throw new Error("currentNextPressure must be numeric.");
+}
+if (typeof action.delta !== "number") {
+  throw new Error("delta must be numeric.");
+}
+if (typeof action.threshold !== "number" || action.threshold <= 0) {
+  throw new Error("threshold must be positive numeric.");
+}
+
+const expectedDelta = Number((action.recommendedPressure - action.currentNextPressure).toFixed(2));
+const actualDelta = Number(action.delta.toFixed(2));
+if (actualDelta !== expectedDelta) {
+  throw new Error(`delta mismatch: expected ${expectedDelta}, got ${actualDelta}`);
+}
+
+const expectedMode = action.delta >= action.threshold ? "rotate" : "hold";
+if (action.mode !== expectedMode) {
+  throw new Error(`mode mismatch: expected ${expectedMode}, got ${action.mode}`);
+}
+
+for (const section of [
+  "## Recommended governed action",
+  "Current next:",
+  "Rotation candidate:",
+  "Delta:",
+  "Threshold:"
+]) {
+  if (!report.includes(section)) {
+    throw new Error(`operator brief missing governed action text: ${section}`);
+  }
 }
 
 console.log("PASS: operator brief governed action smoke test passed.");
