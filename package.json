@@ -56,7 +56,7 @@
     "outcome:predict:book": "node outcome-ledger/scripts/predict-next-book.mjs",
     "outcome:record": "node outcome-ledger/scripts/record-outcome.mjs",
     "outcome:report": "node outcome-ledger/scripts/build-outcome-report.mjs",
-    "outcome:check": "npm run outcome:report && npm run outcome:calibrate && npm run outcome:weights && npm run outcome:attribution && npm run outcome:stale && npm run outcome:domain-balance",
+    "outcome:check": "npm run outcome:report && npm run outcome:calibrate && npm run outcome:weights && npm run outcome:attribution && npm run outcome:stale && npm run outcome:domain-balance && npm run outcome:confidence",
     "test:outcome-ledger": "node tests/outcome-ledger-smoke.mjs",
     "outcome:predict:music": "node outcome-ledger/scripts/predict-next-music.mjs",
     "outcome:predict:film": "node outcome-ledger/scripts/predict-next-film.mjs",
@@ -77,7 +77,8 @@
     "test:outcome-signal-attribution": "node tests/outcome-signal-attribution-smoke.mjs",
     "test:outcome-calibration-ready": "node tests/outcome-calibration-ready-smoke.mjs",
     "outcome:stale": "node outcome-ledger/scripts/build-stale-predictions.mjs",
-    "outcome:domain-balance": "node outcome-ledger/scripts/build-domain-balance.mjs"
+    "outcome:domain-balance": "node outcome-ledger/scripts/build-domain-balance.mjs",
+    "outcome:confidence": "node outcome-ledger/scripts/build-confidence-accuracy.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }

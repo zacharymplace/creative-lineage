@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T10:27:08.438Z",
+  "resolved": 4,
+  "buckets": {
+    "high": {
+      "predictions": 2,
+      "meanError": 0,
+      "meanConfidence": 0.775,
+      "overconfident": 0
+    },
+    "medium": {
+      "predictions": 2,
+      "meanError": 0.55,
+      "meanConfidence": 0.625,
+      "overconfident": 0
+    },
+    "low": {
+      "predictions": 0,
+      "meanError": 0,
+      "meanConfidence": 0,
+      "overconfident": 0
+    }
+  },
+  "highConfidenceWrong": [],
+  "warnings": [],
+  "recommendation": "Confidence accuracy is acceptable for the current sample.",
+  "rows": [
+    {
+      "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T06:30:46.390Z",
+      "domain": "book",
+      "itemId": "a-visit-from-the-goon-squad-2010",
+      "title": "A Visit from the Goon Squad",
+      "predictedRating": 3.5,
+      "actualRating": 4,
+      "predictedConfidence": 0.71,
+      "confidenceBucket": "medium",
+      "error": 0.5,
+      "overconfident": false
+    },
+    {
+      "id": "music:carrie-and-lowell-2015:2026-06-30T06:56:36.586Z",
+      "domain": "music",
+      "itemId": "carrie-and-lowell-2015",
+      "title": "Carrie & Lowell",
+      "predictedRating": 3.4,
+      "actualRating": 4,
+      "predictedConfidence": 0.54,
+      "confidenceBucket": "medium",
+      "error": 0.6,
+      "overconfident": false
+    },
+    {
+      "id": "film:if-beale-street-could-talk-2018:2026-06-30T07:05:39.895Z",
+      "domain": "film",
+      "itemId": "if-beale-street-could-talk-2018",
+      "title": "If Beale Street Could Talk",
+      "predictedRating": 4,
+      "actualRating": 4,
+      "predictedConfidence": 0.79,
+      "confidenceBucket": "high",
+      "error": 0,
+      "overconfident": false
+    },
+    {
+      "id": "book:a-visit-from-the-goon-squad-2010:2026-06-30T07:50:47.129Z",
+      "domain": "book",
+      "itemId": "a-visit-from-the-goon-squad-2010",
+      "title": "A Visit from the Goon Squad",
+      "predictedRating": 4,
+      "actualRating": 4,
+      "predictedConfidence": 0.76,
+      "confidenceBucket": "high",
+      "error": 0,
+      "overconfident": false
+    }
+  ]
+}
