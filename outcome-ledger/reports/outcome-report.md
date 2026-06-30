@@ -1,16 +1,16 @@
 # Outcome Ledger Report
 
-- Predictions: **4**
+- Predictions: **5**
 - Resolved: **1**
-- Unresolved: **3**
+- Unresolved: **4**
 - Mean prediction error: **0.5**
 
 ## Latest prediction
 
 - Domain: **book**
-- Item: **A Visit from the Goon Squad (2010)**
-- Predicted rating: **4/5**
-- Predicted confidence: **0.76**
+- Item: **Outline (2014)**
+- Predicted rating: **3.6/5**
+- Predicted confidence: **0.66**
 - Actual rating: **unresolved**
 
 ## Resolved predictions

@@ -172,5 +172,60 @@
     },
     "actualRating": null,
     "outcomeAt": null
+  },
+  {
+    "id": "book:outline-2014:2026-06-30T08:20:48.202Z",
+    "domain": "book",
+    "itemId": "outline-2014",
+    "title": "Outline",
+    "year": 2014,
+    "predictedRating": 3.6,
+    "predictedConfidence": 0.66,
+    "confidence": "B",
+    "score": 61,
+    "strongestSignal": {
+      "category": "genres",
+      "value": "literary-fiction",
+      "signalScore": 19
+    },
+    "reasoning": [
+      {
+        "category": "genres",
+        "value": "literary-fiction",
+        "signalScore": 19
+      },
+      {
+        "category": "modes",
+        "value": "restrained",
+        "signalScore": 15
+      },
+      {
+        "category": "themes",
+        "value": "identity",
+        "signalScore": 12
+      },
+      {
+        "category": "publishers",
+        "value": "Faber and Faber",
+        "signalScore": 10
+      },
+      {
+        "category": "modes",
+        "value": "interior",
+        "signalScore": 5
+      }
+    ],
+    "predictedAt": "2026-06-30T08:20:48.203Z",
+    "calibrationApplied": {
+      "domain": "book",
+      "ratingAdjustment": 0.5,
+      "confidenceAdjustment": 0.05
+    },
+    "selection": {
+      "skipped": 1,
+      "reason": "Skipped 1 candidate(s) with unresolved predictions."
+    },
+    "actualRating": null,
+    "outcomeAt": null
   }
 ]
