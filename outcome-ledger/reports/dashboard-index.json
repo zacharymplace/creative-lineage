@@ -1,4 +1,5 @@
 {
+  "ok": true,
   "status": "ready",
   "blockers": [],
   "summary": {
@@ -817,7 +818,7 @@
       "present": true,
       "data": {
         "ok": true,
-        "generatedAt": "2026-06-30T11:00:01.297Z",
+        "generatedAt": "2026-06-30T11:04:01.085Z",
         "staleDays": 14,
         "unresolved": 5,
         "stale": 0,
@@ -859,7 +860,7 @@
       "present": true,
       "data": {
         "ok": true,
-        "generatedAt": "2026-06-30T11:00:01.413Z",
+        "generatedAt": "2026-06-30T11:04:01.203Z",
         "totals": {
           "predictions": 9,
           "resolved": 4,
@@ -898,7 +899,7 @@
       "present": true,
       "data": {
         "ok": true,
-        "generatedAt": "2026-06-30T11:00:01.525Z",
+        "generatedAt": "2026-06-30T11:04:01.325Z",
         "resolved": 4,
         "buckets": {
           "high": {

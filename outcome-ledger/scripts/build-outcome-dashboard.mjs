@@ -51,7 +51,7 @@ const summary = {
 
 const status = blockers.length > 0 ? "attention" : "ready";
 
-const report = { status, blockers, summary, sources };
+const report = { ok: true, status, blockers, summary, sources };
 
 const lines = [
   "# Outcome Dashboard Index",

@@ -10,14 +10,14 @@
 
 - Stale predictions: **0**
 - Undated predictions: **0**
-- Domain warnings: **0**
-- Confidence warnings: **0**
-- High-confidence misses: **0**
+- Domain warnings: ****
+- Confidence warnings: ****
+- High-confidence misses: ****
 
 ## Signal system
 
 - Attributed signals: **11**
-- Adaptive weighted signals: **11**
+- Adaptive weighted signals: **[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]**
 
 ## Blockers
 
