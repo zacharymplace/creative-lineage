@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T10:39:33.413Z",
+  "status": "ready",
+  "blockers": [],
+  "summary": {
+    "predictions": 9,
+    "resolved": 4,
+    "unresolved": 5,
+    "calibrationReady": true,
+    "stale": 0,
+    "undated": 0,
+    "domainWarnings": 0,
+    "confidenceWarnings": 0,
+    "highConfidenceWrong": 0,
+    "attributedSignals": 11,
+    "adaptiveSignals": 11
+  },
+  "nextActions": [
+    "Continue resolving the oldest unresolved outcome and keep calibration fresh."
+  ],
+  "sources": {
+    "outcome": {
+      "path": "outcome-ledger/reports/outcome-report.json",
+      "present": true
+    },
+    "calibration": {
+      "path": "outcome-ledger/reports/calibration-report.json",
+      "present": true
+    },
+    "adaptiveWeights": {
+      "path": "outcome-ledger/reports/adaptive-weights.json",
+      "present": true
+    },
+    "signalAttribution": {
+      "path": "outcome-ledger/reports/signal-attribution.json",
+      "present": true
+    },
+    "stalePredictions": {
+      "path": "outcome-ledger/reports/stale-predictions.json",
+      "present": true
+    },
+    "domainBalance": {
+      "path": "outcome-ledger/reports/domain-balance.json",
+      "present": true
+    },
+    "confidenceAccuracy": {
+      "path": "outcome-ledger/reports/confidence-accuracy.json",
+      "present": true
+    }
+  }
+}
