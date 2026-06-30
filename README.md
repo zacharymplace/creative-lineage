@@ -1,6 +1,6 @@
-# TasteGraph
+# Creative Lineage
 
-TasteGraph is a creative-lineage recommendation engine.
+Creative Lineage is a creative-lineage recommendation engine.
 
 Instead of recommending movies only by genre, rating, or audience similarity, it maps the creative supply chain behind works: production companies, producers, directors, writers, cinematographers, editors, composers, tags, and repeated collaborators.
 
