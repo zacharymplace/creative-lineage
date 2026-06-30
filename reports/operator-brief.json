@@ -1,0 +1,211 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-30T05:01:18.852Z",
+  "counts": {
+    "films": 15,
+    "ratings": 12,
+    "recommendations": 3,
+    "watchlistCandidates": 4,
+    "questionnaireResponses": 2
+  },
+  "nextWatch": {
+    "filmId": "if-beale-street-could-talk-2018",
+    "status": "candidate",
+    "source": "Creative Lineage recommendation",
+    "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match.",
+    "title": "If Beale Street Could Talk",
+    "year": 2018,
+    "confidence": "B",
+    "totalScore": 70.4,
+    "lineageScore": 64,
+    "tagScore": 7.2,
+    "strongestSignal": {
+      "name": "Barry Jenkins",
+      "role": "Director",
+      "score": 9
+    },
+    "priorityScore": 79.4
+  },
+  "topRecommendations": [
+    {
+      "title": "If Beale Street Could Talk",
+      "year": 2018,
+      "lineageScore": 64,
+      "tagScore": 7.2,
+      "questionnaireBoost": 28,
+      "totalScore": 70.4,
+      "confidence": "B",
+      "lineageReasons": [
+        {
+          "category": "directors",
+          "value": "Barry Jenkins",
+          "signalScore": 9
+        },
+        {
+          "category": "writers",
+          "value": "Barry Jenkins",
+          "signalScore": 8
+        },
+        {
+          "category": "producers",
+          "value": "Adele Romanski",
+          "signalScore": 7
+        },
+        {
+          "category": "producers",
+          "value": "Dede Gardner",
+          "signalScore": 7
+        },
+        {
+          "category": "producers",
+          "value": "Jeremy Kleiner",
+          "signalScore": 7
+        },
+        {
+          "category": "cinematographers",
+          "value": "James Laxton",
+          "signalScore": 6
+        },
+        {
+          "category": "productionCompanies",
+          "value": "Plan B Entertainment",
+          "signalScore": 5
+        },
+        {
+          "category": "editors",
+          "value": "Joi McMillon",
+          "signalScore": 5
+        },
+        {
+          "category": "editors",
+          "value": "Nat Sanders",
+          "signalScore": 5
+        },
+        {
+          "category": "composers",
+          "value": "Nicholas Britell",
+          "signalScore": 5
+        }
+      ],
+      "tagReasons": [
+        {
+          "category": "tags",
+          "value": "memory",
+          "signalScore": 3.6
+        },
+        {
+          "category": "tags",
+          "value": "intimate-drama",
+          "signalScore": 2
+        },
+        {
+          "category": "tags",
+          "value": "romance",
+          "signalScore": 1.6
+        }
+      ]
+    },
+    {
+      "title": "Prisoners",
+      "year": 2013,
+      "lineageScore": 41.2,
+      "tagScore": 12.4,
+      "questionnaireBoost": 28,
+      "totalScore": 50.2,
+      "confidence": "C",
+      "lineageReasons": [
+        {
+          "category": "directors",
+          "value": "Denis Villeneuve",
+          "signalScore": 25.2
+        },
+        {
+          "category": "composers",
+          "value": "Jóhann Jóhannsson",
+          "signalScore": 10
+        },
+        {
+          "category": "cinematographers",
+          "value": "Roger Deakins",
+          "signalScore": 6
+        }
+      ],
+      "tagReasons": [
+        {
+          "category": "tags",
+          "value": "moral-ambiguity",
+          "signalScore": 8.4
+        },
+        {
+          "category": "tags",
+          "value": "crime",
+          "signalScore": 2
+        },
+        {
+          "category": "tags",
+          "value": "grief",
+          "signalScore": 2
+        }
+      ]
+    },
+    {
+      "title": "Incendies",
+      "year": 2010,
+      "lineageScore": 25.2,
+      "tagScore": 13.6,
+      "questionnaireBoost": 28,
+      "totalScore": 34.8,
+      "confidence": "D",
+      "lineageReasons": [
+        {
+          "category": "directors",
+          "value": "Denis Villeneuve",
+          "signalScore": 25.2
+        }
+      ],
+      "tagReasons": [
+        {
+          "category": "tags",
+          "value": "moral-ambiguity",
+          "signalScore": 8.4
+        },
+        {
+          "category": "tags",
+          "value": "memory",
+          "signalScore": 3.6
+        },
+        {
+          "category": "tags",
+          "value": "war",
+          "signalScore": 1.6
+        }
+      ]
+    }
+  ],
+  "imports": [
+    {
+      "adapter": "Letterboxd",
+      "preview": true,
+      "apply": true,
+      "guarded": true,
+      "docs": true
+    },
+    {
+      "adapter": "IMDb",
+      "preview": true,
+      "apply": false,
+      "guarded": false,
+      "docs": true
+    }
+  ],
+  "questionnaireAggregate": {
+    "direction": 5,
+    "writing": 4.5,
+    "cinematography": 4.5,
+    "editing": 3.5,
+    "scoreSound": 3.5,
+    "actingCasting": 4,
+    "productionDesign": 3
+  },
+  "nextAction": "Watch If Beale Street Could Talk (2018), then run questionnaire:add to capture contributor-specific signals."
+}

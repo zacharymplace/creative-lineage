@@ -35,7 +35,8 @@
     "test:lineage-next": "node tests/lineage-next-smoke.mjs",
     "questionnaire:add": "node scripts/add-questionnaire-response.mjs",
     "lineage:status": "node scripts/show-lineage-status.mjs",
-    "test:lineage-status": "node tests/lineage-status-smoke.mjs"
+    "test:lineage-status": "node tests/lineage-status-smoke.mjs",
+    "lineage:brief": "node scripts/build-operator-brief.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
