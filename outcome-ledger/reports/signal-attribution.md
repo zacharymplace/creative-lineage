@@ -1,8 +1,8 @@
 # Outcome Signal Attribution
 
-- Resolved outcomes: **6**
-- Signals attributed: **15**
-- Helped: **12**
+- Resolved outcomes: **7**
+- Signals attributed: **18**
+- Helped: **15**
 - Hurt: **0**
 - Neutral: **3**
 
@@ -13,11 +13,11 @@
 - **themes:memory** — observations 2, mean bias 0.25, mean error 0.25, confidence low-sample
 - **modes:melancholy** — observations 2, mean bias 0.25, mean error 0.25, confidence low-sample
 - **publishers:Knopf** — observations 2, mean bias 0.25, mean error 0.25, confidence low-sample
+- **moods:melancholy** — observations 1, mean bias 0.9, mean error 0.9, confidence low-sample
+- **genres:baroque-pop** — observations 1, mean bias 0.9, mean error 0.9, confidence low-sample
+- **labels:Sub Pop** — observations 1, mean bias 0.9, mean error 0.9, confidence low-sample
 - **genres:indie-folk** — observations 1, mean bias 0.6, mean error 0.6, confidence low-sample
 - **moods:intimate** — observations 1, mean bias 0.6, mean error 0.6, confidence low-sample
-- **genres:singer-songwriter** — observations 1, mean bias 0.6, mean error 0.6, confidence low-sample
-- **modes:restrained** — observations 1, mean bias 0.4, mean error 0.4, confidence low-sample
-- **publishers:Faber and Faber** — observations 1, mean bias 0.4, mean error 0.4, confidence low-sample
 
 ## Hurt
 

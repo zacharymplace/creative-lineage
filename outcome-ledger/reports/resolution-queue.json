@@ -1,16 +1,7 @@
 {
   "ok": true,
-  "unresolved": 3,
+  "unresolved": 2,
   "candidates": [
-    {
-      "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
-      "title": "Titanic Rising",
-      "domain": "music",
-      "confidence": 0.5,
-      "ageDays": 0,
-      "score": 50,
-      "reason": "age 0d, confidence 0.5"
-    },
     {
       "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
       "title": "The Road",
@@ -31,12 +22,12 @@
     }
   ],
   "next": {
-    "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
-    "title": "Titanic Rising",
-    "domain": "music",
-    "confidence": 0.5,
+    "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+    "title": "The Road",
+    "domain": "book",
+    "confidence": 0.47,
     "ageDays": 0,
-    "score": 50,
-    "reason": "age 0d, confidence 0.5"
+    "score": 47,
+    "reason": "age 0d, confidence 0.47"
   }
 }

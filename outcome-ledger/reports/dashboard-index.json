@@ -6,16 +6,16 @@
   ],
   "summary": {
     "predictions": 9,
-    "resolved": 6,
-    "unresolved": 3,
+    "resolved": 7,
+    "unresolved": 2,
     "calibrationReady": true,
     "stale": 0,
     "undated": 0,
     "domainWarnings": 1,
     "confidenceWarnings": 0,
     "highConfidenceWrong": 0,
-    "attributedSignals": 15,
-    "adaptiveSignals": 15
+    "attributedSignals": 18,
+    "adaptiveSignals": 18
   },
   "nextActions": [
     "Restore missing source reports before trusting the dashboard."

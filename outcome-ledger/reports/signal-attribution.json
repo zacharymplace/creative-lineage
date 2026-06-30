@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "resolved": 6,
-  "signals": 15,
+  "resolved": 7,
+  "signals": 18,
   "buckets": {
-    "helped": 12,
+    "helped": 15,
     "hurt": 0,
     "neutral": 3
   },
@@ -254,6 +254,78 @@
           "actualRating": 4,
           "bias": 0.20000000000000018,
           "error": 0.20000000000000018
+        }
+      ]
+    },
+    {
+      "key": "moods:melancholy",
+      "category": "moods",
+      "value": "melancholy",
+      "observations": 1,
+      "domains": {
+        "music": 1
+      },
+      "meanBias": 0.9,
+      "meanError": 0.9,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "music",
+          "itemId": "titanic-rising-2019",
+          "title": "Titanic Rising",
+          "predictedRating": 3.1,
+          "actualRating": 4,
+          "bias": 0.8999999999999999,
+          "error": 0.8999999999999999
+        }
+      ]
+    },
+    {
+      "key": "genres:baroque-pop",
+      "category": "genres",
+      "value": "baroque-pop",
+      "observations": 1,
+      "domains": {
+        "music": 1
+      },
+      "meanBias": 0.9,
+      "meanError": 0.9,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "music",
+          "itemId": "titanic-rising-2019",
+          "title": "Titanic Rising",
+          "predictedRating": 3.1,
+          "actualRating": 4,
+          "bias": 0.8999999999999999,
+          "error": 0.8999999999999999
+        }
+      ]
+    },
+    {
+      "key": "labels:Sub Pop",
+      "category": "labels",
+      "value": "Sub Pop",
+      "observations": 1,
+      "domains": {
+        "music": 1
+      },
+      "meanBias": 0.9,
+      "meanError": 0.9,
+      "attribution": "helped",
+      "confidence": "low-sample",
+      "examples": [
+        {
+          "domain": "music",
+          "itemId": "titanic-rising-2019",
+          "title": "Titanic Rising",
+          "predictedRating": 3.1,
+          "actualRating": 4,
+          "bias": 0.8999999999999999,
+          "error": 0.8999999999999999
         }
       ]
     },

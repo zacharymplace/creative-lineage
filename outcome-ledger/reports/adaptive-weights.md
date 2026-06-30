@@ -1,7 +1,7 @@
 # Outcome Adaptive Weights
 
-- Resolved outcomes: **6**
-- Signals tracked: **15**
+- Resolved outcomes: **7**
+- Signals tracked: **18**
 
 ## Signal weights
 
@@ -12,6 +12,9 @@
 - **publishers:Knopf** — observations 2, mean error 0.25, mean bias 0.25, adjustment 0.25, confidence low-sample
 - **lineageScore:lineage** — observations 2, mean error 0.1, mean bias 0.1, adjustment 0.1, confidence low-sample
 - **tagScore:tags** — observations 2, mean error 0.1, mean bias 0.1, adjustment 0.1, confidence low-sample
+- **moods:melancholy** — observations 1, mean error 0.9, mean bias 0.9, adjustment 0.9, confidence low-sample
+- **genres:baroque-pop** — observations 1, mean error 0.9, mean bias 0.9, adjustment 0.9, confidence low-sample
+- **labels:Sub Pop** — observations 1, mean error 0.9, mean bias 0.9, adjustment 0.9, confidence low-sample
 - **genres:indie-folk** — observations 1, mean error 0.6, mean bias 0.6, adjustment 0.6, confidence low-sample
 - **moods:intimate** — observations 1, mean error 0.6, mean bias 0.6, adjustment 0.6, confidence low-sample
 - **genres:singer-songwriter** — observations 1, mean error 0.6, mean bias 0.6, adjustment 0.6, confidence low-sample

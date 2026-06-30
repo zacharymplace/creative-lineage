@@ -398,8 +398,10 @@
       "skipped": 1,
       "reason": "Skipped 1 candidate(s) with unresolved predictions."
     },
-    "actualRating": null,
-    "outcomeAt": null
+    "actualRating": 4,
+    "outcomeAt": "2026-06-30T13:27:57.996Z",
+    "error": 0.9,
+    "surprise": "medium"
   },
   {
     "id": "book:cloud-atlas-2004:2026-06-30T09:50:35.165Z",

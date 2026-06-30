@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "resolved": 6,
+  "resolved": 7,
   "calibrationReady": true,
   "overall": {
-    "resolved": 6,
-    "meanError": 0.3,
-    "meanBias": 0.3,
+    "resolved": 7,
+    "meanError": 0.4,
+    "meanBias": 0.4,
     "biasDirection": "underpredicting",
-    "ratingAdjustment": 0.3,
+    "ratingAdjustment": 0.4,
     "confidenceAdjustment": 0.05,
-    "recommendation": "Increase future predicted ratings by 0.3."
+    "recommendation": "Increase future predicted ratings by 0.4."
   },
   "domains": {
     "book": {
@@ -31,9 +31,9 @@
       "recommendation": "Keep future predicted ratings unchanged."
     },
     "music": {
-      "resolved": 1,
-      "meanError": 0.6,
-      "meanBias": 0.6,
+      "resolved": 2,
+      "meanError": 0.8,
+      "meanBias": 0.8,
       "biasDirection": "underpredicting",
       "ratingAdjustment": 0.5,
       "confidenceAdjustment": 0,

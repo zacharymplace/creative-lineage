@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:25:29.995Z",
+  "generatedAt": "2026-06-30T13:28:11.902Z",
   "counts": {
     "films": 15,
     "ratings": 12,
@@ -27,13 +27,13 @@
     "priorityScore": 79.4
   },
   "nextResolution": {
-    "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
-    "title": "Titanic Rising",
-    "domain": "music",
-    "confidence": 0.5,
+    "id": "book:the-road-2006:2026-06-30T08:40:32.791Z",
+    "title": "The Road",
+    "domain": "book",
+    "confidence": 0.47,
     "ageDays": 0,
-    "score": 50,
-    "reason": "age 0d, confidence 0.5"
+    "score": 47,
+    "reason": "age 0d, confidence 0.47"
   },
   "topRecommendations": [
     {

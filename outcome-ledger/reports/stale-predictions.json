@@ -1,18 +1,13 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:25:29.351Z",
+  "generatedAt": "2026-06-30T13:28:11.250Z",
   "staleDays": 14,
-  "unresolved": 3,
+  "unresolved": 2,
   "stale": 0,
   "undated": 0,
   "byDomain": {
     "book": {
       "unresolved": 2,
-      "stale": 0,
-      "undated": 0
-    },
-    "music": {
-      "unresolved": 1,
       "stale": 0,
       "undated": 0
     }

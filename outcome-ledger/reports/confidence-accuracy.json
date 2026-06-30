@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T13:25:29.570Z",
-  "resolved": 6,
+  "generatedAt": "2026-06-30T13:28:11.472Z",
+  "resolved": 7,
   "buckets": {
     "high": {
       "predictions": 3,
@@ -10,9 +10,9 @@
       "overconfident": 0
     },
     "medium": {
-      "predictions": 3,
-      "meanError": 0.5,
-      "meanConfidence": 0.637,
+      "predictions": 4,
+      "meanError": 0.6,
+      "meanConfidence": 0.603,
       "overconfident": 0
     },
     "low": {
@@ -96,6 +96,18 @@
       "predictedConfidence": 0.75,
       "confidenceBucket": "high",
       "error": 0.2,
+      "overconfident": false
+    },
+    {
+      "id": "music:titanic-rising-2019:2026-06-30T08:40:33.723Z",
+      "domain": "music",
+      "itemId": "titanic-rising-2019",
+      "title": "Titanic Rising",
+      "predictedRating": 3.1,
+      "actualRating": 4,
+      "predictedConfidence": 0.5,
+      "confidenceBucket": "medium",
+      "error": 0.9,
       "overconfident": false
     }
   ]

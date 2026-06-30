@@ -1,9 +1,9 @@
 # Outcome Ledger Report
 
 - Predictions: **9**
-- Resolved: **6**
-- Unresolved: **3**
-- Mean prediction error: **0.3**
+- Resolved: **7**
+- Unresolved: **2**
+- Mean prediction error: **0.4**
 
 ## Latest prediction
 
@@ -21,3 +21,4 @@
 - **A Visit from the Goon Squad** — predicted 4/5, actual 4/5, error 0, surprise low
 - **Outline** — predicted 3.6/5, actual 4/5, error 0.4, surprise low
 - **Prisoners** — predicted 3.8/5, actual 4/5, error 0.2, surprise low
+- **Titanic Rising** — predicted 3.1/5, actual 4/5, error 0.9, surprise medium
