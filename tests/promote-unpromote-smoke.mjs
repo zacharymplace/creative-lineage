@@ -9,8 +9,11 @@ const originalRatings = fs.readFileSync(ratingsPath, "utf8");
 const originalWatchlist = fs.readFileSync(watchlistPath, "utf8");
 const originalActivity = fs.readFileSync(activityPath, "utf8");
 
-function countFragment(text, fragment) {
-  return (text.match(new RegExp(fragment.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g")) ?? []).length;
+function countSentence(text, sentence) {
+  return text
+    .split(".")
+    .map((part) => `${part.trim()}.`)
+    .filter((part) => part === sentence).length;
 }
 
 try {
@@ -29,11 +32,11 @@ try {
   const watchlist = JSON.parse(fs.readFileSync(watchlistPath, "utf8"));
   const civilWar = watchlist.find((entry) => entry.filmId === "civil-war-2024");
 
-  if (countFragment(civilWar.notes, "Rated 4/5.") !== 1) {
+  if (countSentence(civilWar.notes, "Rated 4/5.") !== 1) {
     throw new Error("Expected rated note fragment exactly once.");
   }
 
-  if (countFragment(civilWar.notes, "Rating 4/5 removed; returned to candidate status.") !== 1) {
+  if (countSentence(civilWar.notes, "Rating 4/5 removed; returned to candidate status.") !== 1) {
     throw new Error("Expected unpromote note fragment exactly once.");
   }
 
