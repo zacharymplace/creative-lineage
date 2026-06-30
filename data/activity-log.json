@@ -34,5 +34,14 @@
     "rating": 4,
     "previousStatus": "candidate",
     "nextStatus": "rated"
+  },
+  {
+    "ts": "2026-06-30T14:04:13.066Z",
+    "action": "promote-watchlist-rating",
+    "filmId": "if-beale-street-could-talk-2018",
+    "title": "If Beale Street Could Talk",
+    "rating": 4,
+    "previousStatus": "candidate",
+    "nextStatus": "rated"
   }
 ]

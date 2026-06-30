@@ -19,9 +19,9 @@
   },
   {
     "filmId": "if-beale-street-could-talk-2018",
-    "status": "candidate",
+    "status": "rated",
     "source": "Creative Lineage recommendation",
-    "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match."
+    "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match. Rated 4/5."
   },
   {
     "filmId": "incendies-2010",
@@ -33,7 +33,7 @@
     "filmId": "prisoners-2013",
     "status": "candidate",
     "source": "Creative Lineage recommendation",
-    "notes": "Strong Denis Villeneuve / J\u00f3hann J\u00f3hannsson signal."
+    "notes": "Strong Denis Villeneuve / Jóhann Jóhannsson signal."
   },
   {
     "filmId": "under-the-skin-2013",
