@@ -20,7 +20,7 @@
     "test:graph-shape": "node tests/graph-shape-smoke.mjs",
     "test:contributor-lookup": "node tests/contributor-lookup-smoke.mjs",
     "test:promote-unpromote": "node tests/promote-unpromote-smoke.mjs",
-    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief",
+    "test": "npm run check && npm run test:graph-shape && npm run test:contributor-lookup && npm run test:promote-unpromote && npm run test:intake && npm run test:letterboxd-apply && npm run test:questionnaire-boost && npm run test:lineage-next && npm run test:lineage-status && npm run test:lineage-brief && npm run music:check",
     "lineage:intake": "node scripts/add-film-candidate.mjs",
     "test:intake": "node tests/intake-smoke.mjs",
     "lineage:priority": "node scripts/build-watchlist-priority.mjs",
@@ -37,7 +37,10 @@
     "lineage:status": "node scripts/show-lineage-status.mjs",
     "test:lineage-status": "node tests/lineage-status-smoke.mjs",
     "lineage:brief": "node scripts/build-operator-brief.mjs",
-    "test:lineage-brief": "node tests/lineage-brief-smoke.mjs"
+    "test:lineage-brief": "node tests/lineage-brief-smoke.mjs",
+    "music:validate": "node music-lineage/scripts/validate-music-data.mjs",
+    "music:status": "node music-lineage/scripts/build-music-status.mjs",
+    "music:check": "npm run music:validate && npm run music:status"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
