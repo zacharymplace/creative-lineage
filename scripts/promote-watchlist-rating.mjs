@@ -3,14 +3,13 @@ import fs from "node:fs";
 
 function appendUniqueNote(notes, fragment) {
   const current = notes ?? "";
-  const sentences = current
-    .split(/(?<=\.)\s+/)
-    .map((sentence) => sentence.trim())
-    .filter(Boolean)
-    .filter((sentence) => !sentence.startsWith("Rated "))
-    .filter((sentence) => !sentence.startsWith("Rating "));
+  const cleaned = current
+    .replaceAll("Rated 4/5.", "")
+    .replaceAll("Rating 4/5 removed; returned to candidate status.", "")
+    .replace(/\s+/g, " ")
+    .trim();
 
-  return [...sentences, fragment].join(" ").trim();
+  return `${cleaned} ${fragment}`.trim();
 }
 
 const filmId = process.argv[2];
