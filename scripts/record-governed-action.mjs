@@ -17,6 +17,8 @@ if (!action) {
 
 fs.mkdirSync("reports/governed-actions", { recursive: true });
 
+const LEDGER_LIMIT = 25;
+
 const ledger = fs.existsSync(ledgerPath)
   ? JSON.parse(fs.readFileSync(ledgerPath, "utf8"))
   : { ok: true, entries: [] };
@@ -53,7 +55,32 @@ const exists = ledger.entries.some((item) => JSON.stringify({
 }) === key);
 
 if (!exists) {
-  ledger.entries.push(entry);
+  const entryKey = JSON.stringify({
+  mode: entry.mode,
+  lane: entry.lane,
+  action: entry.action,
+  currentNext: entry.currentNext,
+  recommendedLane: entry.recommendedLane,
+  delta: entry.delta,
+  threshold: entry.threshold
+});
+
+const existingIndex = ledger.entries.findIndex((item) => JSON.stringify({
+  mode: item.mode,
+  lane: item.lane,
+  action: item.action,
+  currentNext: item.currentNext,
+  recommendedLane: item.recommendedLane,
+  delta: item.delta,
+  threshold: item.threshold
+}) === entryKey);
+
+if (existingIndex >= 0) {
+  ledger.entries.splice(existingIndex, 1);
+}
+
+ledger.entries.push(entry);
+ledger.entries = ledger.entries.slice(-LEDGER_LIMIT);
 }
 
 ledger.ok = true;
