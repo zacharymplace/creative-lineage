@@ -106,7 +106,7 @@ const brief = {
   interestSummary,
   interestNext,
   rotationPressure,
-  databaseGrowth,
+  databaseGrowthStatus,
   governedAction,
   governedActionStatus,
   nextAction: nextWatch
