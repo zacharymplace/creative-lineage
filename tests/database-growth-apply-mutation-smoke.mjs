@@ -1,6 +1,17 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 
+function restoreDatabaseGrowthArtifacts() {
+  execFileSync("git", ["restore",
+    "database-growth/ledger.schema.json",
+    "database-growth/reports/next.json",
+    "database-growth/reports/next.md",
+    "database-growth/reports/status.json",
+    "database-growth/reports/status.md"
+  ], { stdio: "inherit" });
+  fs.rmSync("database-growth/reports/apply-next.md", { force: true });
+}
+
 const ledgerPath = "database-growth/ledger.schema.json";
 const reportPath = "database-growth/reports/apply-next.md";
 
