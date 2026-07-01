@@ -77,7 +77,7 @@ function buildGovernedAction({ interestNext, rotationPressure }) {
 
 const rotationPressurePath = "interest-lanes/reports/rotation-pressure.json";
 const rotationPressure = readJson(rotationPressurePath, null);
-const databaseGrowth = readJson("database-growth/ledger.schema.json", null);
+const databaseGrowthStatus = readJson("database-growth/reports/status.json", null);
 
 const governedAction = buildGovernedAction({ interestNext, rotationPressure });
 
