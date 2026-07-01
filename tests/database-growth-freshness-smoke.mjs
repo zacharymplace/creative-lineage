@@ -1,5 +1,6 @@
 import { execFileSync } from "node:child_process";
 
+execFileSync("node", ["scripts/restore-generated-artifacts.mjs"], { stdio: "inherit" });
 execFileSync("npm", ["run", "database:growth:status"], { stdio: "inherit" });
 execFileSync("node", ["scripts/restore-generated-artifacts.mjs"], { stdio: "inherit" });
 
