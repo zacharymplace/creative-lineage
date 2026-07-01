@@ -31,5 +31,5 @@ try {
 
   console.log("PASS: database growth apply next smoke test passed.");
 } finally {
-  restoreDatabaseGrowthArtifacts();
+  restoreGeneratedReports();
 }

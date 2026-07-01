@@ -3,6 +3,27 @@ import { execFileSync } from "node:child_process";
 
 const generated = "database-growth/reports/apply-next.md";
 
+function restoreGeneratedReports() {
+  execFileSync("git", ["restore",
+    "database-growth/ledger.schema.json",
+    "database-growth/reports/status.json",
+    "database-growth/reports/status.md",
+    "database-growth/reports/next.json",
+    "database-growth/reports/next.md",
+    "interest-lanes/reports/next.json",
+    "interest-lanes/reports/next.md",
+    "interest-lanes/reports/rotation-pressure.json",
+    "interest-lanes/reports/rotation-pressure.md",
+    "interest-lanes/reports/summary.json",
+    "interest-lanes/reports/summary.md",
+    "reports/operator-brief.json",
+    "reports/operator-brief.md"
+  ], { stdio: "inherit" });
+
+  fs.rmSync("database-growth/reports/apply-next.md", { force: true });
+}
+
+
 function restoreDatabaseGrowthArtifacts() {
   execFileSync("git", ["restore",
     "database-growth/ledger.schema.json",
@@ -36,5 +57,5 @@ try {
 
   console.log("PASS: database growth apply freshness smoke test passed.");
 } finally {
-  restoreDatabaseGrowthArtifacts();
+  restoreGeneratedReports();
 }
