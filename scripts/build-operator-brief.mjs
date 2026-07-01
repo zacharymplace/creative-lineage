@@ -80,6 +80,12 @@ const rotationPressure = readJson(rotationPressurePath, null);
 
 const governedAction = buildGovernedAction({ interestNext, rotationPressure });
 
+const governedActionStatus = JSON.parse(
+  execFileSync("node", ["scripts/governed-action-ledger-status.mjs"], {
+    encoding: "utf8"
+  })
+);
+
 const brief = {
   ok: true,
   generatedAt: new Date().toISOString(),
@@ -100,6 +106,7 @@ const brief = {
   interestNext,
   rotationPressure,
   governedAction,
+  governedActionStatus,
   nextAction: nextWatch
     ? `Watch ${nextWatch.title} (${nextWatch.year}), then run questionnaire:add to capture contributor-specific signals.`
     : "Add more candidate films or ratings to restore the recommendation queue."
@@ -227,6 +234,14 @@ if (nextResolution) {
 } else {
   lines.push("- No unresolved outcome resolution candidate found.");
 }
+
+lines.push("");
+lines.push("## Governed action status");
+lines.push("");
+lines.push(`- Status: **${brief.governedActionStatus.status}**`);
+lines.push(`- Entries: **${brief.governedActionStatus.entries}**`);
+lines.push(`- Age hours: **${brief.governedActionStatus.ageHours ?? "n/a"}**`);
+lines.push(`- Stale after hours: **${brief.governedActionStatus.staleHours}**`);
 
 lines.push("");
 lines.push("## Recommended governed action");
