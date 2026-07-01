@@ -230,7 +230,8 @@ if (databaseGrowth?.entries?.length) {
   lines.push(`- Entries: **${databaseGrowth.entries.length}**`);
   lines.push(`- Active: **${databaseGrowth.entries.filter((entry) => entry.status === "active").length}**`);
   for (const entry of databaseGrowth.entries) {
-    lines.push(`- **${entry.name}** — ${entry.status}; next: ${entry.nextAction}`);
+    const label = entry.name ?? entry.domain ?? entry.id;
+    lines.push(`- **${label}** — ${entry.status}; next: ${entry.nextAction}`);
   }
   lines.push("- Source: `database-growth/ledger.schema.json`");
 } else {
