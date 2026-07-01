@@ -27,3 +27,13 @@ if (brief.includes("**undefined**")) {
 execFileSync("node", ["scripts/restore-generated-artifacts.mjs"], { stdio: "inherit" });
 
 console.log("PASS: operator brief database growth smoke test passed.");
+
+for (const snippet of [
+  "Selected next:",
+  "Next action:",
+  "Next source: `database-growth/reports/next.json`"
+]) {
+  if (!text.includes(snippet)) {
+    throw new Error(`operator brief missing database growth next text: ${snippet}`);
+  }
+}
