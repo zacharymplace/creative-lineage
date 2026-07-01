@@ -113,7 +113,8 @@
     "test:operator-brief-governed-action": "node tests/operator-brief-governed-action-smoke.mjs",
     "operator:governed-action": "npm run operator:brief && node scripts/print-governed-action.mjs",
     "operator:governed-action:record": "npm run operator:brief && node scripts/record-governed-action.mjs",
-    "test:governed-action-ledger": "node tests/governed-action-ledger-smoke.mjs"
+    "test:governed-action-ledger": "node tests/governed-action-ledger-smoke.mjs",
+    "operator:governed-action:summary": "node scripts/summarize-governed-action-ledger.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
