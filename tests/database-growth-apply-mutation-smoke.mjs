@@ -1,0 +1,30 @@
+import fs from "node:fs";
+import { execFileSync } from "node:child_process";
+
+const ledgerPath = "database-growth/ledger.schema.json";
+const reportPath = "database-growth/reports/apply-next.md";
+
+const before = fs.readFileSync(ledgerPath, "utf8");
+
+try {
+  execFileSync("npm", ["run", "database:growth:next"], { stdio: "inherit" });
+  execFileSync("npm", ["run", "database:growth:apply"], { stdio: "inherit" });
+
+  const ledger = JSON.parse(fs.readFileSync(ledgerPath, "utf8"));
+  const entry = ledger.entries.find((item) => item.id === "seed-film-core");
+
+  if (!entry) throw new Error("seed-film-core entry missing.");
+  if (entry.status !== "completed") throw new Error("applied entry was not completed.");
+  if (!entry.completedAt) throw new Error("applied entry missing completedAt.");
+  if (!entry.appliedAction) throw new Error("applied entry missing appliedAction.");
+
+  const report = fs.readFileSync(reportPath, "utf8");
+  if (!report.includes("Selected next: **seed-film-core**")) {
+    throw new Error("apply report missing selected next.");
+  }
+
+  console.log("PASS: database growth apply mutation smoke test passed.");
+} finally {
+  fs.writeFileSync(ledgerPath, before);
+  fs.rmSync(reportPath, { force: true });
+}
