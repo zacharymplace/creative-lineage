@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "source": "database-growth/ledger.schema.json",
+  "entries": 2,
+  "active": 2,
+  "generatedAt": "2026-07-01T03:22:21.364Z",
+  "nextActions": [
+    {
+      "id": "seed-film-core",
+      "domain": "film",
+      "status": "active",
+      "nextAction": "Add 5 films with ratings, contributors, and post-watch signals."
+    },
+    {
+      "id": "seed-music-core",
+      "domain": "music",
+      "status": "active",
+      "nextAction": "Add 5 releases with ratings and listener notes."
+    }
+  ]
+}
