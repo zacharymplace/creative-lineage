@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "entries": [
+    {
+      "id": "seed-film-core",
+      "createdAt": "2026-07-01T00:00:00.000Z",
+      "domain": "film",
+      "source": "manual",
+      "status": "active",
+      "target": "Expand core film graph with reliable taste-shaping entries.",
+      "growthType": "curation",
+      "priority": 8,
+      "nextAction": "Add 5 films with ratings, contributors, and post-watch signals."
+    },
+    {
+      "id": "seed-music-core",
+      "createdAt": "2026-07-01T00:00:00.000Z",
+      "domain": "music",
+      "source": "manual",
+      "status": "active",
+      "target": "Expand music recommendations beyond the initial seed profile.",
+      "growthType": "curation",
+      "priority": 7,
+      "nextAction": "Add 5 releases with ratings and listener notes."
+    }
+  ]
+}
