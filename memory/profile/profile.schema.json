@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "required": ["tasteVectors", "avoidances", "preferredPacing", "explorationTolerance", "currentFocus"],
+  "properties": {
+    "tasteVectors": [],
+    "avoidances": [],
+    "preferredPacing": "medium",
+    "favoriteSignals": [],
+    "dislikedSignals": [],
+    "moodModes": [],
+    "explorationTolerance": 0.5,
+    "intensityPreference": "medium",
+    "currentFocus": []
+  }
+}

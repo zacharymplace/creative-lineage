@@ -1,0 +1,11 @@
+{
+  "tasteVectors": [],
+  "avoidances": [],
+  "preferredPacing": "medium",
+  "favoriteSignals": [],
+  "dislikedSignals": [],
+  "moodModes": [],
+  "explorationTolerance": 0.5,
+  "intensityPreference": "medium",
+  "currentFocus": ["Film"]
+}
