@@ -7,7 +7,8 @@ const paths = [
   "interest-lanes/places/reports/status.json",
   "outcome-ledger/reports/confidence-accuracy.json",
   "outcome-ledger/reports/domain-balance.json",
-  "outcome-ledger/reports/stale-predictions.json"
+  "outcome-ledger/reports/stale-predictions.json",
+  "database-growth/reports/status.json"
 ];
 
 execFileSync("git", ["restore", ...paths], { stdio: "inherit" });
