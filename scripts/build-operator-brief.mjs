@@ -78,6 +78,7 @@ function buildGovernedAction({ interestNext, rotationPressure }) {
 const rotationPressurePath = "interest-lanes/reports/rotation-pressure.json";
 const rotationPressure = readJson(rotationPressurePath, null);
 const databaseGrowthStatus = readJson("database-growth/reports/status.json", null);
+const databaseGrowthNext = readJson("database-growth/reports/next.json", null);
 
 const governedAction = buildGovernedAction({ interestNext, rotationPressure });
 
@@ -235,6 +236,11 @@ if (databaseGrowthStatus?.ok) {
     lines.push(`- **${displayName}** — ${entry.status}; next: ${entry.nextAction}`);
   }
 
+  if (databaseGrowthNext?.next) {
+    lines.push(`- Selected next: **${databaseGrowthNext.next.id}**`);
+    lines.push(`- Next action: ${databaseGrowthNext.next.nextAction}`);
+    lines.push("- Next source: `database-growth/reports/next.json`");
+  }
   lines.push("- Source: `database-growth/reports/status.json`");
 } else {
   lines.push("- No database growth status report found.");
