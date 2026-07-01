@@ -10,7 +10,7 @@ const required = [
   "## Database growth",
   "- Entries: **",
   "- Active: **",
-  "- Source: `database-growth/ledger.schema.json`",
+  "- Source: `database-growth/reports/status.json`",
   "## Outcome resolution queue"
 ];
 
