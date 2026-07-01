@@ -77,6 +77,7 @@ function buildGovernedAction({ interestNext, rotationPressure }) {
 
 const rotationPressurePath = "interest-lanes/reports/rotation-pressure.json";
 const rotationPressure = readJson(rotationPressurePath, null);
+const databaseGrowth = readJson("database-growth/ledger.schema.json", null);
 
 const governedAction = buildGovernedAction({ interestNext, rotationPressure });
 
@@ -105,6 +106,7 @@ const brief = {
   interestSummary,
   interestNext,
   rotationPressure,
+  databaseGrowth,
   governedAction,
   governedActionStatus,
   nextAction: nextWatch
@@ -218,6 +220,21 @@ if (rotationPressure?.recommendedRotation) {
   lines.push(`- Action: ${rotation.nextAction ?? rotation.action ?? "n/a"}`);
 } else {
   lines.push("- No rotation pressure report found.");
+}
+
+lines.push("");
+lines.push("## Database growth");
+lines.push("");
+
+if (databaseGrowth?.entries?.length) {
+  lines.push(`- Entries: **${databaseGrowth.entries.length}**`);
+  lines.push(`- Active: **${databaseGrowth.entries.filter((entry) => entry.status === "active").length}**`);
+  for (const entry of databaseGrowth.entries) {
+    lines.push(`- **${entry.name}** — ${entry.status}; next: ${entry.nextAction}`);
+  }
+  lines.push("- Source: `database-growth/ledger.schema.json`");
+} else {
+  lines.push("- No database growth ledger found.");
 }
 
 lines.push("");
