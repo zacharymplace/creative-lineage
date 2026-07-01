@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "source": "database-growth/ledger.schema.json",
+  "active": 2,
+  "candidates": 2,
+  "next": {
+    "id": "seed-film-core",
+    "status": "active",
+    "source": "manual",
+    "nextAction": "Add 5 films with ratings, contributors, and post-watch signals.",
+    "impact": 0,
+    "confidence": 0,
+    "effort": 1,
+    "score": -1
+  }
+}
