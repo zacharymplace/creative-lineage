@@ -226,16 +226,18 @@ lines.push("");
 lines.push("## Database growth");
 lines.push("");
 
-if (databaseGrowth?.entries?.length) {
-  lines.push(`- Entries: **${databaseGrowth.entries.length}**`);
-  lines.push(`- Active: **${databaseGrowth.entries.filter((entry) => entry.status === "active").length}**`);
-  for (const entry of databaseGrowth.entries) {
-    const label = entry.name ?? entry.domain ?? entry.id;
-    lines.push(`- **${label}** — ${entry.status}; next: ${entry.nextAction}`);
+if (databaseGrowthStatus?.ok) {
+  lines.push(`- Entries: **${databaseGrowthStatus.entries}**`);
+  lines.push(`- Active: **${databaseGrowthStatus.active}**`);
+
+  for (const entry of databaseGrowthStatus.items ?? []) {
+    const displayName = entry.name ?? entry.domain ?? entry.id;
+    lines.push(`- **${displayName}** — ${entry.status}; next: ${entry.nextAction}`);
   }
-  lines.push("- Source: `database-growth/ledger.schema.json`");
+
+  lines.push("- Source: `database-growth/reports/status.json`");
 } else {
-  lines.push("- No database growth ledger found.");
+  lines.push("- No database growth status report found.");
 }
 
 lines.push("");
