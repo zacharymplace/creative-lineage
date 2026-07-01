@@ -117,7 +117,8 @@
     "operator:governed-action:summary": "node scripts/summarize-governed-action-ledger.mjs",
     "test:governed-action-ledger-summary": "node tests/governed-action-ledger-summary-smoke.mjs",
     "test:generated-report-freshness": "node tests/generated-report-freshness-smoke.mjs",
-    "test:ci-cleanliness-gate": "node tests/ci-cleanliness-gate-smoke.mjs"
+    "test:ci-cleanliness-gate": "node tests/ci-cleanliness-gate-smoke.mjs",
+    "operator:governed-action:status": "node scripts/governed-action-ledger-status.mjs"
   },
   "description": "A local-first creative lineage recommendation prototype."
 }
