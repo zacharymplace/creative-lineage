@@ -5,7 +5,27 @@ const nextPath = "database-growth/reports/next.json";
 const outPath = "database-growth/reports/apply-next.md";
 
 const data = JSON.parse(fs.readFileSync(nextPath, "utf8"));
-if (!data.ok || !data.next) throw new Error("No database growth next action available.");
+
+if (!data.ok || !data.next) {
+  const lines = [
+    "# Database Growth Apply",
+    "",
+    "- Status: **noop**",
+    "- Reason: No database growth next action available.",
+    `- Source: \`${nextPath}\``
+  ];
+
+  fs.writeFileSync(outPath, lines.join("\n") + "\n");
+
+  console.log(JSON.stringify({
+    ok: true,
+    noop: true,
+    report: outPath,
+    applied: null
+  }, null, 2));
+
+  process.exit(0);
+}
 
 const next = data.next;
 
