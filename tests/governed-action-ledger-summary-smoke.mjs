@@ -35,3 +35,4 @@ if (after !== before) {
 }
 
 console.log("PASS: governed action ledger summary smoke test passed.");
+execFileSync("node", ["scripts/restore-generated-artifacts.mjs"], { stdio: "inherit" });

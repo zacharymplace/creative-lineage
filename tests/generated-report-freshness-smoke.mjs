@@ -24,3 +24,4 @@ if (dirty.length) {
 }
 
 console.log("PASS: generated report freshness smoke test passed.");
+execFileSync("node", ["scripts/restore-generated-artifacts.mjs"], { stdio: "inherit" });
