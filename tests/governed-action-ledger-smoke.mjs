@@ -1,8 +1,26 @@
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 
-execFileSync("npm", ["run", "operator:brief"], { stdio: "inherit" });
-execFileSync("node", ["scripts/record-governed-action.mjs"], { stdio: "inherit" });
+const generatedPathsToRestore = [
+  "interest-lanes/reports/next.json",
+  "interest-lanes/reports/next.md",
+  "interest-lanes/reports/rotation-pressure.json",
+  "interest-lanes/reports/rotation-pressure.md",
+  "interest-lanes/reports/summary.json",
+  "interest-lanes/reports/summary.md",
+  "reports/governed-actions/ledger.json",
+  "reports/governed-actions/ledger.md",
+  "reports/operator-brief.json",
+  "reports/operator-brief.md"
+];
+
+function restoreGeneratedArtifacts() {
+  execFileSync("git", ["restore", ...generatedPathsToRestore], { stdio: "inherit" });
+}
+
+try {
+  execFileSync("npm", ["run", "operator:brief"], { stdio: "inherit" });
+  execFileSync("node", ["scripts/record-governed-action.mjs"], { stdio: "inherit" });
 
 const ledger = JSON.parse(fs.readFileSync("reports/governed-actions/ledger.json", "utf8"));
 const report = fs.readFileSync("reports/governed-actions/ledger.md", "utf8");
@@ -21,3 +39,6 @@ if (!report.includes("# Governed Action Ledger")) {
 }
 
 console.log("PASS: governed action ledger smoke test passed.");
+} finally {
+  restoreGeneratedArtifacts();
+}
