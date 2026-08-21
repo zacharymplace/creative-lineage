@@ -1,0 +1,84 @@
+{
+  "schema_version": "systems-builder-lifecycle-v1",
+  "system_id": "creative-lineage",
+  "display_name": "Creative Lineage",
+  "phase": "validate",
+  "condition": "waiting",
+  "source": {
+    "repository": "zacharymplace/creative-lineage",
+    "path": ".",
+    "branch": "main",
+    "commit": "700f388"
+  },
+  "gate": {
+    "type": "human_evidence_required",
+    "description": "The current governed Film lane requires a genuine viewing experience and post-watch questionnaire before the recommendation and calibration loop can advance."
+  },
+  "evidence": [
+    {
+      "kind": "validation",
+      "reference": "npm test",
+      "result": "pass"
+    },
+    {
+      "kind": "interest-next",
+      "reference": "interest-lanes/reports/next.json",
+      "result": "Film"
+    },
+    {
+      "kind": "operator-brief",
+      "reference": "reports/operator-brief.md",
+      "result": "Watch Prisoners (2013), then run questionnaire:add to capture contributor-specific signals."
+    },
+    {
+      "kind": "outcome-calibration",
+      "reference": "outcome-ledger/reports/calibration-report.json",
+      "result": "ready"
+    },
+    {
+      "kind": "database-growth",
+      "reference": "database-growth/reports/status.json",
+      "result": "supporting-work-active"
+    }
+  ],
+  "progress": {
+    "current_lane": "Film",
+    "current_title": "Prisoners (2013)",
+    "questionnaire_responses": 3,
+    "resolved_predictions": 9,
+    "unresolved_predictions": 0,
+    "database_growth_entries": 2,
+    "database_growth_active": 2,
+    "governed_action_ledger_status": "stale",
+    "governed_action_ledger_entries": 6
+  },
+  "last_verified_at": "2026-08-21T20:01:39Z",
+  "next_action": {
+    "description": "Watch Prisoners (2013), then capture a genuine post-watch questionnaire so Creative Lineage can incorporate the resulting contributor-specific and outcome signals.",
+    "command": "npm run questionnaire:add"
+  },
+  "blockers": [
+    "The next Film signal depends on an actual viewing experience and cannot be generated internally.",
+    "Database enrichment, recommendation regeneration, and other preparation work cannot satisfy the human-evidence gate.",
+    "The previously recorded governed-action ledger is stale, although fresh interest-next and operator-brief generation still select the same Film action."
+  ],
+  "capabilities": [
+    "creative-lineage-recommendations",
+    "film-lineage-graph",
+    "contributor-indexing",
+    "watchlist-prioritization",
+    "post-watch-questionnaires",
+    "music-lineage",
+    "book-lineage",
+    "creative-identity-profile",
+    "prediction-outcome-ledger",
+    "calibration",
+    "adaptive-signal-weighting",
+    "interest-lane-governance",
+    "rotation-pressure",
+    "governed-action-ledger",
+    "database-growth-governance",
+    "guarded-imports",
+    "operator-briefing"
+  ]
+}
