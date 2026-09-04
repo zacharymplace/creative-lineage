@@ -1,9 +1,9 @@
 # Interest Lanes Status
 
 - Total lanes: **8**
-- Active lanes: **7**
+- Active lanes: **3**
 - Seed lanes: **0**
-- Hold lanes: **0**
+- Hold lanes: **4**
 
 ## Next lane action
 
@@ -29,7 +29,7 @@
 
 ### Books
 
-- Status: **active**
+- Status: **hold**
 - Purpose: Track books, ratings, reader signals, recommendations, and outcome calibration.
 - Inputs: book ratings, book metadata, prediction outcomes
 - Outputs: book profile, book recommendations, calibration data
@@ -37,7 +37,7 @@
 
 ### Games
 
-- Status: **active**
+- Status: **hold**
 - Purpose: Track games worth playing, design signals, mechanics, studios, and completion notes.
 - Inputs: played games, wishlist, mechanic tags, studio signals
 - Outputs: game recommendations, design lineage, play queue
@@ -63,7 +63,7 @@
 
 ### Physical Builds / Robots
 
-- Status: **active**
+- Status: **hold**
 - Purpose: Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.
 - Inputs: devices, parts, missions, constraints, budgets
 - Outputs: build queue, robot roadmap, purchase candidates
@@ -71,7 +71,7 @@
 
 ### Places / Weekend Trips
 
-- Status: **active**
+- Status: **hold**
 - Purpose: Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.
 - Inputs: locations, distance, dog-friendly notes, food stops, trip type
 - Outputs: weekend shortlist, trip templates, local exploration queue

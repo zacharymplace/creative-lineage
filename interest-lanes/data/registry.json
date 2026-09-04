@@ -37,7 +37,7 @@
   {
     "id": "books",
     "name": "Books",
-    "status": "active",
+    "status": "hold",
     "purpose": "Track books, ratings, reader signals, recommendations, and outcome calibration.",
     "inputs": [
       "book ratings",
@@ -54,7 +54,7 @@
   {
     "id": "games",
     "name": "Games",
-    "status": "active",
+    "status": "hold",
     "purpose": "Track games worth playing, design signals, mechanics, studios, and completion notes.",
     "inputs": [
       "played games",
@@ -117,7 +117,7 @@
   {
     "id": "physical-builds-robots",
     "name": "Physical Builds / Robots",
-    "status": "active",
+    "status": "hold",
     "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
     "inputs": [
       "devices",
@@ -137,7 +137,7 @@
   {
     "id": "places-trips",
     "name": "Places / Weekend Trips",
-    "status": "active",
+    "status": "hold",
     "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
     "inputs": [
       "locations",
