@@ -36,7 +36,9 @@ const scored = lanes.map((lane, index) => {
   const isCurrentNext = lane.name === next.next?.name || lane.id === next.next?.id;
 
   let pressure = 0;
-  if (status === "active") pressure += 2;
+  // Matches build-interest-summary: a federated lane is an active lane whose
+  // engine happens to live in another repo, so it earns the same base pressure.
+  if (["active", "external-active"].includes(status)) pressure += 2;
   if (nextAction) pressure += 3;
   if (stalePressure > 0) pressure += stalePressure;
   if (!hasReport) pressure -= 2;
