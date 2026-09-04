@@ -86,7 +86,9 @@ function buildSourceSweeps(sourcesStatus, now = Date.now()) {
 
   const overdue = [];
   for (const source of sourcesStatus.sources) {
-    if (source.status === "hold") continue;
+    // Only active sources can promote. Nagging to sweep a seed or held source
+    // asks for work that has nowhere to land.
+    if (source.status !== "active") continue;
     const due = source.dueAt ? Date.parse(source.dueAt) : null;
     const neverSwept = !source.lastReviewedAt;
     if (!neverSwept && !(Number.isFinite(due) && due <= now)) continue;

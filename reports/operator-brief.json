@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T04:43:21.088Z",
+  "generatedAt": "2026-09-04T04:49:21.977Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:43:20.911Z",
+    "generatedAt": "2026-09-04T04:49:21.793Z",
     "counts": {
       "total": 8,
       "active": 4,
@@ -424,7 +424,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:43:20.962Z",
+    "generatedAt": "2026-09-04T04:49:21.847Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -484,7 +484,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:43:21.017Z",
+    "generatedAt": "2026-09-04T04:49:21.903Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -592,24 +592,6 @@
         "overdueDays": null
       },
       {
-        "id": "cosmos-notes",
-        "name": "Cosmos Notes",
-        "role": "authored",
-        "cadenceDays": 14,
-        "dueAt": null,
-        "neverSwept": true,
-        "overdueDays": null
-      },
-      {
-        "id": "imdb",
-        "name": "IMDb",
-        "role": "capture",
-        "cadenceDays": 90,
-        "dueAt": null,
-        "neverSwept": true,
-        "overdueDays": null
-      },
-      {
         "id": "letterboxd",
         "name": "Letterboxd",
         "role": "capture",
@@ -648,7 +630,7 @@
     "source": "database-growth/ledger.schema.json",
     "entries": 2,
     "active": 2,
-    "generatedAt": "2026-09-04T04:43:20.638Z",
+    "generatedAt": "2026-09-04T04:49:21.508Z",
     "nextActions": [
       {
         "id": "seed-film-core",
@@ -682,7 +664,7 @@
     "entries": 6,
     "status": "stale",
     "staleHours": 24,
-    "ageHours": 1566.83,
+    "ageHours": 1566.93,
     "latest": {
       "recordedAt": "2026-06-30T21:53:45.329Z",
       "generatedAt": "2026-06-30T21:53:45.295Z",

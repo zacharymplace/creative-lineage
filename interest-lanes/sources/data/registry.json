@@ -47,12 +47,12 @@
     "id": "cosmos-notes",
     "name": "Cosmos Notes",
     "role": "authored",
-    "status": "active",
+    "status": "seed",
     "system": "cosmos.so",
     "url": "https://cosmos.so/zendigits/collections",
     "captureRule": "Principles written directly in Cosmos rather than found elsewhere. Structured as Core / Rules / Goal, and canonical the moment they are written.",
     "promotionCriteria": [
-      "Filed into one of the Music Systems sub-collections; unfiled notes stay put.",
+      "Filed into a Music Systems sub-collection that fits what the note is about; the existing five cover listening and collecting, and the studio and production notes have no home yet.",
       "States a rule or a check, not an open question.",
       "Maps to exactly one interest lane."
     ],

@@ -41,7 +41,7 @@
       "id": "cosmos-notes",
       "name": "Cosmos Notes",
       "role": "authored",
-      "status": "active",
+      "status": "seed",
       "system": "cosmos.so",
       "cadenceDays": 14,
       "lastReviewedAt": null,

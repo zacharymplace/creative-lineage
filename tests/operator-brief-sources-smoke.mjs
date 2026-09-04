@@ -30,6 +30,19 @@ try {
     throw new Error("Operator brief must flag never-swept sources as due.");
   }
 
+  // A source that cannot promote must not appear in the due list.
+  const registryNow = JSON.parse(original);
+  const dueNow = brief
+    .split("## Sources")[1]
+    .split("## Database growth")[0]
+    .split("\n")
+    .filter((line) => line.startsWith("- **"));
+  for (const source of registryNow.filter((entry) => entry.status !== "active")) {
+    if (dueNow.some((line) => line.includes(`**${source.name}** (`))) {
+      throw new Error(`${source.id} is ${source.status} but listed as a due sweep.`);
+    }
+  }
+
   // The report stores dueAt only; the brief is what decides overdue. A source
   // swept today must drop out of the due list even though the report is unchanged
   // in shape — that separation is the whole reason the report stays deterministic.
@@ -48,7 +61,10 @@ try {
   if (dueLines.some((line) => line.includes("**Cosmos** ("))) {
     throw new Error("A source swept today must not appear in the brief's due list.");
   }
-  if (!dueLines.some((line) => line.includes("**Cosmos Notes**"))) {
+  const otherActive = registryNow.find(
+    (entry) => entry.status === "active" && entry.id !== "cosmos"
+  );
+  if (!dueLines.some((line) => line.includes(`**${otherActive.name}** (`))) {
     throw new Error("Sweeping one source must not remove the others from the due list.");
   }
 } finally {
