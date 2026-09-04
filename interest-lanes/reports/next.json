@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T21:27:47.608Z",
+  "generatedAt": "2026-09-04T04:23:32.270Z",
   "source": "interest-lanes/reports/summary.json",
   "next": {
     "id": "film",
@@ -43,9 +43,13 @@
       "name": "Food / Restaurants",
       "status": "external-active",
       "priority": 2,
-      "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-      "nextCandidate": null,
-      "source": "external:TasteGraph"
+      "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+      "nextCandidate": {
+        "id": "exercise-new-york-bagel",
+        "title": "Run a bagel session in new-york",
+        "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+      },
+      "source": "interest-lanes/food/reports/status.json"
     },
     {
       "id": "places-trips",

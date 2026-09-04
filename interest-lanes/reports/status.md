@@ -57,7 +57,7 @@
 - Purpose: Track restaurants, meals, cuisines, cooking ideas, and taste patterns.
 - Inputs: restaurants, dishes, locations, cuisine tags
 - Outputs: food recommendations, home cooking ideas, local shortlist
-- Next action: Connect TasteGraph status output into the interest lane registry.
+- Next action: Work the next TasteGraph candidate from the food lane report.
 - External system: **TasteGraph**
 - External role: food and restaurant recommendation engine
 

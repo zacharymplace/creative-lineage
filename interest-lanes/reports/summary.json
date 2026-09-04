@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T21:27:47.507Z",
+  "generatedAt": "2026-09-04T04:23:32.215Z",
   "counts": {
     "total": 8,
     "active": 8,
@@ -74,10 +74,22 @@
       "id": "food-restaurants",
       "name": "Food / Restaurants",
       "status": "external-active",
-      "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-      "report": "external:TasteGraph",
-      "nextCandidate": null,
-      "counts": null
+      "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+      "report": "interest-lanes/food/reports/status.json",
+      "nextCandidate": {
+        "id": "exercise-new-york-bagel",
+        "title": "Run a bagel session in new-york",
+        "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+      },
+      "counts": {
+        "cities": 2,
+        "markets": 8,
+        "verticals": 6,
+        "exercised": 5,
+        "events": 78,
+        "outcomes": 10,
+        "feedback": 4
+      }
     },
     {
       "id": "physical-builds-robots",
@@ -161,8 +173,12 @@
     {
       "id": "food-restaurants",
       "name": "Food / Restaurants",
-      "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-      "nextCandidate": null
+      "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+      "nextCandidate": {
+        "id": "exercise-new-york-bagel",
+        "title": "Run a bagel session in new-york",
+        "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+      }
     },
     {
       "id": "physical-builds-robots",

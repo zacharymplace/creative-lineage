@@ -1,6 +1,6 @@
 # Interest Lanes Next Action
 
-Generated: 2026-06-30T21:27:47.608Z
+Generated: 2026-09-04T04:23:32.270Z
 
 ## Next action
 
@@ -14,7 +14,7 @@ Generated: 2026-06-30T21:27:47.608Z
 
 - **Film**: Watch Prisoners (2013), then capture a post-watch questionnaire.
 - **Physical Builds / Robots** — Inspect property: Install home cameras, then run the first property inspection mission.
-- **Food / Restaurants**: Connect TasteGraph status output into the interest lane registry.
+- **Food / Restaurants** — Run a bagel session in new-york: Work the next TasteGraph candidate from the food lane report.
 - **Places / Weekend Trips** — Galena: Plan the next Galena or Starved Rock weekend using the trip system.
 - **Games** — Outer Wilds: Play Outer Wilds, then capture completion/design signals.
 - **Graphic Tees / Visual Culture** — Create screenwear source list: Create the screenwear source list and tee wishlist.

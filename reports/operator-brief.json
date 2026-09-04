@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T21:27:47.814Z",
+  "generatedAt": "2026-09-04T04:23:32.403Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -270,13 +270,13 @@
           "home cooking ideas",
           "local shortlist"
         ],
-        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
+        "nextAction": "Work the next TasteGraph candidate from the food lane report.",
         "externalSystem": {
           "name": "TasteGraph",
           "type": "repo",
           "role": "food and restaurant recommendation engine"
         },
-        "report": null
+        "report": "interest-lanes/food/reports/status.json"
       },
       {
         "id": "physical-builds-robots",
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-06-30T21:27:47.507Z",
+    "generatedAt": "2026-09-04T04:23:32.215Z",
     "counts": {
       "total": 8,
       "active": 8,
@@ -396,10 +396,22 @@
         "id": "food-restaurants",
         "name": "Food / Restaurants",
         "status": "external-active",
-        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-        "report": "external:TasteGraph",
-        "nextCandidate": null,
-        "counts": null
+        "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+        "report": "interest-lanes/food/reports/status.json",
+        "nextCandidate": {
+          "id": "exercise-new-york-bagel",
+          "title": "Run a bagel session in new-york",
+          "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+        },
+        "counts": {
+          "cities": 2,
+          "markets": 8,
+          "verticals": 6,
+          "exercised": 5,
+          "events": 78,
+          "outcomes": 10,
+          "feedback": 4
+        }
       },
       {
         "id": "physical-builds-robots",
@@ -483,8 +495,12 @@
       {
         "id": "food-restaurants",
         "name": "Food / Restaurants",
-        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-        "nextCandidate": null
+        "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+        "nextCandidate": {
+          "id": "exercise-new-york-bagel",
+          "title": "Run a bagel session in new-york",
+          "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+        }
       },
       {
         "id": "physical-builds-robots",
@@ -513,7 +529,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-06-30T21:27:47.608Z",
+    "generatedAt": "2026-09-04T04:23:32.270Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -556,9 +572,13 @@
         "name": "Food / Restaurants",
         "status": "external-active",
         "priority": 2,
-        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-        "nextCandidate": null,
-        "source": "external:TasteGraph"
+        "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+        "nextCandidate": {
+          "id": "exercise-new-york-bagel",
+          "title": "Run a bagel session in new-york",
+          "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+        },
+        "source": "interest-lanes/food/reports/status.json"
       },
       {
         "id": "places-trips",
@@ -621,7 +641,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-06-30T21:27:47.713Z",
+    "generatedAt": "2026-09-04T04:23:32.325Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -702,6 +722,19 @@
         "rotationPressure": 7.04
       },
       {
+        "id": "food-restaurants",
+        "name": "Food / Restaurants",
+        "status": "external-active",
+        "nextAction": "Work the next TasteGraph candidate from the food lane report.",
+        "report": "interest-lanes/food/reports/status.json",
+        "lastTouched": null,
+        "staleAfterDays": 14,
+        "ageDays": null,
+        "stalePressure": 2,
+        "isCurrentNext": false,
+        "rotationPressure": 7.03
+      },
+      {
         "id": "physical-builds-robots",
         "name": "Physical Builds / Robots",
         "status": "active",
@@ -739,24 +772,109 @@
         "stalePressure": 2,
         "isCurrentNext": true,
         "rotationPressure": 6.08
+      }
+    ]
+  },
+  "sourceSweeps": {
+    "counts": {
+      "sources": 5,
+      "byRole": {
+        "capture": 3,
+        "authored": 1,
+        "canonical": 1
+      },
+      "domains": 15,
+      "unmappedDomains": 4,
+      "lanes": 8,
+      "lanesWithSource": 3,
+      "lanesWithEngine": 1,
+      "lanesUnsupplied": 4
+    },
+    "overdue": [
+      {
+        "id": "cosmos",
+        "name": "Cosmos",
+        "role": "capture",
+        "cadenceDays": 30,
+        "dueAt": null,
+        "neverSwept": true,
+        "overdueDays": null
       },
       {
-        "id": "food-restaurants",
-        "name": "Food / Restaurants",
-        "status": "external-active",
-        "nextAction": "Connect TasteGraph status output into the interest lane registry.",
-        "report": "external:TasteGraph",
-        "lastTouched": null,
-        "staleAfterDays": 14,
-        "ageDays": null,
-        "stalePressure": 2,
-        "isCurrentNext": false,
-        "rotationPressure": 5.03
+        "id": "cosmos-notes",
+        "name": "Cosmos Notes",
+        "role": "authored",
+        "cadenceDays": 14,
+        "dueAt": null,
+        "neverSwept": true,
+        "overdueDays": null
+      },
+      {
+        "id": "imdb",
+        "name": "IMDb",
+        "role": "capture",
+        "cadenceDays": 90,
+        "dueAt": null,
+        "neverSwept": true,
+        "overdueDays": null
+      },
+      {
+        "id": "letterboxd",
+        "name": "Letterboxd",
+        "role": "capture",
+        "cadenceDays": 30,
+        "dueAt": null,
+        "neverSwept": true,
+        "overdueDays": null
+      },
+      {
+        "id": "mymind",
+        "name": "Mymind",
+        "role": "canonical",
+        "cadenceDays": 30,
+        "dueAt": null,
+        "neverSwept": true,
+        "overdueDays": null
+      }
+    ],
+    "nextSweep": {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "role": "capture",
+      "cadenceDays": 30,
+      "dueAt": null,
+      "neverSwept": true,
+      "overdueDays": null
+    },
+    "nextCandidate": {
+      "id": "review-cosmos",
+      "title": "Sweep Cosmos",
+      "reason": "Cosmos has never been swept through this system, so nothing has been promoted out of it yet."
+    }
+  },
+  "databaseGrowthStatus": {
+    "ok": true,
+    "source": "database-growth/ledger.schema.json",
+    "entries": 2,
+    "active": 2,
+    "generatedAt": "2026-09-04T04:23:31.932Z",
+    "nextActions": [
+      {
+        "id": "seed-film-core",
+        "domain": "film",
+        "status": "active",
+        "nextAction": "Add 5 films with ratings, contributors, and post-watch signals."
+      },
+      {
+        "id": "seed-music-core",
+        "domain": "music",
+        "status": "active",
+        "nextAction": "Add 5 releases with ratings and listener notes."
       }
     ]
   },
   "governedAction": {
-    "mode": "continue",
+    "mode": "human-approved-action",
     "currentNext": "Film",
     "currentNextPressure": 6.08,
     "recommendedLane": "Music",
@@ -766,6 +884,28 @@
     "lane": "Film",
     "action": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
     "reason": "Current next action remains inside rotation tolerance."
+  },
+  "governedActionStatus": {
+    "ok": true,
+    "ledger": "reports/governed-actions/ledger.json",
+    "entries": 6,
+    "status": "stale",
+    "staleHours": 24,
+    "ageHours": 1566.5,
+    "latest": {
+      "recordedAt": "2026-06-30T21:53:45.329Z",
+      "generatedAt": "2026-06-30T21:53:45.295Z",
+      "mode": "human-approved-action",
+      "currentNext": "Film",
+      "currentNextPressure": 6.08,
+      "recommendedLane": "Music",
+      "recommendedPressure": 7.07,
+      "delta": 0.9900000000000002,
+      "threshold": 1,
+      "lane": "Film",
+      "action": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "reason": "Current next action remains inside rotation tolerance."
+    }
   },
   "nextAction": "Watch Prisoners (2013), then run questionnaire:add to capture contributor-specific signals."
 }

@@ -1,6 +1,6 @@
 # Interest Lanes Summary
 
-Generated: 2026-06-30T21:27:47.507Z
+Generated: 2026-09-04T04:23:32.215Z
 
 ## Counts
 
@@ -35,7 +35,8 @@ Generated: 2026-06-30T21:27:47.507Z
 
 ### Food / Restaurants
 
-- Next action: Connect TasteGraph status output into the interest lane registry.
+- Next action: Work the next TasteGraph candidate from the food lane report.
+- Next candidate: **Run a bagel session in new-york**
 
 ### Physical Builds / Robots
 
