@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T05:01:41.996Z",
+  "generatedAt": "2026-09-04T05:04:01.968Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-09-04T05:01:41.817Z",
+    "generatedAt": "2026-09-04T05:04:01.783Z",
     "counts": {
       "total": 8,
       "active": 4,
@@ -424,7 +424,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-09-04T05:01:41.870Z",
+    "generatedAt": "2026-09-04T05:04:01.838Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -484,7 +484,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-09-04T05:01:41.922Z",
+    "generatedAt": "2026-09-04T05:04:01.891Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -583,15 +583,6 @@
     },
     "overdue": [
       {
-        "id": "cosmos",
-        "name": "Cosmos",
-        "role": "capture",
-        "cadenceDays": 30,
-        "dueAt": null,
-        "neverSwept": true,
-        "overdueDays": null
-      },
-      {
         "id": "letterboxd",
         "name": "Letterboxd",
         "role": "capture",
@@ -611,8 +602,8 @@
       }
     ],
     "nextSweep": {
-      "id": "cosmos",
-      "name": "Cosmos",
+      "id": "letterboxd",
+      "name": "Letterboxd",
       "role": "capture",
       "cadenceDays": 30,
       "dueAt": null,
@@ -620,9 +611,9 @@
       "overdueDays": null
     },
     "nextCandidate": {
-      "id": "review-cosmos",
-      "title": "Sweep Cosmos",
-      "reason": "Cosmos has never been swept through this system, so nothing has been promoted out of it yet."
+      "id": "review-imdb",
+      "title": "Sweep IMDb",
+      "reason": "IMDb has never been swept through this system, so nothing has been promoted out of it yet."
     }
   },
   "databaseGrowthStatus": {
@@ -630,7 +621,7 @@
     "source": "database-growth/ledger.schema.json",
     "entries": 2,
     "active": 2,
-    "generatedAt": "2026-09-04T05:01:41.547Z",
+    "generatedAt": "2026-09-04T05:04:01.515Z",
     "nextActions": [
       {
         "id": "seed-film-core",
@@ -664,7 +655,7 @@
     "entries": 6,
     "status": "stale",
     "staleHours": 24,
-    "ageHours": 1567.13,
+    "ageHours": 1567.17,
     "latest": {
       "recordedAt": "2026-06-30T21:53:45.329Z",
       "generatedAt": "2026-06-30T21:53:45.295Z",

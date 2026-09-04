@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-09-04T05:01:41.996Z
+Generated: 2026-09-04T05:04:01.968Z
 
 ## Status
 
@@ -65,12 +65,11 @@ Generated: 2026-09-04T05:01:41.996Z
 
 - Sources: **5**
 - Lanes with no upstream supply: **4**
-- Sweeps due: **3**
-- **Cosmos** (capture) — never swept, every 30d
+- Sweeps due: **2**
 - **Letterboxd** (capture) — never swept, every 30d
 - **Mymind** (canonical) — never swept, every 30d
-- Next sweep: **Cosmos**
-- Command: `npm run sources:review -- cosmos`
+- Next sweep: **Letterboxd**
+- Command: `npm run sources:review -- letterboxd`
 - Source: `interest-lanes/sources/reports/status.json`
 
 ## Database growth
@@ -90,7 +89,7 @@ Generated: 2026-09-04T05:01:41.996Z
 
 - Status: **stale**
 - Entries: **6**
-- Age hours: **1567.13**
+- Age hours: **1567.17**
 - Stale after hours: **24**
 
 ## Recommended governed action

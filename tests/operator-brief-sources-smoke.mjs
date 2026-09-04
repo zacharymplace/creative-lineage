@@ -61,9 +61,13 @@ try {
   if (dueLines.some((line) => line.includes("**Cosmos** ("))) {
     throw new Error("A source swept today must not appear in the brief's due list.");
   }
+  // Must itself still be due, or its absence proves nothing.
   const otherActive = registryNow.find(
-    (entry) => entry.status === "active" && entry.id !== "cosmos"
+    (entry) => entry.status === "active" && entry.id !== "cosmos" && !entry.lastReviewedAt
   );
+  if (!otherActive) {
+    throw new Error("Expected another active, unswept source to compare against.");
+  }
   if (!dueLines.some((line) => line.includes(`**${otherActive.name}** (`))) {
     throw new Error("Sweeping one source must not remove the others from the due list.");
   }
