@@ -77,8 +77,45 @@ function buildGovernedAction({ interestNext, rotationPressure }) {
 
 const rotationPressurePath = "interest-lanes/reports/rotation-pressure.json";
 const rotationPressure = readJson(rotationPressurePath, null);
+const sourcesStatus = readJson("interest-lanes/sources/reports/status.json", null);
 const databaseGrowthStatus = readJson("database-growth/reports/status.json", null);
 const databaseGrowthNext = readJson("database-growth/reports/next.json", null);
+
+function buildSourceSweeps(sourcesStatus, now = Date.now()) {
+  if (!sourcesStatus?.sources) return null;
+
+  const overdue = [];
+  for (const source of sourcesStatus.sources) {
+    if (source.status === "hold") continue;
+    const due = source.dueAt ? Date.parse(source.dueAt) : null;
+    const neverSwept = !source.lastReviewedAt;
+    if (!neverSwept && !(Number.isFinite(due) && due <= now)) continue;
+    overdue.push({
+      id: source.id,
+      name: source.name,
+      role: source.role,
+      cadenceDays: source.cadenceDays,
+      dueAt: source.dueAt,
+      neverSwept,
+      overdueDays: neverSwept || !Number.isFinite(due) ? null : Math.floor((now - due) / 86400000)
+    });
+  }
+
+  overdue.sort((a, b) => {
+    if (a.neverSwept !== b.neverSwept) return a.neverSwept ? -1 : 1;
+    if (a.overdueDays !== b.overdueDays) return (b.overdueDays ?? 0) - (a.overdueDays ?? 0);
+    return a.id.localeCompare(b.id);
+  });
+
+  return {
+    counts: sourcesStatus.counts,
+    overdue,
+    nextSweep: overdue[0] ?? null,
+    nextCandidate: sourcesStatus.nextCandidate ?? null
+  };
+}
+
+const sourceSweeps = buildSourceSweeps(sourcesStatus);
 
 const governedAction = buildGovernedAction({ interestNext, rotationPressure });
 
@@ -107,6 +144,7 @@ const brief = {
   interestSummary,
   interestNext,
   rotationPressure,
+  sourceSweeps,
   databaseGrowthStatus,
   governedAction,
   governedActionStatus,
@@ -221,6 +259,30 @@ if (rotationPressure?.recommendedRotation) {
   lines.push(`- Action: ${rotation.nextAction ?? rotation.action ?? "n/a"}`);
 } else {
   lines.push("- No rotation pressure report found.");
+}
+
+lines.push("");
+lines.push("## Sources");
+lines.push("");
+
+if (sourceSweeps) {
+  const { counts, overdue, nextSweep } = sourceSweeps;
+  lines.push(`- Sources: **${counts.sources}**`);
+  lines.push(`- Lanes with no upstream supply: **${counts.lanesUnsupplied}**`);
+  lines.push(`- Sweeps due: **${overdue.length}**`);
+
+  for (const source of overdue) {
+    const lateness = source.neverSwept ? "never swept" : `${source.overdueDays}d overdue`;
+    lines.push(`- **${source.name}** (${source.role}) — ${lateness}, every ${source.cadenceDays}d`);
+  }
+
+  if (nextSweep) {
+    lines.push(`- Next sweep: **${nextSweep.name}**`);
+    lines.push(`- Command: \`npm run sources:review -- ${nextSweep.id}\``);
+  }
+  lines.push("- Source: `interest-lanes/sources/reports/status.json`");
+} else {
+  lines.push("- No sources status report found.");
 }
 
 lines.push("");
