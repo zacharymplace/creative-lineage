@@ -16,8 +16,19 @@ try {
   if (!md.includes("## Active lane next actions")) {
     throw new Error("Expected active lane next actions section.");
   }
-  if (!summary.activeLanes.some((lane) => lane.name === "Physical Builds / Robots")) {
-    throw new Error("Expected physical builds lane in active summary.");
+  // Naming a specific lane here would break the moment that lane is legitimately
+  // put on hold. What matters is that the summary agrees with the registry.
+  const registry = JSON.parse(fs.readFileSync("interest-lanes/data/registry.json", "utf8"));
+  const listed = new Set(summary.activeLanes.map((lane) => lane.id));
+
+  for (const lane of registry) {
+    const shouldBeActive = ["active", "external-active"].includes(lane.status);
+    if (shouldBeActive && !listed.has(lane.id)) {
+      throw new Error(`Lane ${lane.id} is ${lane.status} but missing from the active summary.`);
+    }
+    if (!shouldBeActive && listed.has(lane.id)) {
+      throw new Error(`Lane ${lane.id} is ${lane.status} but listed as active.`);
+    }
   }
 
   console.log("PASS: interest summary smoke test passed.");
