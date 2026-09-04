@@ -7,16 +7,34 @@
   "properties": {
     "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
     "name": { "type": "string", "minLength": 1 },
-    "status": { "type": "string", "enum": ["active", "seed", "hold"] },
+    "status": { "type": "string", "enum": ["active", "external-active", "seed", "hold"] },
     "purpose": { "type": "string", "minLength": 1 },
-    "inputs": {
-      "type": "array",
-      "items": { "type": "string" }
+    "inputs": { "type": "array", "items": { "type": "string" } },
+    "outputs": { "type": "array", "items": { "type": "string" } },
+    "nextAction": { "type": "string", "minLength": 1 },
+    "report": {
+      "description": "Path to the lane's generated status JSON, or null when the lane has no local report yet.",
+      "type": ["string", "null"]
     },
-    "outputs": {
-      "type": "array",
-      "items": { "type": "string" }
-    },
-    "nextAction": { "type": "string", "minLength": 1 }
-  }
+    "externalSystem": {
+      "description": "Set when the lane's engine lives outside this repo. The lane still declares purpose, inputs, outputs and nextAction here; the external system owns the data and produces the report.",
+      "type": "object",
+      "required": ["name", "type", "role"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "enum": ["repo", "service", "app"] },
+        "role": { "type": "string", "minLength": 1 }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["status"],
+        "properties": { "status": { "const": "external-active" } }
+      },
+      "then": { "required": ["externalSystem"] }
+    }
+  ]
 }
