@@ -1,0 +1,228 @@
+{
+  "ok": true,
+  "counts": {
+    "sources": 5,
+    "byRole": {
+      "capture": 3,
+      "authored": 1,
+      "canonical": 1
+    },
+    "domains": 15,
+    "unmappedDomains": 4,
+    "lanes": 8,
+    "lanesWithSource": 3,
+    "lanesWithEngine": 1,
+    "lanesUnsupplied": 4
+  },
+  "nextCandidate": {
+    "id": "review-cosmos",
+    "title": "Sweep Cosmos",
+    "reason": "Cosmos has never been swept through this system, so nothing has been promoted out of it yet."
+  },
+  "sources": [
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "role": "capture",
+      "status": "active",
+      "system": "cosmos.so",
+      "cadenceDays": 30,
+      "lastReviewedAt": null,
+      "dueAt": null,
+      "promotesTo": "mymind",
+      "criteria": 4,
+      "domains": 4,
+      "unmapped": [
+        "Code Interfaces",
+        "Systems Strategy"
+      ]
+    },
+    {
+      "id": "cosmos-notes",
+      "name": "Cosmos Notes",
+      "role": "authored",
+      "status": "active",
+      "system": "cosmos.so",
+      "cadenceDays": 14,
+      "lastReviewedAt": null,
+      "dueAt": null,
+      "promotesTo": "music",
+      "criteria": 3,
+      "domains": 5,
+      "unmapped": []
+    },
+    {
+      "id": "imdb",
+      "name": "IMDb",
+      "role": "capture",
+      "status": "seed",
+      "system": "imdb.com",
+      "cadenceDays": 90,
+      "lastReviewedAt": null,
+      "dueAt": null,
+      "promotesTo": "film",
+      "criteria": 3,
+      "domains": 1,
+      "unmapped": []
+    },
+    {
+      "id": "letterboxd",
+      "name": "Letterboxd",
+      "role": "capture",
+      "status": "active",
+      "system": "letterboxd.com",
+      "cadenceDays": 30,
+      "lastReviewedAt": null,
+      "dueAt": null,
+      "promotesTo": "film",
+      "criteria": 3,
+      "domains": 1,
+      "unmapped": []
+    },
+    {
+      "id": "mymind",
+      "name": "Mymind",
+      "role": "canonical",
+      "status": "active",
+      "system": "mymind.com",
+      "cadenceDays": 30,
+      "lastReviewedAt": null,
+      "dueAt": null,
+      "promotesTo": null,
+      "criteria": 3,
+      "domains": 4,
+      "unmapped": [
+        "Code Interfaces",
+        "Systems Strategy"
+      ]
+    }
+  ],
+  "laneCoverage": [
+    {
+      "id": "books",
+      "name": "Books",
+      "sources": [],
+      "engine": null,
+      "supply": "none"
+    },
+    {
+      "id": "film",
+      "name": "Film",
+      "sources": [
+        "imdb/ratings",
+        "letterboxd/ratings"
+      ],
+      "engine": null,
+      "supply": "source"
+    },
+    {
+      "id": "food-restaurants",
+      "name": "Food / Restaurants",
+      "sources": [],
+      "engine": "TasteGraph",
+      "supply": "engine"
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "sources": [],
+      "engine": null,
+      "supply": "none"
+    },
+    {
+      "id": "graphic-tees-visual-culture",
+      "name": "Graphic Tees / Visual Culture",
+      "sources": [
+        "cosmos/identity-atmosphere",
+        "mymind/identity-atmosphere"
+      ],
+      "engine": null,
+      "supply": "source"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "sources": [
+        "cosmos-notes/album-worlds",
+        "cosmos-notes/booth-gear",
+        "cosmos-notes/covers-art",
+        "cosmos-notes/crate-energy",
+        "cosmos-notes/listening-rooms",
+        "cosmos/music-systems",
+        "mymind/music-systems"
+      ],
+      "engine": null,
+      "supply": "source"
+    },
+    {
+      "id": "physical-builds-robots",
+      "name": "Physical Builds / Robots",
+      "sources": [],
+      "engine": null,
+      "supply": "none"
+    },
+    {
+      "id": "places-trips",
+      "name": "Places / Weekend Trips",
+      "sources": [],
+      "engine": null,
+      "supply": "none"
+    }
+  ],
+  "unmappedDomains": [
+    {
+      "source": "cosmos",
+      "domain": "code-interfaces",
+      "name": "Code Interfaces"
+    },
+    {
+      "source": "cosmos",
+      "domain": "systems-strategy",
+      "name": "Systems Strategy"
+    },
+    {
+      "source": "mymind",
+      "domain": "code-interfaces",
+      "name": "Code Interfaces"
+    },
+    {
+      "source": "mymind",
+      "domain": "systems-strategy",
+      "name": "Systems Strategy"
+    }
+  ],
+  "topSignals": [
+    {
+      "signal": "music",
+      "score": 7
+    },
+    {
+      "signal": "film",
+      "score": 2
+    },
+    {
+      "signal": "graphic-tees-visual-culture",
+      "score": 2
+    },
+    {
+      "signal": "books",
+      "score": 0
+    },
+    {
+      "signal": "food-restaurants",
+      "score": 0
+    },
+    {
+      "signal": "games",
+      "score": 0
+    },
+    {
+      "signal": "physical-builds-robots",
+      "score": 0
+    },
+    {
+      "signal": "places-trips",
+      "score": 0
+    }
+  ]
+}

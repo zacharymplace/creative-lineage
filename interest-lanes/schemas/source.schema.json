@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Interest Source",
+  "description": "An upstream capture, authoring, or canonical-reference surface that feeds interest lanes. A source owns no outcomes: unlike an externalSystem, it does not score, recommend, or resolve. It holds material until promotion criteria are met.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "role",
+    "status",
+    "system",
+    "captureRule",
+    "promotionCriteria",
+    "promotesTo",
+    "cadenceDays",
+    "lastReviewedAt",
+    "domains"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "description": "capture = arrives unfiltered from outside. authored = originates here; canonical on write. canonical = arrives only by promotion.",
+      "type": "string",
+      "enum": [
+        "capture",
+        "authored",
+        "canonical"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "seed",
+        "hold"
+      ]
+    },
+    "system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "captureRule": {
+      "description": "What belongs in this source. One sentence, written so a thing can be judged in or out without interpretation.",
+      "type": "string",
+      "minLength": 1
+    },
+    "promotionCriteria": {
+      "description": "What earns an item passage out of this source. Every criterion must be checkable without re-reading the item's whole history.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "promotesTo": {
+      "description": "id of the source or lane an item moves to, or null when this source is terminal.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cadenceDays": {
+      "description": "How often this source is swept. Due date is derived from lastReviewedAt, never from the clock, so reports stay deterministic.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "lastReviewedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "domains": {
+      "description": "The source's internal cluster structure. Each domain declares which interest lanes it supplies; an empty feeds array is a real signal that the domain has nowhere to land.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "feeds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "feeds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

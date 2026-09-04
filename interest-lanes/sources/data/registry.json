@@ -1,0 +1,195 @@
+[
+  {
+    "id": "cosmos",
+    "name": "Cosmos",
+    "role": "capture",
+    "status": "active",
+    "system": "cosmos.so",
+    "url": "https://cosmos.so",
+    "captureRule": "External saves only — links, images and references found elsewhere and pulled into Cosmos. Notes written inside Cosmos belong to cosmos-notes, not here.",
+    "promotionCriteria": [
+      "Filed into a collection rather than left loose on the profile.",
+      "Maps to exactly one interest lane.",
+      "Adds something the canonical store does not already hold.",
+      "Still holds one cadence window after its capture date, which Cosmos records on every save."
+    ],
+    "promotesTo": "mymind",
+    "cadenceDays": 30,
+    "lastReviewedAt": null,
+    "domains": [
+      {
+        "id": "music-systems",
+        "name": "Music Systems",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "code-interfaces",
+        "name": "Code Interfaces",
+        "feeds": []
+      },
+      {
+        "id": "systems-strategy",
+        "name": "Systems Strategy",
+        "feeds": []
+      },
+      {
+        "id": "identity-atmosphere",
+        "name": "Identity Atmosphere",
+        "feeds": [
+          "graphic-tees-visual-culture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cosmos-notes",
+    "name": "Cosmos Notes",
+    "role": "authored",
+    "status": "active",
+    "system": "cosmos.so",
+    "url": "https://cosmos.so/zendigits/collections",
+    "captureRule": "Principles written directly in Cosmos rather than found elsewhere. Structured as Core / Rules / Goal, and canonical the moment they are written.",
+    "promotionCriteria": [
+      "Filed into one of the Music Systems sub-collections; unfiled notes stay put.",
+      "States a rule or a check, not an open question.",
+      "Maps to exactly one interest lane."
+    ],
+    "promotesTo": "music",
+    "cadenceDays": 14,
+    "lastReviewedAt": null,
+    "domains": [
+      {
+        "id": "album-worlds",
+        "name": "Album Worlds",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "booth-gear",
+        "name": "Booth Gear",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "covers-art",
+        "name": "Covers Art",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "crate-energy",
+        "name": "Crate Energy",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "listening-rooms",
+        "name": "Listening Rooms",
+        "feeds": [
+          "music"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mymind",
+    "name": "Mymind",
+    "role": "canonical",
+    "status": "active",
+    "system": "mymind.com",
+    "url": "https://mymind.com",
+    "captureRule": "Only items promoted out of a capture source. Nothing enters canonical directly.",
+    "promotionCriteria": [
+      "The lane it feeds is currently active, not seed or hold.",
+      "It answers a question the lane is actually asking, rather than sitting as general reference.",
+      "It can be stated as a candidate with a title and a reason."
+    ],
+    "promotesTo": null,
+    "cadenceDays": 30,
+    "lastReviewedAt": null,
+    "domains": [
+      {
+        "id": "music-systems",
+        "name": "Music Systems",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "code-interfaces",
+        "name": "Code Interfaces",
+        "feeds": []
+      },
+      {
+        "id": "systems-strategy",
+        "name": "Systems Strategy",
+        "feeds": []
+      },
+      {
+        "id": "identity-atmosphere",
+        "name": "Identity Atmosphere",
+        "feeds": [
+          "graphic-tees-visual-culture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "letterboxd",
+    "name": "Letterboxd",
+    "role": "capture",
+    "status": "active",
+    "system": "letterboxd.com",
+    "url": "https://letterboxd.com",
+    "captureRule": "Every film rated on Letterboxd, taken as the ratings CSV export. There is no selection at capture — the export is the capture.",
+    "promotionCriteria": [
+      "The row parses into a rating candidate with title, year and rating.",
+      "The film is not already present in data/films.json.",
+      "It enters through the guarded apply path, never by direct mutation of core data."
+    ],
+    "promotesTo": "film",
+    "cadenceDays": 30,
+    "lastReviewedAt": null,
+    "domains": [
+      {
+        "id": "ratings",
+        "name": "Film Ratings",
+        "feeds": [
+          "film"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "imdb",
+    "name": "IMDb",
+    "role": "capture",
+    "status": "seed",
+    "system": "imdb.com",
+    "url": "https://imdb.com",
+    "captureRule": "Ratings held on IMDb rather than Letterboxd, taken as the ratings CSV export.",
+    "promotionCriteria": [
+      "The row parses into a rating candidate with title, year and rating.",
+      "The film is not already present in data/films.json.",
+      "An apply path and mutation guard exist for this adapter — today only preview does, which is why this source is seed and not active."
+    ],
+    "promotesTo": "film",
+    "cadenceDays": 90,
+    "lastReviewedAt": null,
+    "domains": [
+      {
+        "id": "ratings",
+        "name": "Film Ratings",
+        "feeds": [
+          "film"
+        ]
+      }
+    ]
+  }
+]
