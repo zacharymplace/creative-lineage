@@ -106,13 +106,13 @@
       "home cooking ideas",
       "local shortlist"
     ],
-    "nextAction": "Connect TasteGraph status output into the interest lane registry.",
+    "nextAction": "Work the next TasteGraph candidate from the food lane report.",
     "externalSystem": {
       "name": "TasteGraph",
       "type": "repo",
       "role": "food and restaurant recommendation engine"
     },
-    "report": null
+    "report": "interest-lanes/food/reports/status.json"
   },
   {
     "id": "physical-builds-robots",

@@ -1,0 +1,110 @@
+{
+  "ok": true,
+  "lane": "food-restaurants",
+  "name": "Food / Restaurants",
+  "external": {
+    "name": "TasteGraph",
+    "type": "repo",
+    "available": true
+  },
+  "counts": {
+    "cities": 2,
+    "markets": 8,
+    "verticals": 6,
+    "exercised": 5,
+    "events": 78,
+    "outcomes": 10,
+    "feedback": 4
+  },
+  "lastEventAt": "2026-08-23T02:57:59.689Z",
+  "coverageBasis": "vertical",
+  "markets": [
+    {
+      "city": "chicago",
+      "vertical": "brunch",
+      "id": "chicago/brunch",
+      "verticalExercised": true
+    },
+    {
+      "city": "chicago",
+      "vertical": "burger",
+      "id": "chicago/burger",
+      "verticalExercised": true
+    },
+    {
+      "city": "chicago",
+      "vertical": "coffee",
+      "id": "chicago/coffee",
+      "verticalExercised": true
+    },
+    {
+      "city": "chicago",
+      "vertical": "pizza",
+      "id": "chicago/pizza",
+      "verticalExercised": true
+    },
+    {
+      "city": "chicago",
+      "vertical": "taco",
+      "id": "chicago/taco",
+      "verticalExercised": true
+    },
+    {
+      "city": "new-york",
+      "vertical": "bagel",
+      "id": "new-york/bagel",
+      "verticalExercised": false
+    },
+    {
+      "city": "new-york",
+      "vertical": "burger",
+      "id": "new-york/burger",
+      "verticalExercised": true
+    },
+    {
+      "city": "new-york",
+      "vertical": "pizza",
+      "id": "new-york/pizza",
+      "verticalExercised": true
+    }
+  ],
+  "nextCandidate": {
+    "id": "exercise-new-york-bagel",
+    "title": "Run a bagel session in new-york",
+    "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
+  },
+  "topSignals": [
+    {
+      "signal": "recommendation_served",
+      "score": 52
+    },
+    {
+      "signal": "rated",
+      "score": 6
+    },
+    {
+      "signal": "dismissed",
+      "score": 5
+    },
+    {
+      "signal": "feedback",
+      "score": 4
+    },
+    {
+      "signal": "option_accepted",
+      "score": 4
+    },
+    {
+      "signal": "recommendation_accepted",
+      "score": 3
+    },
+    {
+      "signal": "saved",
+      "score": 3
+    },
+    {
+      "signal": "directions",
+      "score": 1
+    }
+  ]
+}
