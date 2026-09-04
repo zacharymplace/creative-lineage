@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph && npm run lineage:priority && npm run import:status && npm run lineage:questionnaires && npm run sources:validate && npm run sources:status && npm run food:status && npm run interest:validate && npm run interest:status && npm run interest:summary && npm run interest:next && npm run interest:rotation-pressure && npm run database:growth:status && npm run database:growth:next",
+    "check": "npm run lineage:validate && npm run lineage:profile && npm run lineage:recommend && npm run lineage:suggest && npm run lineage:watchlist && npm run lineage:activity && npm run lineage:summary && npm run lineage:contributors && npm run lineage:graph && npm run lineage:priority && npm run import:status && npm run lineage:questionnaires && npm run sources:validate && npm run sources:status && npm run food:status && npm run interest:validate && npm run interest:status && npm run interest:summary && npm run interest:next && npm run interest:rotation-pressure && npm run database:growth:status && npm run database:growth:next && npm run operator:brief",
     "lineage:activity": "node scripts/build-activity-log.mjs",
     "lineage:profile": "node scripts/build-lineage-profile.mjs",
     "lineage:promote": "node scripts/promote-watchlist-rating.mjs",

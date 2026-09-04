@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T04:23:32.215Z",
+  "generatedAt": "2026-09-04T04:43:20.911Z",
   "counts": {
     "total": 8,
-    "active": 8,
+    "active": 4,
     "seed": 0,
-    "hold": 0
+    "hold": 4
   },
   "activeLanes": [
     {
@@ -25,33 +25,6 @@
       "report": "music-lineage/reports/status.json",
       "nextCandidate": null,
       "counts": null
-    },
-    {
-      "id": "books",
-      "name": "Books",
-      "status": "active",
-      "nextAction": "Use the next book recommendation when the film lane needs rest.",
-      "report": "book-lineage/reports/profile.json",
-      "nextCandidate": null,
-      "counts": null
-    },
-    {
-      "id": "games",
-      "name": "Games",
-      "status": "active",
-      "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-      "report": "interest-lanes/games/reports/status.json",
-      "nextCandidate": {
-        "id": "outer-wilds-2019",
-        "title": "Outer Wilds",
-        "year": 2019,
-        "reason": "High-signal exploration and knowledge-loop design."
-      },
-      "counts": {
-        "played": 5,
-        "candidates": 5,
-        "signals": 24
-      }
     },
     {
       "id": "graphic-tees-visual-culture",
@@ -90,44 +63,6 @@
         "outcomes": 10,
         "feedback": 4
       }
-    },
-    {
-      "id": "physical-builds-robots",
-      "name": "Physical Builds / Robots",
-      "status": "active",
-      "nextAction": "Install home cameras, then run the first property inspection mission.",
-      "report": "interest-lanes/physical-builds/reports/status.json",
-      "nextCandidate": {
-        "title": "Inspect property",
-        "id": "inspect-property",
-        "priority": 5,
-        "devices": [
-          "dji-neo",
-          "home-cameras"
-        ]
-      },
-      "counts": {
-        "devices": 5,
-        "missions": 4,
-        "constraints": 5,
-        "signals": 20
-      }
-    },
-    {
-      "id": "places-trips",
-      "name": "Places / Weekend Trips",
-      "status": "active",
-      "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-      "report": "interest-lanes/places/reports/status.json",
-      "nextCandidate": {
-        "title": "Galena",
-        "reason": "Historic walkable weekend destination."
-      },
-      "counts": {
-        "visited": 5,
-        "candidates": 3,
-        "signals": 14
-      }
     }
   ],
   "nextActions": [
@@ -142,23 +77,6 @@
       "name": "Music",
       "nextAction": "Use the next music recommendation after the film queue is stable.",
       "nextCandidate": null
-    },
-    {
-      "id": "books",
-      "name": "Books",
-      "nextAction": "Use the next book recommendation when the film lane needs rest.",
-      "nextCandidate": null
-    },
-    {
-      "id": "games",
-      "name": "Games",
-      "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-      "nextCandidate": {
-        "id": "outer-wilds-2019",
-        "title": "Outer Wilds",
-        "year": 2019,
-        "reason": "High-signal exploration and knowledge-loop design."
-      }
     },
     {
       "id": "graphic-tees-visual-culture",
@@ -178,29 +96,6 @@
         "id": "exercise-new-york-bagel",
         "title": "Run a bagel session in new-york",
         "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
-      }
-    },
-    {
-      "id": "physical-builds-robots",
-      "name": "Physical Builds / Robots",
-      "nextAction": "Install home cameras, then run the first property inspection mission.",
-      "nextCandidate": {
-        "title": "Inspect property",
-        "id": "inspect-property",
-        "priority": 5,
-        "devices": [
-          "dji-neo",
-          "home-cameras"
-        ]
-      }
-    },
-    {
-      "id": "places-trips",
-      "name": "Places / Weekend Trips",
-      "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-      "nextCandidate": {
-        "title": "Galena",
-        "reason": "Historic walkable weekend destination."
       }
     }
   ]

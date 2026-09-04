@@ -1,6 +1,6 @@
 # Creative Lineage Operator Brief
 
-Generated: 2026-09-04T04:23:32.403Z
+Generated: 2026-09-04T04:43:21.088Z
 
 ## Status
 
@@ -41,14 +41,14 @@ Generated: 2026-09-04T04:23:32.403Z
 ## Interest lanes
 
 - Total lanes: **8**
-- Active: **7**
+- Active: **3**
 - Seed: **0**
-- Hold: **0**
+- Hold: **4**
 - Next lane: **Film**
 - Lane action: Watch Prisoners (2013), then capture a post-watch questionnaire.
 - Source: `interest-lanes/reports/status.json`
 - Summary source: `interest-lanes/reports/summary.json`
-- Summary active lanes: **8**
+- Summary active lanes: **4**
 
 ## Interest next
 
@@ -58,7 +58,7 @@ Generated: 2026-09-04T04:23:32.403Z
 ## Interest rotation pressure
 
 - Recommended: **Music**
-- Pressure: **7.07**
+- Pressure: **7.03**
 - Action: Use the next music recommendation after the film queue is stable.
 
 ## Sources
@@ -92,14 +92,14 @@ Generated: 2026-09-04T04:23:32.403Z
 
 - Status: **stale**
 - Entries: **6**
-- Age hours: **1566.5**
+- Age hours: **1566.83**
 - Stale after hours: **24**
 
 ## Recommended governed action
 
 - Mode: **human-approved-action**
-- Current next: **Film** (6.08)
-- Rotation candidate: **Music** (7.07)
+- Current next: **Film** (6.04)
+- Rotation candidate: **Music** (7.03)
 - Delta: **0.99**
 - Threshold: **1.00**
 - Lane: **Film**

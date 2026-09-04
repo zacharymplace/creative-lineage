@@ -1,13 +1,13 @@
 # Interest Lanes Summary
 
-Generated: 2026-09-04T04:23:32.215Z
+Generated: 2026-09-04T04:43:20.911Z
 
 ## Counts
 
 - Total: **8**
-- Active: **8**
+- Active: **4**
 - Seed: **0**
-- Hold: **0**
+- Hold: **4**
 
 ## Active lane next actions
 
@@ -19,15 +19,6 @@ Generated: 2026-09-04T04:23:32.215Z
 
 - Next action: Use the next music recommendation after the film queue is stable.
 
-### Books
-
-- Next action: Use the next book recommendation when the film lane needs rest.
-
-### Games
-
-- Next action: Play Outer Wilds, then capture completion/design signals.
-- Next candidate: **Outer Wilds**
-
 ### Graphic Tees / Visual Culture
 
 - Next action: Create the screenwear source list and tee wishlist.
@@ -37,13 +28,3 @@ Generated: 2026-09-04T04:23:32.215Z
 
 - Next action: Work the next TasteGraph candidate from the food lane report.
 - Next candidate: **Run a bagel session in new-york**
-
-### Physical Builds / Robots
-
-- Next action: Install home cameras, then run the first property inspection mission.
-- Next candidate: **Inspect property**
-
-### Places / Weekend Trips
-
-- Next action: Plan the next Galena or Starved Rock weekend using the trip system.
-- Next candidate: **Galena**

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T04:23:32.403Z",
+  "generatedAt": "2026-09-04T04:43:21.088Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -139,9 +139,9 @@
     "ok": true,
     "counts": {
       "total": 8,
-      "active": 7,
+      "active": 3,
       "seed": 0,
-      "hold": 0,
+      "hold": 4,
       "external-active": 1
     },
     "nextLane": {
@@ -201,7 +201,7 @@
       {
         "id": "books",
         "name": "Books",
-        "status": "active",
+        "status": "hold",
         "purpose": "Track books, ratings, reader signals, recommendations, and outcome calibration.",
         "inputs": [
           "book ratings",
@@ -218,7 +218,7 @@
       {
         "id": "games",
         "name": "Games",
-        "status": "active",
+        "status": "hold",
         "purpose": "Track games worth playing, design signals, mechanics, studios, and completion notes.",
         "inputs": [
           "played games",
@@ -281,7 +281,7 @@
       {
         "id": "physical-builds-robots",
         "name": "Physical Builds / Robots",
-        "status": "active",
+        "status": "hold",
         "purpose": "Track tangible builds, robots, drones, tools, parts, missions, and safety constraints.",
         "inputs": [
           "devices",
@@ -301,7 +301,7 @@
       {
         "id": "places-trips",
         "name": "Places / Weekend Trips",
-        "status": "active",
+        "status": "hold",
         "purpose": "Track places, trips, hikes, lodging, food stops, and repeatable weekend systems.",
         "inputs": [
           "locations",
@@ -322,12 +322,12 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:23:32.215Z",
+    "generatedAt": "2026-09-04T04:43:20.911Z",
     "counts": {
       "total": 8,
-      "active": 8,
+      "active": 4,
       "seed": 0,
-      "hold": 0
+      "hold": 4
     },
     "activeLanes": [
       {
@@ -347,33 +347,6 @@
         "report": "music-lineage/reports/status.json",
         "nextCandidate": null,
         "counts": null
-      },
-      {
-        "id": "books",
-        "name": "Books",
-        "status": "active",
-        "nextAction": "Use the next book recommendation when the film lane needs rest.",
-        "report": "book-lineage/reports/profile.json",
-        "nextCandidate": null,
-        "counts": null
-      },
-      {
-        "id": "games",
-        "name": "Games",
-        "status": "active",
-        "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-        "report": "interest-lanes/games/reports/status.json",
-        "nextCandidate": {
-          "id": "outer-wilds-2019",
-          "title": "Outer Wilds",
-          "year": 2019,
-          "reason": "High-signal exploration and knowledge-loop design."
-        },
-        "counts": {
-          "played": 5,
-          "candidates": 5,
-          "signals": 24
-        }
       },
       {
         "id": "graphic-tees-visual-culture",
@@ -412,44 +385,6 @@
           "outcomes": 10,
           "feedback": 4
         }
-      },
-      {
-        "id": "physical-builds-robots",
-        "name": "Physical Builds / Robots",
-        "status": "active",
-        "nextAction": "Install home cameras, then run the first property inspection mission.",
-        "report": "interest-lanes/physical-builds/reports/status.json",
-        "nextCandidate": {
-          "title": "Inspect property",
-          "id": "inspect-property",
-          "priority": 5,
-          "devices": [
-            "dji-neo",
-            "home-cameras"
-          ]
-        },
-        "counts": {
-          "devices": 5,
-          "missions": 4,
-          "constraints": 5,
-          "signals": 20
-        }
-      },
-      {
-        "id": "places-trips",
-        "name": "Places / Weekend Trips",
-        "status": "active",
-        "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-        "report": "interest-lanes/places/reports/status.json",
-        "nextCandidate": {
-          "title": "Galena",
-          "reason": "Historic walkable weekend destination."
-        },
-        "counts": {
-          "visited": 5,
-          "candidates": 3,
-          "signals": 14
-        }
       }
     ],
     "nextActions": [
@@ -464,23 +399,6 @@
         "name": "Music",
         "nextAction": "Use the next music recommendation after the film queue is stable.",
         "nextCandidate": null
-      },
-      {
-        "id": "books",
-        "name": "Books",
-        "nextAction": "Use the next book recommendation when the film lane needs rest.",
-        "nextCandidate": null
-      },
-      {
-        "id": "games",
-        "name": "Games",
-        "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-        "nextCandidate": {
-          "id": "outer-wilds-2019",
-          "title": "Outer Wilds",
-          "year": 2019,
-          "reason": "High-signal exploration and knowledge-loop design."
-        }
       },
       {
         "id": "graphic-tees-visual-culture",
@@ -501,35 +419,12 @@
           "title": "Run a bagel session in new-york",
           "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
         }
-      },
-      {
-        "id": "physical-builds-robots",
-        "name": "Physical Builds / Robots",
-        "nextAction": "Install home cameras, then run the first property inspection mission.",
-        "nextCandidate": {
-          "title": "Inspect property",
-          "id": "inspect-property",
-          "priority": 5,
-          "devices": [
-            "dji-neo",
-            "home-cameras"
-          ]
-        }
-      },
-      {
-        "id": "places-trips",
-        "name": "Places / Weekend Trips",
-        "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-        "nextCandidate": {
-          "title": "Galena",
-          "reason": "Historic walkable weekend destination."
-        }
       }
     ]
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:23:32.270Z",
+    "generatedAt": "2026-09-04T04:43:20.962Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -551,23 +446,6 @@
         "source": "reports/operator-brief.json"
       },
       {
-        "id": "physical-builds-robots",
-        "name": "Physical Builds / Robots",
-        "status": "active",
-        "priority": 1,
-        "nextAction": "Install home cameras, then run the first property inspection mission.",
-        "nextCandidate": {
-          "title": "Inspect property",
-          "id": "inspect-property",
-          "priority": 5,
-          "devices": [
-            "dji-neo",
-            "home-cameras"
-          ]
-        },
-        "source": "interest-lanes/physical-builds/reports/status.json"
-      },
-      {
         "id": "food-restaurants",
         "name": "Food / Restaurants",
         "status": "external-active",
@@ -579,32 +457,6 @@
           "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
         },
         "source": "interest-lanes/food/reports/status.json"
-      },
-      {
-        "id": "places-trips",
-        "name": "Places / Weekend Trips",
-        "status": "active",
-        "priority": 3,
-        "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-        "nextCandidate": {
-          "title": "Galena",
-          "reason": "Historic walkable weekend destination."
-        },
-        "source": "interest-lanes/places/reports/status.json"
-      },
-      {
-        "id": "games",
-        "name": "Games",
-        "status": "active",
-        "priority": 4,
-        "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-        "nextCandidate": {
-          "id": "outer-wilds-2019",
-          "title": "Outer Wilds",
-          "year": 2019,
-          "reason": "High-signal exploration and knowledge-loop design."
-        },
-        "source": "interest-lanes/games/reports/status.json"
       },
       {
         "id": "graphic-tees-visual-culture",
@@ -627,21 +479,12 @@
         "nextAction": "Use the next music recommendation after the film queue is stable.",
         "nextCandidate": null,
         "source": "music-lineage/reports/status.json"
-      },
-      {
-        "id": "books",
-        "name": "Books",
-        "status": "active",
-        "priority": 7,
-        "nextAction": "Use the next book recommendation when the film lane needs rest.",
-        "nextCandidate": null,
-        "source": "book-lineage/reports/profile.json"
       }
     ]
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:23:32.325Z",
+    "generatedAt": "2026-09-04T04:43:21.017Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -666,7 +509,7 @@
       "ageDays": null,
       "stalePressure": 2,
       "isCurrentNext": false,
-      "rotationPressure": 7.07
+      "rotationPressure": 7.03
     },
     "lanes": [
       {
@@ -680,33 +523,7 @@
         "ageDays": null,
         "stalePressure": 2,
         "isCurrentNext": false,
-        "rotationPressure": 7.07
-      },
-      {
-        "id": "books",
-        "name": "Books",
-        "status": "active",
-        "nextAction": "Use the next book recommendation when the film lane needs rest.",
-        "report": "book-lineage/reports/profile.json",
-        "lastTouched": null,
-        "staleAfterDays": 14,
-        "ageDays": null,
-        "stalePressure": 2,
-        "isCurrentNext": false,
-        "rotationPressure": 7.06
-      },
-      {
-        "id": "games",
-        "name": "Games",
-        "status": "active",
-        "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-        "report": "interest-lanes/games/reports/status.json",
-        "lastTouched": null,
-        "staleAfterDays": 14,
-        "ageDays": null,
-        "stalePressure": 2,
-        "isCurrentNext": false,
-        "rotationPressure": 7.05
+        "rotationPressure": 7.03
       },
       {
         "id": "graphic-tees-visual-culture",
@@ -719,7 +536,7 @@
         "ageDays": null,
         "stalePressure": 2,
         "isCurrentNext": false,
-        "rotationPressure": 7.04
+        "rotationPressure": 7.02
       },
       {
         "id": "food-restaurants",
@@ -727,32 +544,6 @@
         "status": "external-active",
         "nextAction": "Work the next TasteGraph candidate from the food lane report.",
         "report": "interest-lanes/food/reports/status.json",
-        "lastTouched": null,
-        "staleAfterDays": 14,
-        "ageDays": null,
-        "stalePressure": 2,
-        "isCurrentNext": false,
-        "rotationPressure": 7.03
-      },
-      {
-        "id": "physical-builds-robots",
-        "name": "Physical Builds / Robots",
-        "status": "active",
-        "nextAction": "Install home cameras, then run the first property inspection mission.",
-        "report": "interest-lanes/physical-builds/reports/status.json",
-        "lastTouched": null,
-        "staleAfterDays": 14,
-        "ageDays": null,
-        "stalePressure": 2,
-        "isCurrentNext": false,
-        "rotationPressure": 7.02
-      },
-      {
-        "id": "places-trips",
-        "name": "Places / Weekend Trips",
-        "status": "active",
-        "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-        "report": "interest-lanes/places/reports/status.json",
         "lastTouched": null,
         "staleAfterDays": 14,
         "ageDays": null,
@@ -771,7 +562,7 @@
         "ageDays": null,
         "stalePressure": 2,
         "isCurrentNext": true,
-        "rotationPressure": 6.08
+        "rotationPressure": 6.04
       }
     ]
   },
@@ -857,7 +648,7 @@
     "source": "database-growth/ledger.schema.json",
     "entries": 2,
     "active": 2,
-    "generatedAt": "2026-09-04T04:23:31.932Z",
+    "generatedAt": "2026-09-04T04:43:20.638Z",
     "nextActions": [
       {
         "id": "seed-film-core",
@@ -876,9 +667,9 @@
   "governedAction": {
     "mode": "human-approved-action",
     "currentNext": "Film",
-    "currentNextPressure": 6.08,
+    "currentNextPressure": 6.04,
     "recommendedLane": "Music",
-    "recommendedPressure": 7.07,
+    "recommendedPressure": 7.03,
     "delta": 0.9900000000000002,
     "threshold": 1,
     "lane": "Film",
@@ -891,7 +682,7 @@
     "entries": 6,
     "status": "stale",
     "staleHours": 24,
-    "ageHours": 1566.5,
+    "ageHours": 1566.83,
     "latest": {
       "recordedAt": "2026-06-30T21:53:45.329Z",
       "generatedAt": "2026-06-30T21:53:45.295Z",

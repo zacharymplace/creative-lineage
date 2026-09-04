@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T04:23:32.270Z",
+  "generatedAt": "2026-09-04T04:43:20.962Z",
   "source": "interest-lanes/reports/summary.json",
   "next": {
     "id": "film",
@@ -22,23 +22,6 @@
       "source": "reports/operator-brief.json"
     },
     {
-      "id": "physical-builds-robots",
-      "name": "Physical Builds / Robots",
-      "status": "active",
-      "priority": 1,
-      "nextAction": "Install home cameras, then run the first property inspection mission.",
-      "nextCandidate": {
-        "title": "Inspect property",
-        "id": "inspect-property",
-        "priority": 5,
-        "devices": [
-          "dji-neo",
-          "home-cameras"
-        ]
-      },
-      "source": "interest-lanes/physical-builds/reports/status.json"
-    },
-    {
       "id": "food-restaurants",
       "name": "Food / Restaurants",
       "status": "external-active",
@@ -50,32 +33,6 @@
         "reason": "The bagel vertical is modelled in TasteGraph (new-york/bagel) but has no recorded scoring history yet."
       },
       "source": "interest-lanes/food/reports/status.json"
-    },
-    {
-      "id": "places-trips",
-      "name": "Places / Weekend Trips",
-      "status": "active",
-      "priority": 3,
-      "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-      "nextCandidate": {
-        "title": "Galena",
-        "reason": "Historic walkable weekend destination."
-      },
-      "source": "interest-lanes/places/reports/status.json"
-    },
-    {
-      "id": "games",
-      "name": "Games",
-      "status": "active",
-      "priority": 4,
-      "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-      "nextCandidate": {
-        "id": "outer-wilds-2019",
-        "title": "Outer Wilds",
-        "year": 2019,
-        "reason": "High-signal exploration and knowledge-loop design."
-      },
-      "source": "interest-lanes/games/reports/status.json"
     },
     {
       "id": "graphic-tees-visual-culture",
@@ -98,15 +55,6 @@
       "nextAction": "Use the next music recommendation after the film queue is stable.",
       "nextCandidate": null,
       "source": "music-lineage/reports/status.json"
-    },
-    {
-      "id": "books",
-      "name": "Books",
-      "status": "active",
-      "priority": 7,
-      "nextAction": "Use the next book recommendation when the film lane needs rest.",
-      "nextCandidate": null,
-      "source": "book-lineage/reports/profile.json"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T04:23:32.325Z",
+  "generatedAt": "2026-09-04T04:43:21.017Z",
   "source": {
     "summary": "interest-lanes/reports/summary.json",
     "next": "interest-lanes/reports/next.json"
@@ -25,7 +25,7 @@
     "ageDays": null,
     "stalePressure": 2,
     "isCurrentNext": false,
-    "rotationPressure": 7.07
+    "rotationPressure": 7.03
   },
   "lanes": [
     {
@@ -39,33 +39,7 @@
       "ageDays": null,
       "stalePressure": 2,
       "isCurrentNext": false,
-      "rotationPressure": 7.07
-    },
-    {
-      "id": "books",
-      "name": "Books",
-      "status": "active",
-      "nextAction": "Use the next book recommendation when the film lane needs rest.",
-      "report": "book-lineage/reports/profile.json",
-      "lastTouched": null,
-      "staleAfterDays": 14,
-      "ageDays": null,
-      "stalePressure": 2,
-      "isCurrentNext": false,
-      "rotationPressure": 7.06
-    },
-    {
-      "id": "games",
-      "name": "Games",
-      "status": "active",
-      "nextAction": "Play Outer Wilds, then capture completion/design signals.",
-      "report": "interest-lanes/games/reports/status.json",
-      "lastTouched": null,
-      "staleAfterDays": 14,
-      "ageDays": null,
-      "stalePressure": 2,
-      "isCurrentNext": false,
-      "rotationPressure": 7.05
+      "rotationPressure": 7.03
     },
     {
       "id": "graphic-tees-visual-culture",
@@ -78,7 +52,7 @@
       "ageDays": null,
       "stalePressure": 2,
       "isCurrentNext": false,
-      "rotationPressure": 7.04
+      "rotationPressure": 7.02
     },
     {
       "id": "food-restaurants",
@@ -86,32 +60,6 @@
       "status": "external-active",
       "nextAction": "Work the next TasteGraph candidate from the food lane report.",
       "report": "interest-lanes/food/reports/status.json",
-      "lastTouched": null,
-      "staleAfterDays": 14,
-      "ageDays": null,
-      "stalePressure": 2,
-      "isCurrentNext": false,
-      "rotationPressure": 7.03
-    },
-    {
-      "id": "physical-builds-robots",
-      "name": "Physical Builds / Robots",
-      "status": "active",
-      "nextAction": "Install home cameras, then run the first property inspection mission.",
-      "report": "interest-lanes/physical-builds/reports/status.json",
-      "lastTouched": null,
-      "staleAfterDays": 14,
-      "ageDays": null,
-      "stalePressure": 2,
-      "isCurrentNext": false,
-      "rotationPressure": 7.02
-    },
-    {
-      "id": "places-trips",
-      "name": "Places / Weekend Trips",
-      "status": "active",
-      "nextAction": "Plan the next Galena or Starved Rock weekend using the trip system.",
-      "report": "interest-lanes/places/reports/status.json",
       "lastTouched": null,
       "staleAfterDays": 14,
       "ageDays": null,
@@ -130,7 +78,7 @@
       "ageDays": null,
       "stalePressure": 2,
       "isCurrentNext": true,
-      "rotationPressure": 6.08
+      "rotationPressure": 6.04
     }
   ]
 }
