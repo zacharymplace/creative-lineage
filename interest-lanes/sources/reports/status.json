@@ -7,7 +7,7 @@
       "authored": 1,
       "canonical": 1
     },
-    "domains": 15,
+    "domains": 16,
     "unmappedDomains": 4,
     "lanes": 8,
     "lanesWithSource": 3,
@@ -36,20 +36,6 @@
         "Code Interfaces",
         "Systems Strategy"
       ]
-    },
-    {
-      "id": "cosmos-notes",
-      "name": "Cosmos Notes",
-      "role": "authored",
-      "status": "seed",
-      "system": "cosmos.so",
-      "cadenceDays": 14,
-      "lastReviewedAt": null,
-      "dueAt": null,
-      "promotesTo": "music",
-      "criteria": 3,
-      "domains": 5,
-      "unmapped": []
     },
     {
       "id": "imdb",
@@ -95,6 +81,20 @@
         "Code Interfaces",
         "Systems Strategy"
       ]
+    },
+    {
+      "id": "cosmos-notes",
+      "name": "Cosmos Notes",
+      "role": "authored",
+      "status": "active",
+      "system": "cosmos.so",
+      "cadenceDays": 14,
+      "lastReviewedAt": "2026-09-04T05:01:40.197Z",
+      "dueAt": "2026-09-18T05:01:40.197Z",
+      "promotesTo": "music",
+      "criteria": 3,
+      "domains": 6,
+      "unmapped": []
     }
   ],
   "laneCoverage": [
@@ -148,6 +148,7 @@
         "cosmos-notes/covers-art",
         "cosmos-notes/crate-energy",
         "cosmos-notes/listening-rooms",
+        "cosmos-notes/studio-systems",
         "cosmos/music-systems",
         "mymind/music-systems"
       ],
@@ -194,7 +195,7 @@
   "topSignals": [
     {
       "signal": "music",
-      "score": 7
+      "score": 8
     },
     {
       "signal": "film",

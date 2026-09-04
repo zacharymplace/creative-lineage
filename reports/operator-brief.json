@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-09-04T04:49:21.977Z",
+  "generatedAt": "2026-09-04T05:01:41.996Z",
   "counts": {
     "films": 15,
     "ratings": 13,
@@ -322,7 +322,7 @@
   },
   "interestSummary": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:49:21.793Z",
+    "generatedAt": "2026-09-04T05:01:41.817Z",
     "counts": {
       "total": 8,
       "active": 4,
@@ -424,7 +424,7 @@
   },
   "interestNext": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:49:21.847Z",
+    "generatedAt": "2026-09-04T05:01:41.870Z",
     "source": "interest-lanes/reports/summary.json",
     "next": {
       "id": "film",
@@ -484,7 +484,7 @@
   },
   "rotationPressure": {
     "ok": true,
-    "generatedAt": "2026-09-04T04:49:21.903Z",
+    "generatedAt": "2026-09-04T05:01:41.922Z",
     "source": {
       "summary": "interest-lanes/reports/summary.json",
       "next": "interest-lanes/reports/next.json"
@@ -574,7 +574,7 @@
         "authored": 1,
         "canonical": 1
       },
-      "domains": 15,
+      "domains": 16,
       "unmappedDomains": 4,
       "lanes": 8,
       "lanesWithSource": 3,
@@ -630,7 +630,7 @@
     "source": "database-growth/ledger.schema.json",
     "entries": 2,
     "active": 2,
-    "generatedAt": "2026-09-04T04:49:21.508Z",
+    "generatedAt": "2026-09-04T05:01:41.547Z",
     "nextActions": [
       {
         "id": "seed-film-core",
@@ -664,7 +664,7 @@
     "entries": 6,
     "status": "stale",
     "staleHours": 24,
-    "ageHours": 1566.93,
+    "ageHours": 1567.13,
     "latest": {
       "recordedAt": "2026-06-30T21:53:45.329Z",
       "generatedAt": "2026-06-30T21:53:45.295Z",

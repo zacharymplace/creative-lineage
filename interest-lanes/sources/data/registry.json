@@ -47,18 +47,18 @@
     "id": "cosmos-notes",
     "name": "Cosmos Notes",
     "role": "authored",
-    "status": "seed",
+    "status": "active",
     "system": "cosmos.so",
     "url": "https://cosmos.so/zendigits/collections",
     "captureRule": "Principles written directly in Cosmos rather than found elsewhere. Structured as Core / Rules / Goal, and canonical the moment they are written.",
     "promotionCriteria": [
-      "Filed into a Music Systems sub-collection that fits what the note is about; the existing five cover listening and collecting, and the studio and production notes have no home yet.",
+      "Filed into a Music Systems sub-collection that fits what the note is about.",
       "States a rule or a check, not an open question.",
       "Maps to exactly one interest lane."
     ],
     "promotesTo": "music",
     "cadenceDays": 14,
-    "lastReviewedAt": null,
+    "lastReviewedAt": "2026-09-04T05:01:40.197Z",
     "domains": [
       {
         "id": "album-worlds",
@@ -91,6 +91,13 @@
       {
         "id": "listening-rooms",
         "name": "Listening Rooms",
+        "feeds": [
+          "music"
+        ]
+      },
+      {
+        "id": "studio-systems",
+        "name": "Studio Systems",
         "feeds": [
           "music"
         ]
