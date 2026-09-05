@@ -33,8 +33,8 @@ const weighted = applyAdaptiveWeights({
 
 const calibrated = applyCalibration({
   domain: "book",
-  predictedRating,
-  predictedConfidence,
+  predictedRating: weighted.predictedRating,
+  predictedConfidence: weighted.predictedConfidence,
   calibration
 });
 

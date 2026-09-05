@@ -48,8 +48,8 @@ const weighted = applyAdaptiveWeights({
 
 const calibrated = applyCalibration({
   domain: "film",
-  predictedRating,
-  predictedConfidence,
+  predictedRating: weighted.predictedRating,
+  predictedConfidence: weighted.predictedConfidence,
   calibration
 });
 
