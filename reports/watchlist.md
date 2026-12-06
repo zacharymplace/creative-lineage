@@ -1,23 +1,12 @@
 # Creative Lineage Watchlist
 
-## Prisoners (2013)
-
-Status: **candidate**
-Confidence: **C**
-Total score: **50.3**
-Lineage score: **41.2**
-Tag score: **12.4**
-Source: Creative Lineage recommendation
-
-Notes: Strong Denis Villeneuve / Jóhann Jóhannsson signal.
-
 ## Incendies (2010)
 
 Status: **candidate**
 Confidence: **D**
-Total score: **36.5**
-Lineage score: **25.2**
-Tag score: **16.8**
+Total score: **44.5**
+Lineage score: **32.4**
+Tag score: **18.4**
 Source: Creative Lineage intake
 
 Notes: Added through candidate intake.
@@ -65,6 +54,17 @@ Tag score: **0**
 Source: Creative Lineage recommendation
 
 Notes: Strong Barry Jenkins / Plan B / Moonlight lineage match. Rated 4/5.
+
+## Prisoners (2013)
+
+Status: **rated**
+Confidence: **unscored**
+Total score: **0**
+Lineage score: **0**
+Tag score: **0**
+Source: Creative Lineage recommendation
+
+Notes: Strong Denis Villeneuve / Jóhann Jóhannsson signal. Rated 4/5.
 
 ## Under the Skin (2013)
 

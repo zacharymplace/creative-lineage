@@ -19,13 +19,25 @@ Films:
 
 Role: **Director**
 Films indexed: **5**
-Rated films: **3**
-Average rating: **4.7**
+Rated films: **4**
+Average rating: **4.5**
 
 Films:
 - Incendies (2010) — unrated
 - Enemy (2013) — 4/5
-- Prisoners (2013) — unrated
+- Prisoners (2013) — 4/5
+- Sicario (2015) — 5/5
+- Arrival (2016) — 5/5
+
+## Jóhann Jóhannsson
+
+Role: **Composer**
+Films indexed: **3**
+Rated films: **3**
+Average rating: **4.7**
+
+Films:
+- Prisoners (2013) — 4/5
 - Sicario (2015) — 5/5
 - Arrival (2016) — 5/5
 
@@ -136,18 +148,6 @@ Films:
 - Ex Machina (2014) — 5/5
 - Annihilation (2018) — 4/5
 - Civil War (2024) — 4/5
-
-## Jóhann Jóhannsson
-
-Role: **Composer**
-Films indexed: **3**
-Rated films: **2**
-Average rating: **5**
-
-Films:
-- Prisoners (2013) — unrated
-- Sicario (2015) — 5/5
-- Arrival (2016) — 5/5
 
 ## Joe Walker
 
@@ -270,6 +270,17 @@ Films:
 - Moonlight (2016) — 5/5
 - If Beale Street Could Talk (2018) — 4/5
 
+## Roger Deakins
+
+Role: **Cinematographer**
+Films indexed: **2**
+Rated films: **2**
+Average rating: **4.5**
+
+Films:
+- Prisoners (2013) — 4/5
+- Sicario (2015) — 5/5
+
 ## Christine Vachon
 
 Role: **Producer**
@@ -357,17 +368,6 @@ Average rating: **4**
 Films:
 - Under the Skin (2013) — 4/5
 - The Zone of Interest (2023) — 4/5
-
-## Roger Deakins
-
-Role: **Cinematographer**
-Films indexed: **2**
-Rated films: **1**
-Average rating: **5**
-
-Films:
-- Prisoners (2013) — unrated
-- Sicario (2015) — 5/5
 
 ## 21 Laps Entertainment
 

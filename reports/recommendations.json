@@ -1,67 +1,24 @@
 [
   {
-    "title": "Prisoners",
-    "year": 2013,
-    "lineageScore": 41.2,
-    "tagScore": 12.4,
-    "questionnaireBoost": 28.8,
-    "totalScore": 50.3,
-    "confidence": "C",
-    "lineageReasons": [
-      {
-        "category": "directors",
-        "value": "Denis Villeneuve",
-        "signalScore": 25.2
-      },
-      {
-        "category": "composers",
-        "value": "Jóhann Jóhannsson",
-        "signalScore": 10
-      },
-      {
-        "category": "cinematographers",
-        "value": "Roger Deakins",
-        "signalScore": 6
-      }
-    ],
-    "tagReasons": [
-      {
-        "category": "tags",
-        "value": "moral-ambiguity",
-        "signalScore": 8.4
-      },
-      {
-        "category": "tags",
-        "value": "crime",
-        "signalScore": 2
-      },
-      {
-        "category": "tags",
-        "value": "grief",
-        "signalScore": 2
-      }
-    ]
-  },
-  {
     "title": "Incendies",
     "year": 2010,
-    "lineageScore": 25.2,
-    "tagScore": 16.8,
+    "lineageScore": 32.4,
+    "tagScore": 18.4,
     "questionnaireBoost": 28.8,
-    "totalScore": 36.5,
+    "totalScore": 44.5,
     "confidence": "D",
     "lineageReasons": [
       {
         "category": "directors",
         "value": "Denis Villeneuve",
-        "signalScore": 25.2
+        "signalScore": 32.4
       }
     ],
     "tagReasons": [
       {
         "category": "tags",
         "value": "moral-ambiguity",
-        "signalScore": 8.4
+        "signalScore": 10
       },
       {
         "category": "tags",

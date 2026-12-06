@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T21:27:47.507Z",
+  "generatedAt": "2026-12-06T14:14:32.927Z",
   "counts": {
     "total": 8,
     "active": 8,
@@ -12,7 +12,7 @@
       "id": "film",
       "name": "Film",
       "status": "active",
-      "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "nextAction": "Watch Incendies (2010), then capture a post-watch questionnaire.",
       "report": "reports/operator-brief.json",
       "nextCandidate": null,
       "counts": null
@@ -122,7 +122,7 @@
     {
       "id": "film",
       "name": "Film",
-      "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "nextAction": "Watch Incendies (2010), then capture a post-watch questionnaire.",
       "nextCandidate": null
     },
     {

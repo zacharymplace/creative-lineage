@@ -1,15 +1,15 @@
 {
   "films": 15,
-  "ratings": 13,
+  "ratings": 14,
   "watchlistItems": 7,
   "watchlistStatusCounts": {
-    "rated": 4,
-    "candidate": 3
+    "rated": 5,
+    "candidate": 2
   },
-  "profileSignals": 44,
-  "recommendations": 2,
+  "profileSignals": 47,
+  "recommendations": 1,
   "candidateSuggestions": 12,
-  "activityEvents": 5,
+  "activityEvents": 6,
   "contributors": 135,
   "graphNodes": 150,
   "graphEdges": 184,
@@ -17,8 +17,8 @@
     {
       "name": "Denis Villeneuve",
       "label": "Director",
-      "score": 25.2,
-      "appearances": 3
+      "score": 32.4,
+      "appearances": 4
     },
     {
       "name": "A24",
@@ -65,19 +65,22 @@
   ],
   "topRecommendations": [
     {
-      "title": "Prisoners",
-      "year": 2013,
-      "confidence": "C",
-      "totalScore": 50.3
-    },
-    {
       "title": "Incendies",
       "year": 2010,
       "confidence": "D",
-      "totalScore": 36.5
+      "totalScore": 44.5
     }
   ],
   "recentActivity": [
+    {
+      "ts": "2026-12-06T14:12:50.755Z",
+      "action": "promote-watchlist-rating",
+      "filmId": "prisoners-2013",
+      "title": "Prisoners",
+      "rating": 4,
+      "previousStatus": "candidate",
+      "nextStatus": "rated"
+    },
     {
       "ts": "2026-06-30T14:04:13.066Z",
       "action": "promote-watchlist-rating",
@@ -113,15 +116,6 @@
       "rating": 4,
       "previousStatus": "candidate",
       "nextStatus": "rated"
-    },
-    {
-      "ts": "2026-06-30T03:24:35.208Z",
-      "action": "unpromote-watchlist-rating",
-      "filmId": "civil-war-2024",
-      "title": "Civil War",
-      "removedRating": 4,
-      "previousStatus": "rated",
-      "nextStatus": "candidate"
     }
   ]
 }

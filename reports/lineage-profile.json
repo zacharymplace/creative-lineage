@@ -3,11 +3,12 @@
     "category": "directors",
     "label": "Director",
     "name": "Denis Villeneuve",
-    "score": 25.2,
-    "appearances": 3,
+    "score": 32.4,
+    "appearances": 4,
     "films": [
       "Arrival (2016)",
       "Enemy (2013)",
+      "Prisoners (2013)",
       "Sicario (2015)"
     ]
   },
@@ -98,6 +99,21 @@
     ]
   },
   {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "moral-ambiguity",
+    "score": 15.000000000000002,
+    "appearances": 6,
+    "films": [
+      "Civil War (2024)",
+      "First Reformed (2017)",
+      "High Life (2018)",
+      "Prisoners (2013)",
+      "Sicario (2015)",
+      "The Zone of Interest (2023)"
+    ]
+  },
+  {
     "category": "writers",
     "label": "Writer",
     "name": "Barry Jenkins",
@@ -117,6 +133,18 @@
     "films": [
       "The Zone of Interest (2023)",
       "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "composers",
+    "label": "Composer",
+    "name": "Jóhann Jóhannsson",
+    "score": 14,
+    "appearances": 3,
+    "films": [
+      "Arrival (2016)",
+      "Prisoners (2013)",
+      "Sicario (2015)"
     ]
   },
   {
@@ -176,20 +204,6 @@
     "films": [
       "The Zone of Interest (2023)",
       "Under the Skin (2013)"
-    ]
-  },
-  {
-    "category": "tags",
-    "label": "Taste Tag",
-    "name": "moral-ambiguity",
-    "score": 12.600000000000001,
-    "appearances": 5,
-    "films": [
-      "Civil War (2024)",
-      "First Reformed (2017)",
-      "High Life (2018)",
-      "Sicario (2015)",
-      "The Zone of Interest (2023)"
     ]
   },
   {
@@ -283,6 +297,17 @@
     ]
   },
   {
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "name": "Roger Deakins",
+    "score": 10.8,
+    "appearances": 2,
+    "films": [
+      "Prisoners (2013)",
+      "Sicario (2015)"
+    ]
+  },
+  {
     "category": "tags",
     "label": "Taste Tag",
     "name": "identity",
@@ -299,17 +324,6 @@
     "category": "editors",
     "label": "Editor",
     "name": "Joe Walker",
-    "score": 10,
-    "appearances": 2,
-    "films": [
-      "Arrival (2016)",
-      "Sicario (2015)"
-    ]
-  },
-  {
-    "category": "composers",
-    "label": "Composer",
-    "name": "Jóhann Jóhannsson",
     "score": 10,
     "appearances": 2,
     "films": [
@@ -456,6 +470,28 @@
       "Annihilation (2018)",
       "The Zone of Interest (2023)",
       "Under the Skin (2013)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "crime",
+    "score": 5.4,
+    "appearances": 2,
+    "films": [
+      "Prisoners (2013)",
+      "Sicario (2015)"
+    ]
+  },
+  {
+    "category": "tags",
+    "label": "Taste Tag",
+    "name": "grief",
+    "score": 5.4,
+    "appearances": 2,
+    "films": [
+      "Arrival (2016)",
+      "Prisoners (2013)"
     ]
   },
   {

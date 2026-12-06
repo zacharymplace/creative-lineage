@@ -53,9 +53,9 @@
     "category": "directors",
     "label": "Director",
     "filmCount": 5,
-    "ratedFilmCount": 3,
-    "averageRating": 4.7,
-    "ratedScoreTotal": 14,
+    "ratedFilmCount": 4,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 18,
     "films": [
       {
         "id": "incendies-2010",
@@ -73,7 +73,37 @@
         "id": "prisoners-2013",
         "title": "Prisoners",
         "year": 2013,
-        "rating": null
+        "rating": 4
+      },
+      {
+        "id": "sicario-2015",
+        "title": "Sicario",
+        "year": 2015,
+        "rating": 5
+      },
+      {
+        "id": "arrival-2016",
+        "title": "Arrival",
+        "year": 2016,
+        "rating": 5
+      }
+    ]
+  },
+  {
+    "id": "composers:Jóhann Jóhannsson",
+    "name": "Jóhann Jóhannsson",
+    "category": "composers",
+    "label": "Composer",
+    "filmCount": 3,
+    "ratedFilmCount": 3,
+    "averageRating": 4.7,
+    "ratedScoreTotal": 14,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
       },
       {
         "id": "sicario-2015",
@@ -360,36 +390,6 @@
     ]
   },
   {
-    "id": "composers:Jóhann Jóhannsson",
-    "name": "Jóhann Jóhannsson",
-    "category": "composers",
-    "label": "Composer",
-    "filmCount": 3,
-    "ratedFilmCount": 2,
-    "averageRating": 5,
-    "ratedScoreTotal": 10,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "sicario-2015",
-        "title": "Sicario",
-        "year": 2015,
-        "rating": 5
-      },
-      {
-        "id": "arrival-2016",
-        "title": "Arrival",
-        "year": 2016,
-        "rating": 5
-      }
-    ]
-  },
-  {
     "id": "editors:Joe Walker",
     "name": "Joe Walker",
     "category": "editors",
@@ -654,6 +654,30 @@
     ]
   },
   {
+    "id": "cinematographers:Roger Deakins",
+    "name": "Roger Deakins",
+    "category": "cinematographers",
+    "label": "Cinematographer",
+    "filmCount": 2,
+    "ratedFilmCount": 2,
+    "averageRating": 4.5,
+    "ratedScoreTotal": 9,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
+      },
+      {
+        "id": "sicario-2015",
+        "title": "Sicario",
+        "year": 2015,
+        "rating": 5
+      }
+    ]
+  },
+  {
     "id": "producers:Christine Vachon",
     "name": "Christine Vachon",
     "category": "producers",
@@ -842,30 +866,6 @@
         "title": "The Zone of Interest",
         "year": 2023,
         "rating": 4
-      }
-    ]
-  },
-  {
-    "id": "cinematographers:Roger Deakins",
-    "name": "Roger Deakins",
-    "category": "cinematographers",
-    "label": "Cinematographer",
-    "filmCount": 2,
-    "ratedFilmCount": 1,
-    "averageRating": 5,
-    "ratedScoreTotal": 5,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      },
-      {
-        "id": "sicario-2015",
-        "title": "Sicario",
-        "year": 2015,
-        "rating": 5
       }
     ]
   },
@@ -1212,6 +1212,42 @@
     ]
   },
   {
+    "id": "productionCompanies:8:38 Productions",
+    "name": "8:38 Productions",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "writers:Aaron Guzikowski",
+    "name": "Aaron Guzikowski",
+    "category": "writers",
+    "label": "Writer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "productionCompanies:Access Entertainment",
     "name": "Access Entertainment",
     "category": "productionCompanies",
@@ -1225,6 +1261,24 @@
         "id": "the-zone-of-interest-2023",
         "title": "The Zone of Interest",
         "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Adam Kolbrenner",
+    "name": "Adam Kolbrenner",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
         "rating": 4
       }
     ]
@@ -1248,6 +1302,24 @@
     ]
   },
   {
+    "id": "productionCompanies:Alcon Entertainment",
+    "name": "Alcon Entertainment",
+    "category": "productionCompanies",
+    "label": "Production Company",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "cinematographers:Alexander Dynan",
     "name": "Alexander Dynan",
     "category": "cinematographers",
@@ -1261,6 +1333,24 @@
         "id": "first-reformed-2017",
         "title": "First Reformed",
         "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Andrew A. Kosove",
+    "name": "Andrew A. Kosove",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
         "rating": 4
       }
     ]
@@ -1387,6 +1477,24 @@
         "id": "first-reformed-2017",
         "title": "First Reformed",
         "year": 2017,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Broderick Johnson",
+    "name": "Broderick Johnson",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
         "rating": 4
       }
     ]
@@ -1680,6 +1788,24 @@
     ]
   },
   {
+    "id": "editors:Gary D. Roach",
+    "name": "Gary D. Roach",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "producers:Gary Hamilton",
     "name": "Gary Hamilton",
     "category": "producers",
@@ -1860,6 +1986,24 @@
     ]
   },
   {
+    "id": "editors:Joel Cox",
+    "name": "Joel Cox",
+    "category": "editors",
+    "label": "Editor",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
+        "rating": 4
+      }
+    ]
+  },
+  {
     "id": "writers:José Saramago",
     "name": "José Saramago",
     "category": "writers",
@@ -1891,6 +2035,24 @@
         "id": "past-lives-2023",
         "title": "Past Lives",
         "year": 2023,
+        "rating": 4
+      }
+    ]
+  },
+  {
+    "id": "producers:Kira Davis",
+    "name": "Kira Davis",
+    "category": "producers",
+    "label": "Producer",
+    "filmCount": 1,
+    "ratedFilmCount": 1,
+    "averageRating": 4,
+    "ratedScoreTotal": 4,
+    "films": [
+      {
+        "id": "prisoners-2013",
+        "title": "Prisoners",
+        "year": 2013,
         "rating": 4
       }
     ]
@@ -2382,78 +2544,6 @@
     ]
   },
   {
-    "id": "productionCompanies:8:38 Productions",
-    "name": "8:38 Productions",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "writers:Aaron Guzikowski",
-    "name": "Aaron Guzikowski",
-    "category": "writers",
-    "label": "Writer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Adam Kolbrenner",
-    "name": "Adam Kolbrenner",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "productionCompanies:Alcon Entertainment",
-    "name": "Alcon Entertainment",
-    "category": "productionCompanies",
-    "label": "Production Company",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "cinematographers:André Turpin",
     "name": "André Turpin",
     "category": "cinematographers",
@@ -2467,42 +2557,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Andrew A. Kosove",
-    "name": "Andrew A. Kosove",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Broderick Johnson",
-    "name": "Broderick Johnson",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
         "rating": null
       }
     ]
@@ -2526,24 +2580,6 @@
     ]
   },
   {
-    "id": "editors:Gary D. Roach",
-    "name": "Gary D. Roach",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "composers:Grégoire Hetzel",
     "name": "Grégoire Hetzel",
     "category": "composers",
@@ -2562,24 +2598,6 @@
     ]
   },
   {
-    "id": "editors:Joel Cox",
-    "name": "Joel Cox",
-    "category": "editors",
-    "label": "Editor",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
-        "rating": null
-      }
-    ]
-  },
-  {
     "id": "producers:Kim McCraw",
     "name": "Kim McCraw",
     "category": "producers",
@@ -2593,24 +2611,6 @@
         "id": "incendies-2010",
         "title": "Incendies",
         "year": 2010,
-        "rating": null
-      }
-    ]
-  },
-  {
-    "id": "producers:Kira Davis",
-    "name": "Kira Davis",
-    "category": "producers",
-    "label": "Producer",
-    "filmCount": 1,
-    "ratedFilmCount": 0,
-    "averageRating": null,
-    "ratedScoreTotal": 0,
-    "films": [
-      {
-        "id": "prisoners-2013",
-        "title": "Prisoners",
-        "year": 2013,
         "rating": null
       }
     ]

@@ -3,7 +3,7 @@
 ## Denis Villeneuve
 
 Signal: **Director**
-Score: **25.2**
+Score: **32.4**
 
 Research next:
 - More films connected to Denis Villeneuve
@@ -100,6 +100,16 @@ Research next:
 - Adjacent collaborators who repeatedly work with Jonathan Glazer
 - Earlier/later career phases for Jonathan Glazer
 
+## Jóhann Jóhannsson
+
+Signal: **Composer**
+Score: **14.0**
+
+Research next:
+- More films connected to Jóhann Jóhannsson
+- Adjacent collaborators who repeatedly work with Jóhann Jóhannsson
+- Earlier/later career phases for Jóhann Jóhannsson
+
 ## Ben Salisbury
 
 Signal: **Composer**
@@ -109,14 +119,4 @@ Research next:
 - More films connected to Ben Salisbury
 - Adjacent collaborators who repeatedly work with Ben Salisbury
 - Earlier/later career phases for Ben Salisbury
-
-## DNA Films
-
-Signal: **Production Company**
-Score: **13.0**
-
-Research next:
-- More films connected to DNA Films
-- Adjacent collaborators who repeatedly work with DNA Films
-- Earlier/later career phases for DNA Films
 

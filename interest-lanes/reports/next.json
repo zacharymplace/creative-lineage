@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "generatedAt": "2026-06-30T21:27:47.608Z",
+  "generatedAt": "2026-12-06T14:14:33.101Z",
   "source": "interest-lanes/reports/summary.json",
   "next": {
     "id": "film",
     "name": "Film",
     "status": "active",
     "priority": 0,
-    "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+    "nextAction": "Watch Incendies (2010), then capture a post-watch questionnaire.",
     "nextCandidate": null,
     "source": "reports/operator-brief.json"
   },
@@ -17,7 +17,7 @@
       "name": "Film",
       "status": "active",
       "priority": 0,
-      "nextAction": "Watch Prisoners (2013), then capture a post-watch questionnaire.",
+      "nextAction": "Watch Incendies (2010), then capture a post-watch questionnaire.",
       "nextCandidate": null,
       "source": "reports/operator-brief.json"
     },

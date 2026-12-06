@@ -2,15 +2,9 @@
 
 ## Next films to watch
 
-### Prisoners
-
-Priority score: **75.5**
-Recommendation confidence: **C**
-Strongest lineage: **Denis Villeneuve** (Director)
-
 ### Incendies
 
-Priority score: **61.7**
+Priority score: **76.9**
 Recommendation confidence: **D**
 Strongest lineage: **Denis Villeneuve** (Director)
 

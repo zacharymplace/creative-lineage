@@ -7,7 +7,7 @@
 
 ## Next lane action
 
-- **Film** — Watch Prisoners (2013), then capture a post-watch questionnaire.
+- **Film** — Watch Incendies (2010), then capture a post-watch questionnaire.
 
 ## Lanes
 
@@ -17,7 +17,7 @@
 - Purpose: Track films, contributors, ratings, questionnaires, recommendations, and outcome calibration.
 - Inputs: ratings, watchlist, questionnaires, contributors
 - Outputs: recommendations, watch priority, operator brief
-- Next action: Watch Prisoners (2013), then capture a post-watch questionnaire.
+- Next action: Watch Incendies (2010), then capture a post-watch questionnaire.
 
 ### Music
 

@@ -1,5 +1,14 @@
 [
   {
+    "ts": "2026-12-06T14:12:50.755Z",
+    "action": "promote-watchlist-rating",
+    "filmId": "prisoners-2013",
+    "title": "Prisoners",
+    "rating": 4,
+    "previousStatus": "candidate",
+    "nextStatus": "rated"
+  },
+  {
     "ts": "2026-06-30T14:04:13.066Z",
     "action": "promote-watchlist-rating",
     "filmId": "if-beale-street-could-talk-2018",
