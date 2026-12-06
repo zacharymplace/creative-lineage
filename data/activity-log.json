@@ -43,5 +43,14 @@
     "rating": 4,
     "previousStatus": "candidate",
     "nextStatus": "rated"
+  },
+  {
+    "ts": "2026-12-06T14:12:50.755Z",
+    "action": "promote-watchlist-rating",
+    "filmId": "prisoners-2013",
+    "title": "Prisoners",
+    "rating": 4,
+    "previousStatus": "candidate",
+    "nextStatus": "rated"
   }
 ]

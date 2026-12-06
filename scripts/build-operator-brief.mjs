@@ -68,7 +68,9 @@ function buildGovernedAction({ interestNext, rotationPressure }) {
     lane: shouldRotate ? (rotation.name ?? rotation.id) : (current?.name ?? "Film"),
     action: shouldRotate
       ? (rotation.nextAction ?? rotation.action)
-      : (current?.nextAction ?? "Watch Prisoners (2013), then capture a post-watch questionnaire."),
+      : (current?.nextAction ?? (nextWatch
+        ? `Watch ${nextWatch.title} (${nextWatch.year}), then capture a post-watch questionnaire.`
+        : "No next film is available; review the recommendation queue.")),
     reason: shouldRotate
       ? `Rotation pressure exceeds current next by ${formatPressure(delta)}.`
       : "Current next action remains inside rotation tolerance."

@@ -3,24 +3,24 @@
 ## System Counts
 
 - Films: **15**
-- Ratings: **13**
+- Ratings: **14**
 - Watchlist items: **7**
-- Profile signals: **44**
-- Recommendations: **2**
+- Profile signals: **47**
+- Recommendations: **1**
 - Candidate suggestions: **12**
-- Activity events: **5**
+- Activity events: **6**
 - Contributors indexed: **135**
 - Graph nodes: **150**
 - Graph edges: **184**
 
 ## Watchlist Status
 
-- candidate: **3**
-- rated: **4**
+- candidate: **2**
+- rated: **5**
 
 ## Strongest Signals
 
-- **Denis Villeneuve** — Director; score 25.2; 3 appearance(s)
+- **Denis Villeneuve** — Director; score 32.4; 4 appearance(s)
 - **A24** — Production Company; score 25; 6 appearance(s)
 - **Alex Garland** — Director; score 23.4; 3 appearance(s)
 - **Alex Garland** — Writer; score 20.8; 3 appearance(s)
@@ -31,16 +31,15 @@
 
 ## Top Recommendations
 
-- **Prisoners (2013)** — confidence C; score 50.3
-- **Incendies (2010)** — confidence D; score 36.5
+- **Incendies (2010)** — confidence D; score 44.5
 
 ## Recent Activity
 
+- 2026-12-06T14:12:50.755Z: **promote-watchlist-rating** — Prisoners
 - 2026-06-30T14:04:13.066Z: **promote-watchlist-rating** — If Beale Street Could Talk
 - 2026-06-30T04:12:23.001Z: **promote-watchlist-rating** — Under the Skin
 - 2026-06-30T04:12:22.891Z: **promote-watchlist-rating** — First Reformed
 - 2026-06-30T03:24:35.322Z: **promote-watchlist-rating** — Civil War
-- 2026-06-30T03:24:35.208Z: **unpromote-watchlist-rating** — Civil War
 
 ## Operating Interpretation
 

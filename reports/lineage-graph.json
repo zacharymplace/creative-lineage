@@ -452,7 +452,7 @@
       "label": "Prisoners",
       "title": "Prisoners",
       "year": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "film:sicario-2015",
@@ -1349,7 +1349,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "cinematographers:roger-deakins->film:sicario-2015",
@@ -1570,7 +1570,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "composers:j-hann-j-hannsson->film:sicario-2015",
@@ -1804,7 +1804,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "directors:denis-villeneuve->film:sicario-2015",
@@ -1895,7 +1895,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:jake-roberts->film:civil-war-2024",
@@ -1947,7 +1947,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "editors:joi-mcmillon->film:if-beale-street-could-talk-2018",
@@ -2116,7 +2116,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:adele-romanski->film:if-beale-street-could-talk-2018",
@@ -2194,7 +2194,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:andrew-lauren->film:high-life-2018",
@@ -2285,7 +2285,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:christine-vachon->film:first-reformed-2017",
@@ -2623,7 +2623,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "producers:klaudia-smieja->film:high-life-2018",
@@ -2818,7 +2818,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:a24->film:civil-war-2024",
@@ -2935,7 +2935,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "productionCompanies:annapurna-pictures->film:if-beale-street-could-talk-2018",
@@ -3260,7 +3260,7 @@
       "filmId": "prisoners-2013",
       "filmTitle": "Prisoners",
       "filmYear": 2013,
-      "rating": null
+      "rating": 4
     },
     {
       "id": "writers:alex-garland->film:annihilation-2018",

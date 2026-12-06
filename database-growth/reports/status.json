@@ -3,7 +3,7 @@
   "source": "database-growth/ledger.schema.json",
   "entries": 2,
   "active": 2,
-  "generatedAt": "2026-07-01T03:22:21.364Z",
+  "generatedAt": "2026-12-06T14:14:32.048Z",
   "nextActions": [
     {
       "id": "seed-film-core",

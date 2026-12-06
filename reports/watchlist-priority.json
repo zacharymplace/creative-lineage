@@ -1,23 +1,5 @@
 [
   {
-    "filmId": "prisoners-2013",
-    "status": "candidate",
-    "source": "Creative Lineage recommendation",
-    "notes": "Strong Denis Villeneuve / Jóhann Jóhannsson signal.",
-    "title": "Prisoners",
-    "year": 2013,
-    "confidence": "C",
-    "totalScore": 50.3,
-    "lineageScore": 41.2,
-    "tagScore": 12.4,
-    "strongestSignal": {
-      "name": "Denis Villeneuve",
-      "role": "Director",
-      "score": 25.2
-    },
-    "priorityScore": 75.5
-  },
-  {
     "filmId": "incendies-2010",
     "status": "candidate",
     "source": "Creative Lineage intake",
@@ -25,15 +7,15 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 36.5,
-    "lineageScore": 25.2,
-    "tagScore": 16.8,
+    "totalScore": 44.5,
+    "lineageScore": 32.4,
+    "tagScore": 18.4,
     "strongestSignal": {
       "name": "Denis Villeneuve",
       "role": "Director",
-      "score": 25.2
+      "score": 32.4
     },
-    "priorityScore": 61.7
+    "priorityScore": 76.9
   },
   {
     "filmId": "high-life-2018",

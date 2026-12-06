@@ -1,6 +1,6 @@
 # Interest Lane Rotation Pressure
 
-Generated: 2026-06-30T21:27:47.713Z
+Generated: 2026-12-06T14:14:33.312Z
 
 ## Recommended rotation
 
@@ -17,5 +17,5 @@ Generated: 2026-06-30T21:27:47.713Z
 - **Graphic Tees / Visual Culture**: pressure 7.04 — Create the screenwear source list and tee wishlist.
 - **Physical Builds / Robots**: pressure 7.02 — Install home cameras, then run the first property inspection mission.
 - **Places / Weekend Trips**: pressure 7.01 — Plan the next Galena or Starved Rock weekend using the trip system.
-- **Film**: pressure 6.08 _(current next)_ — Watch Prisoners (2013), then capture a post-watch questionnaire.
+- **Film**: pressure 6.08 _(current next)_ — Watch Incendies (2010), then capture a post-watch questionnaire.
 - **Food / Restaurants**: pressure 5.03 — Connect TasteGraph status output into the interest lane registry.

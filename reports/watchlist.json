@@ -1,17 +1,5 @@
 [
   {
-    "filmId": "prisoners-2013",
-    "status": "candidate",
-    "source": "Creative Lineage recommendation",
-    "notes": "Strong Denis Villeneuve / Jóhann Jóhannsson signal.",
-    "title": "Prisoners",
-    "year": 2013,
-    "confidence": "C",
-    "totalScore": 50.3,
-    "lineageScore": 41.2,
-    "tagScore": 12.4
-  },
-  {
     "filmId": "incendies-2010",
     "status": "candidate",
     "source": "Creative Lineage intake",
@@ -19,9 +7,9 @@
     "title": "Incendies",
     "year": 2010,
     "confidence": "D",
-    "totalScore": 36.5,
-    "lineageScore": 25.2,
-    "tagScore": 16.8
+    "totalScore": 44.5,
+    "lineageScore": 32.4,
+    "tagScore": 18.4
   },
   {
     "filmId": "civil-war-2024",
@@ -66,6 +54,18 @@
     "notes": "Strong Barry Jenkins / Plan B / Moonlight lineage match. Rated 4/5.",
     "title": "If Beale Street Could Talk",
     "year": 2018,
+    "confidence": "unscored",
+    "totalScore": 0,
+    "lineageScore": 0,
+    "tagScore": 0
+  },
+  {
+    "filmId": "prisoners-2013",
+    "status": "rated",
+    "source": "Creative Lineage recommendation",
+    "notes": "Strong Denis Villeneuve / Jóhann Jóhannsson signal. Rated 4/5.",
+    "title": "Prisoners",
+    "year": 2013,
     "confidence": "unscored",
     "totalScore": 0,
     "lineageScore": 0,
